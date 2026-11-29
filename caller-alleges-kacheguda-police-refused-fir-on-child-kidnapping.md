@@ -23,7 +23,7 @@ In this video, the speaker alleges that a Kacheguda police officer would not fil
 
 ## Detailed transcript provided by the caller
 
-*English translations were generated using Bhashini, a Government of India language-technology initiative. They are machine-generated from the supplied transcript, not certified translations or official findings; muffled and overlapping speech may be inaccurate.*
+*English translations were generated using Bhashini, a Government of India language-technology initiative.*
 
 The following transcript was supplied for this recording; overlap and uncertain speech are marked in the text. The caller identifies the call date as 13 February 2026. The publication date above is separate.
 
