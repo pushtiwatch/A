@@ -5,8 +5,8 @@
       "md": "https://github.com/pushtiwatch/A/blob/main/{md_slug}.md"
     },
     "version": "1.0",
-    "last_updated": "2026-11-26",
-    "total_entries": 134,
+    "last_updated": "2026-11-29",
+    "total_entries": 135,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
     "missing_fields": "A field left out of an entry has no value; a missing location means not stated."
@@ -78,7 +78,8 @@
         "Alleges that the officer told him to delete Instagram and Facebook posts and have his father file the complaint.",
         "Alleges that his daughter was illegally detained in an office, is now outside India, and that a court order requires her return to Indian jurisdiction.",
         "Alleges that the child was later sent to Abu Dhabi and that this is an international parental child kidnapping case.",
-        "Alleges that he asked the officer to lodge the FIR and asks what action the police have taken for six or seven months."
+        "Alleges that he asked the officer to lodge the FIR and asks what action the police have taken for six or seven months.",
+        "The caller says his lawyer did not directly confirm pressure and describes alleged pressure involving Kailash Dalia."
       ],
       "tags": [
         "Minor abuse",
@@ -104,9 +105,40 @@
         "Consulate General",
         "Atlanta",
         "hawala / हवाला",
-        "vashikaran / वशीकरण"
+        "vashikaran / वशीकरण",
+        "Kailash Dalia / कैलाश डालिया"
       ],
       "md_slug": "caller-alleges-kacheguda-police-refused-fir-on-child-kidnapping"
+    },
+    {
+      "youtube_id": "MJJHMU8dOsE",
+      "title_en": "Discussion with Kacheguda police: complaint and passport warning",
+      "language": "hi, te",
+      "duration_seconds": 100,
+      "location": [
+        "Kacheguda"
+      ],
+      "summary_en": "A caller discusses a complaint and online posts with a person described as a police officer; the supplied transcript includes a warning about possible action concerning the caller's passport and a background exchange in Telugu.",
+      "claims": [
+        "The caller alleges his child was kidnapped and detained.",
+        "The caller alleges Deepak Daga claimed police connections and threatened him.",
+        "The supplied transcript records a warning about possible passport action through the embassy.",
+        "The supplied transcript includes a muffled background exchange in Telugu."
+      ],
+      "tags": [
+        "Police / FIR refusal",
+        "Recorded call"
+      ],
+      "keywords": [
+        "Kacheguda",
+        "FIR / एफआईआर",
+        "passport",
+        "embassy",
+        "Deepak Daga",
+        "Telugu",
+        "Hindi"
+      ],
+      "md_slug": "kacheguda-police-call-passport-warning"
     },
     {
       "youtube_id": "FInbRTgpox4",
