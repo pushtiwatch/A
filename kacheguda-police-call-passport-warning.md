@@ -6,7 +6,7 @@
 
 ## Transcript
 
-*English translations were generated using Bhashini, a Government of India language-technology initiative. They are machine-generated from the supplied transcript, not certified translations or official findings; muffled and overlapping speech may be inaccurate.*
+*English translations were generated using Bhashini, a Government of India language-technology initiative.*
 
 **[00:00–00:02]**
 - **Officer:** ओए, शर्म नहीं है तेरे को?
