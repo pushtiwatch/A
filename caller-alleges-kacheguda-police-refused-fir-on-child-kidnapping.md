@@ -23,6 +23,8 @@ In this video, the speaker alleges that a Kacheguda police officer would not fil
 
 ## Detailed transcript provided by the caller
 
+*English translations were generated using Bhashini, a Government of India language-technology initiative. They are machine-generated from the supplied transcript, not certified translations or official findings; muffled and overlapping speech may be inaccurate.*
+
 The following transcript was supplied for this recording; overlap and uncertain speech are marked in the text. The caller identifies the call date as 13 February 2026. The publication date above is separate.
 
 ### Transcript
@@ -31,96 +33,135 @@ The following transcript was supplied for this recording; overlap and uncertain 
 
 **[00:17 – 00:47]**
 - **Officer:** हेलो?
+  - **English (Bhashini):** Hello?
+  - **English (Bhashini):** Hello?
 - **Caller:** हाँ सर। सॉरी, कट गया दिखता शायद, मुझे लगा आप कॉल करेंगे तो मैंने कॉल कर दिया। तो मैंने आपको वॉट्सऐप पर पूरा डिटेल भेजा है। वो उसमें मेरी बच्ची का इल्लीगल डिटेंशन किया था उसने ऑफिस में, उसका कंप्लेंट है और अभी मेरी बच्ची भारत के बाहर है। कोर्ट का ऑर्डर भी है कि उसको भारत में लेके आओ जूरिसडिक्शन में। तो यह सब काम दीपक जी डागा ने करवाया है। मैंने आपको वॉट्सऐप पे पूरा पुलिस कंप्लेंट दिया है। बहुत सीरियस मैटर है सर, प्लीज़ आप प्लीज़ तहकीकात कीजिए।
+  - **English (Bhashini):** Yes sir. Sorry, looks cut off maybe, I thought you would call so I called. So I have sent you all the details on WhatsApp. He did illegal detention of my child in his office, he has a complaint and now my child is out of India. There is also a court order to bring him to India in the jurisdiction. So all this work has been done by Deepak ji Daga. I have given you a full police complaint on WhatsApp. It's a very serious matter sir, please investigate.
 
 **[00:47 – 00:52]**
 - **Officer:** एक काम करो दीपक, आप इंडिया आए तो आपको हम सिक्योरिटी प्रोवाइड कर सकते। आप इधर आके कंप्लेंट करो...
+  - **English (Bhashini):** Do one thing Deepak, if you come to India, we can provide you security. You come here and complain ..........
 
 **[00:52 – 01:09]**
 - **Caller *(overlapping)*:** नहीं सर, सिक्योरिटी... देखिए, मैंने आपको नोटिफाई किया है, पूरा डिटेल्स दिया है। बहुत सीरियस मैटर है। इसमें एलिगेशंस किडनैपिंग इन्वॉल्व्ड है, हवाला, मनी लॉन्ड्रिंग, धमकी देना और डाउरी इन्वॉल्व्ड है। तो सर मेरा इंडिया आना नहीं आना, मैं आपको एविडेंस दे रहा हूँ न! मैं तो कहीं से भी दे सकता हूँ एविडेंस।
+  - **English (Bhashini):** No sir, look at the security .........., I have notified you, full details. It is a very serious matter. It has allegations of kidnapping, hawala, money laundering, intimidation and robbery. So sir mera India aana nahi aana, I am giving you evidence na! I can give evidence from anywhere.
 
 **[01:10 – 01:14]**
 - **Officer:** एविडेंस... कल के दिन कोर्ट में जज साहब को भी ऐसा ही फोन में बोलते क्या आप?
+  - **English (Bhashini):** Evidence .......... Will you make a similar phone call to the judge in the court tomorrow?
 
 **[01:14 – 01:26]**
 - **Caller:** नहीं सर, वो आजकल वीडियो कॉन्फ्रेंसिंग के होता है। अगर आना पड़े तो आऊँगा। आना पड़े तो वो जो डॉक्यूमेंटेशन जो है, मेरे लॉयर से मैं बात करूँगा। अगर वो लॉयर मेरा बोलता है कि ऑप्शन नहीं है आने के अलावा, तो मैं आऊँगा।
+  - **English (Bhashini):** No sir, that is video conferencing nowadays. If I have to come, I will come. If I have to come, I'll talk to my lawyer about what the documentation is. If that lawyer tells me that there is no option but to come, I will come.
 
 **[01:26 – 01:33]**
 - **Officer:** हाँ, सुनो-सुनो। करेक्ट पॉइंट को पकड़े आप। लॉयर से बात करते न, वो लॉयर को इधर आओ बोल काचीगुड़ा को।
+  - **English (Bhashini):** Yes, listen. You hold the correct point. Don't talk to the lawyer, tell the lawyer to come here.
 
 **[01:34 – 01:53]**
 - **Caller:** हाँ सर, मैं बात करके दे... मैंने वो लॉयर को बोला भी है कि मजिस्ट्रेट में डायरेक्टली पुलिस कंप्लेंट करें, लेकिन उन लोगों ने मेरे लॉयर पे भी प्रेशर डाला है। वो मेरा लॉयर डायरेक्टली बोला नहीं है, लेकिन वो कोई कैलाश डालिया करके कोई है, कोई बहुत बड़ा आदमी है, उसको भेजा मेरे लॉयर के पास में। तो बहुत प्रेशर डाल रहे हैं हम पे, हमको बहुत परेशान कर रहे हैं।
+  - **English (Bhashini):** Yes sir, I have told the lawyer to file a police complaint directly to the magistrate, but they have also put pressure on my lawyer. Woh mera lawyer direct bola nahi hai, but woh koi Kailash daliya karke koi hai, koi bahut badh aadmi hai, usko bheja mere lawyer ke paas mein. So they are putting a lot of pressure on us, troubling us a lot.
 
 **[01:54 – 02:02]**
 - **Officer:** आपको एक ही बात बोल रहा हूँ, पहले वो...
+  - **English (Bhashini):** I'm telling you the same thing, first it's ..........
 - **Caller *(overlapping)*:** तो सर मैं जो भी इंटरेक्शन करूँगा अभी आज के बाद में, मैं यहाँ पे यूएस (US) की पुलिस स्टेशन से करूँगा क्योंकि वो मामला फिर इंटरनेशनल होता है।
+  - **English (Bhashini):** So, sir, whatever interaction I will have, later today, I will have here from the police station in the US because that case is again international.
 - **Officer *(overlapping)*:** सुनो! सुनो!
+  - **English (Bhashini):** Listen! Listen!
 
 **[02:02 – 02:10]**
 - **Officer:** करो-करो। मैं एक बात बोल रहा हूँ, आप पहले ऑनलाइन में डिलीट कर लो। ये जो पोस्ट्स करे न इंस्टाग्राम, फेसबुक, वो डिलीट कर दो। ये कंप्लेंट जो कर रहे न, वो ऑनलाइन करो...
+  - **English (Bhashini):** Do it. I'm talking about one thing, you delete online first. Delete posts that don't make it to Instagram or Facebook. Do online what these complainants aren't doing ..........
 
 **[02:09 – 02:18]**
 - **Caller *(overlapping)*:** सर, किस चीज़ को डिलीट करूँ? मैंने जो पोस्ट किया है, उस पे मैं एविडेंस लोड करा। जो उसने मेरे को धमकी दी उसका वीडियो लोड किया, उसका फोटोज़ लोड किया। तो मैंने डीएक्टिवेट कर दिया है, फेसबुक डीएक्टिवेट कर दिया है...
+  - **English (Bhashini):** Sir, what should I delete? Let me load the evidence to what I posted. He uploaded a video of what he threatened me with, uploaded photos of it. So I've deactivated, deactivated Facebook ..........
 
 **[02:17 – 02:20]**
 - **Officer *(overlapping)*:** वो आपको... सुनो, वो आप... नहीं-नहीं...
+  - **English (Bhashini):** They listen to you .........., they don't listen to you ..........
 
 **[02:20 – 03:02]**
 - **Caller:** ...लेकिन आप मुझे बताइए, आपने बोला था, आपका मान रखने के लिए मैंने फेसबुक को डीएक्टिवेट कर दिया, ठीक है अभी? लेकिन आप मुझे बताइए कि क्या यह जायज़ है कि आप मुझे... आप तहकीकात किडनैपिंग का नहीं कर रहे, आप तहकीकात मनी लॉन्ड्रिंग, हवाला ट्रांज़ैक्शन, आप ये डाउरी जो मेरे से डाउरी लिया, डाउरी माँगा है, मेरे से फाइनेंशियल एक्सटॉर्शन किया है, मेरी वाइफ को किसी और आदमी के साथ सेट करने की कोशिश की और तरह-तरह के गलत काम किए उसने, लैंड फ्रॉड किया है — यह सब बहुत गलत काम किया है — वो तहकीकात करने के बदले आप मेरे को एक चिंदी पोस्ट डिलीट करने के लिए बोल रहे हो! वो पोस्ट में क्या है? उसमें सिर्फ मैंने सबूत अपलोड किया है। मेरे को जो उसने मैसेज भेजा वो अपलोड किया है। जो मेरे साथ क्राइम किया उसका वीडियो रिकॉर्डिंग मैंने और ऑडियो रिकॉर्डिंग अपलोड किया है। उसमें गैर-कानूनी क्या है? जब मेरे को न्याय नहीं मिल रहा तो मैं किसके पास जाऊँ?
+  - **English (Bhashini):** .......... But you tell me, you said, I deactivated Facebook to honor you, right now? But you tell me, is it fair that you are not investigating me for kidnapping, you are investigating money laundering, hawala transactions, you are investigating who took dowry from me, demanded dowry, extorted money from me, tried to set up my wife with another man and did all kinds of wrong things, committed land fraud - all this is very wrong - instead of investigating you are asking me to delete a chindi post! What's in that post? In that, only I have uploaded the proof. He has uploaded the message he sent me. I have uploaded the video recording and audio recording of the one who committed the crime with me. What is illegal about it? Who do I go to when I am not getting justice?
 - **Officer *(interjecting briefly, 02:53–02:55)*:** एक काम करता... सुनो-सुनो...
+  - **English (Bhashini):** One works .......... Listen - Listen ..........
 
 **[03:03 – 03:10]**
 - **Officer:** वो आपको एविडेंस टैंपर हो रहा न फिर! आपका एफआईआर हुआ तो आपका एविडेंस जो है आप ऑनलाइन में पब्लिश करे तो आपका एविडेंस टैंपर होता न!
+  - **English (Bhashini):** Isn't that evidence tampering for you! If you had an FIR, your evidence that you publish online, your evidence would not have been tampered with!
 
 **[03:10 – 03:18]**
 - **Caller:** नहीं-नहीं, ये तो कॉपी है न सर। वो एविडेंस का कॉपी है सर। टैंपर का बात नहीं है, वो कॉपी है। जैसे वो मैसेज है, जैसे एक एग्जांपल देता हूँ...
+  - **English (Bhashini):** No - no, this is a copy, sir. That is a copy of the evidence sir. It's not about the tamper, it's the copy. Like that's the message, like I give an example ..........
 
 **[03:18 – 03:20]**
 - **Officer *(overlapping)*:** नहीं, मेरी बात सुनते क्या? ऐसा नहीं रहता किधर भी। आप एक काम करो...
+  - **English (Bhashini):** Do one thing ..........
+  - **English (Bhashini):** No, do you hear me? It doesn't happen anywhere. You do one thing ..........
 
 **[03:20 – 03:27]** *(Hindi & Telugu — Overlapping)*
 - **Caller *(Hindi)*:** एक एग्जांपल देता हूँ मैं आपको। उसने मेरे को वॉट्सऐप मैसेज भेजा, ठीक है? वो वॉट्सऐप मैसेज का स्क्रीनशॉट लेके मैंने ऑनलाइन डाला...
+  - **English (Bhashini):** I'll give you an example. He sent me a WhatsApp message, okay? I took a screenshot of that WhatsApp message and put it online ..........
 - **Officer *(Telugu, speaking aside while caller talks, 03:23–03:27)*:** ...*[అస్పష్టం / muffled]* ఆయనతో మాట్లాడుతుంటే నాకు.
+  - **English (Bhashini):** .......... * [unclear / muffled] * To me if I'm talking to him.
 
 **[03:28 – 03:32]**
 - **Officer:** हेलो?
 - **Caller:** सर, मैटर सीरियस है यहाँ पे। सर, बच्ची के सेफ्टी का मैटर है सर।
+  - **English (Bhashini):** Sir, the matter is serious here. Sir, the safety of the child is a matter of concern, sir.
 
 **[03:32 – 03:40]**
 - **Officer:** मेरी बात सुनो। एक काम करो। आपको बच्ची के साथ जो हुआ, गलत हुआ बोलके बोल रहे न? हाँ? आपके फादर इंडिया में हीच हैं न?
+  - **English (Bhashini):** Listen to me. Do one thing. Are you talking about what went wrong with your child? Yes? Isn't your father in India?
 
 **[03:40 – 04:48]**
 - **Caller:** नहीं सर, ये पूरा किडनैपिंग के उसमें आता है। उसने फोन कर-कर के मेरी बीवी को परेशान किया। मैं और मेरी बीवी बहुत सुख से रह रहे थे यहाँ पे यूएस में। उसने फोन कर-कर के मेरी बीवी को परेशान किया और वहाँ पे वो ये सुपरस्टिशन करता है सर, ये वशीकरण, सम्मोहन, ये सब तांत्रिक विद्याओं के नाम पे उल्टी-सीधी करके वो परिवार बर्बाद करने की कोशिश करता है। सुपरस्टिशन है सब ये सब। तो उसके बेसिस पे फिर वो मेरी बीवी को बोला कि तू लेके आजा बच्ची को यूएस से इंडिया। तो फिर वो मैंने भेजा। वो मेरी बीवी ने बोला कि "भाई मेरा... मतलब मेरे ससुर जी की तबीयत खराब थी", तो मैंने बोला "ठीक है, तू चले जा", है न? तो मैंने एयरपोर्ट छोड़ दिया उसको। फिर बाद में वो बोली कि एक हफ्ते के बाद में आ जाऊँगी, तो फिर आई नहीं बाद में, क्योंकि ये जो है इसने वो गलत सब कर दिया उसको, समझा दिया और ये सब सर ये सुपरस्टिशन के नाम पे तांत्रिक के वशीकरण, सम्मोहन, उच्चाटन ये सब क्रियाएँ करवाते हैं। और ये तो लिखा भी है, ये तो एडवोकेट आशीष ने बोला है वल्लभकुल में होता है ये, सब यूट्यूब पे सारी लेडीज़ आ-आ के बोल रही हैं ऐसा-ऐसा करते हैं, परिवार तोड़ने की कोशिश करते हैं ये लोग। तो उसके बाद में फिर बाद में इसको अबू धाबी भिजवा दिया मेरी बच्ची को। सर, ये किडनैपिंग, इंटरनेशनल पैरेंटल चाइल्ड किडनैपिंग का केस है। बहुत सीवियर मैटर है। सारा डिटेल्स मैंने आपको दिया है पीडीएफ में...
+  - **English (Bhashini):** No sir, it all comes down to kidnapping. He called and harassed my wife. My wife and I were very happy living here in the US. He called and harassed my wife and there he does this superstition sir, this vashikaran, hypnosis, all in the name of tantrik vidyas, he tries to ruin the family. Superstition is all of these. So on the basis of that, then he told my wife that you take the child from the US to India. And then I sent it. That my wife said that "Bhai my .......... means my father-in-law was unwell," so I said "Okay, you go away," right? So I left him at the airport. Then later she said that she will come after a week, then she did not come later, because this is what made her do all that wrong, explained to her and all these sirs do all these actions of tantric charm, hypnosis, elimination in the name of superstition. And this is also written, this is what advocate Ashish has said, Vallabhkul mein hota hai yeh, sab YouTube pe saari ladies aa-aa ke bol rahi hai aisa - these people do this, try to break the family. So after that, I later sent it to Abu Dhabi for my baby. Sir, this is a case of kidnapping, international parental child kidnapping. It is a very serious matter. I have given you all the details in PDF ..........
 - **Officer *(interjecting briefly at 03:45)*:** एक काम करो...
 
 **[04:48 – 05:10]**
 - **Officer:** आपके फादर... सुनो, सुनो, एक काम करो...
+  - **English (Bhashini):** Listen, listen, do one thing your father ..........
 - **Caller *(overlapping)*:** क्योंकि अगर आप आज ये मामला ऊपर तक...
+  - **English (Bhashini):** Because if you take this case up today ..........
 - **Officer *(overlapping)*:** एक काम करो... अरे यार, एक काम करो भाई! आपके फादर इंडिया में हैं न? इंडिया में हैं न? सूरत में हैं न?
+  - **English (Bhashini):** Do one thing .......... Hey man, do one thing bro! Your father is in India, right? Are you in India? Are you in Surat?
 - **Caller *(overlapping)*:** हाँ, नहीं... मेरी बात समझिए, बहुत सीरियस मैटर है। अगर ये मामला ऊपर तक गया न, ये न्यूज़ में आएगा। न्यूज़ में आएगा तो सबको जो भी मामले में हैं, सब क्वेश्चन होएँगे कि भाई जब बच्ची के सेफ्टी का मैटर है तो तुमने ऑनलाइन पोस्ट, ऑनलाइन पोस्ट पे क्यों ध्यान दिया — ऐसा पूछेंगे सब।
+  - **English (Bhashini):** Yes, no .......... get my point, it's a very serious matter. If this case does not go up, it will be in the news. When it comes to the news, everyone will have questions about whatever the case is, brother, when it is a matter of the child's safety, why did you pay attention to the online post, online post - everyone will ask this.
 
 **[05:11 – 05:13]**
 - **Officer:** आपके फादर इंडिया में हैं न सूरत में?
+  - **English (Bhashini):** Is your father in India or in Surat?
 
 **[05:13 – 05:23]**
 - **Caller:** नहीं सर, देखो मैं आपको अभी फोन पे बोल रहा हूँ कि आप प्लीज़, मैंने डिटेल्स भेजा है, आप एफआईआर लॉज करके मुझे भेजिए...
+  - **English (Bhashini):** No sir, look I am calling you on the phone right now that you please, I have sent the details, you lodge the FIR and send it to me
 - **Officer *(overlapping)*:** आपके फादर जो हैं न, सूरत में हैं न? उनको सूरत...
+  - **English (Bhashini):** Your father is in Surat, isn't he? Look at them ..........
 
 **[05:23 – 05:39]**
 - **Caller:** सर मेरे फादर बहुत बूढ़े हैं, मैं उनको कोई रिस्क नहीं देना चाहता। मेरी वजह से प्लीज़ उनको कोई तकलीफ नहीं, उनका कोई लेना-देना है नहीं। मैं रिश्ता भी तोड़ दूँगा उनसे, क्योंकि मेरी तरफ से कोई तकलीफ उनको नहीं होनी चाहिए। आप प्लीज़ उनको कॉन्टैक्ट मत कीजिए। आप सिर्फ मुझे या मेरे लॉयर से ही कॉन्टैक्ट कीजिए, बाकी आप मत कीजिए कुछ भी।
+  - **English (Bhashini):** Sir, my father is very old, I don't want to risk him. Please don't bother them because of me, they have nothing to do with it. I will also break the relationship with them, because they should not have any problem from my side. Please don't contact them. All you have to do is contact me or my lawyer, nothing else.
 - **Officer *(overlapping briefly at 05:36)*:** वो सूरत में हैं न, उनसे...
+  - **English (Bhashini):** They are in Surat, aren't they
 
 **[05:40 – 05:43]**
 - **Officer:** आपको एक अच्छा गाइडेंस दे रहा हूँ — आपके फादर को इधर आके कंप्लेंट करो बोलो।
+  - **English (Bhashini):** I am giving you a good guidance - tell your father to come here and complain.
 
 **[05:43 – 05:49]**
 - **Caller:** नहीं सर, मैं नहीं भेज सकता क्योंकि मेरे फादर के साथ उन्होंने कुछ गलत किया तो उसका मैं कोई रिस्क नहीं उठा सकता।
+  - **English (Bhashini):** No sir, I can't send because I can't take any risk if they did something wrong to my father.
 
 **[05:50 – 05:55]**
 - **Officer:** तो फिर कंप्लेंट नहीं करते, कुछ भी नहीं करते, रिस्क नहीं लेना चाह रहे... काम तो होना आपको। ऐसा होता फिर?
+  - **English (Bhashini):** So then don't complain, don't do anything, don't want to take the risk. Would that happen again?
 
 **[05:55 – 06:21]**
 - **Caller:** नहीं सर, देखो मैटर ऐसा है कि पुलिस के वेबसाइट पे खुद बोला है कि आप ईमेल भेज दीजिए। मैंने भेज दिया ईमेल। एंबेसी से ईमेल चला गया है। एंबेसी का भी तो रिस्पेक्ट होना चाहिए न! कॉन्सुलट जनरल जो अटलांटा एंबेसी है वहाँ से ईमेल गया है। मेरी बच्ची *[अस्पष्ट / glitch]* के रिलेटेड एंबेसी से ईमेल गया है जून 2025 को। क्या एक्शन लिया गया है, आप बताइए? आप पूछेंगे, न्यूज़ में आएगा तो पूछेंगे कि भाई पुलिस ने क्या एक्शन लिया? बच्ची के सेफ्टी का मामला है। छह-सात महीने से क्या एक्शन लिया गया है? पूछेंगे लोग।
+  - **English (Bhashini):** No sir, look, the matter is that on the police website itself has said that you send the email. I sent an email. The email from the embassy is gone. Even the embassy should be respected! The email is from the Consulate General which is the Atlanta Embassy. My baby * [ambiguous / glitch] * has an email from a related embassy dated June 2025. What action has been taken, you tell me? You will ask, if you come to the news, what action did the brother police take? It is a matter of the child's safety. What action has been taken for six-seven months? People will ask.
 
 *(06:22 – 06:36: Silence / ambient movement noise, call ends.)*
 
