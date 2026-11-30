@@ -4,6 +4,8 @@
 **Call date:** 13 February 2026, as supplied by the caller.  
 **Transcript:** User-provided Hindi and Telugu transcript. Overlap and muffled speech are indicated; speaker labels reflect the account supplied with the transcript. Allegations are those of the speaker.
 
+> References to the child are gender-neutral; original-language text has been edited for privacy.
+
 ## Transcript
 
 *English translations: Bhashini (Government of India) and Gemini.*
@@ -89,8 +91,8 @@ Officer (overlapping): First you—Ame... hey, sitting in America, what are you 
   - **English (Bhashini):** You're abusing me ..........
 - **Officer (overlapping):** तेरे को दिमाग काम नहीं कर रहा...
   - **English (Bhashini):** Your brain isn't working ..........
-- **Caller (continuing):** ...मैंने ऑनलाइन जो मेरे साथ गलत हुआ वो पोस्ट किया, लेकिन आप उसका तहकीकात नहीं कर रहे हैं कि जो बच्ची को उसने...
-  - **English (Bhashini):** .......... I posted what went wrong with me online, but you're not investigating the child she gave .......... to
+- **Caller (continuing):** ...मैंने ऑनलाइन जो मेरे साथ गलत हुआ वो पोस्ट किया, लेकिन आप उसका तहकीकात नहीं कर रहे हैं कि जो [child] को उसने...
+  - **English (Bhashini):** .......... I posted what went wrong with me online, but you're not investigating what happened to the child [unclear]
 - **Officer (overlapping, 00:48–00:50):** तहकीकात बोले तो तू इधर आके कंप्लेंट थोड़ी कर रहा है?
   - **English (Bhashini):** Tell me, are you coming here to complain a little?
 - **Caller (continuing):** ...तहकीकात नहीं कर रहे हैं।
@@ -117,8 +119,8 @@ Caller (continuing): —you are not investigating.
 Officer: Fine, we... we'll handle this the way it needs to be handled. We'll see how your passport doesn't get seized through the embassy. Tomorrow you'll come saying "Sir, this happened" and tomorrow with me...
 
 **[01:02–01:23]**
-- **Caller:** मेरी बच्ची इल्लीगली भारत के बाहर उसने किडनैप करके लेके चले गए हैं, और वो आप उसका तहकीकात नहीं कर रहे हैं...
-  - **English (Bhashini):** My daughter Illegally has been kidnapped by him outside India, and he is not investigating you
+- **Caller:** मेरी [child] इल्लीगली भारत के बाहर उसने किडनैप करके लेके चले गए हैं, और वो आप उसका तहकीकात नहीं कर रहे हैं...
+  - **English (Bhashini):** My child Illegally has been kidnapped by him outside India, and he is not investigating you
 - **Officer (overlapping, 01:08–01:10):** तो आप क्या तमाशा देख रहे हैं क्या वो टाइम पे?
   - **English (Bhashini):** So what spectacle are you watching on time?
 - **Caller (continuing):** ...मैं ऑनलाइन पोस्ट कर रहा हूँ, मेरे साथ जो गलत हुआ वो मैं एफआईआर (FIR) का डिटेल ऑनलाइन पोस्ट कर रहा हूँ, तो आप उसको बोलते कि आप मेरे को एंबेसी से लेके किडनैप... यही, वही हो गया न, तो वो तो बोल ही रहे थे दीपक जी डागा कि "हमारे तो पुलिस में भी बहुत पहुँच है, हम तुमको पुलिस में कस्टडी में मर्डर करवा देंगे।" ऐसा बोला ही है उन्होंने, मेरे को धमकी दी है।
@@ -126,7 +128,7 @@ Officer: Fine, we... we'll handle this the way it needs to be handled. We'll see
 
 **Translation by Gemini:**
 
-Caller: He illegally kidnapped my daughter and took her out of India, and you are not investigating it—
+Caller: He illegally kidnapped my child and took the child out of India, and you are not investigating it—
 
 Officer (overlapping, 01:08–01:10): So what were you doing at that time—watching a spectacle?
 

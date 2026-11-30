@@ -9,15 +9,15 @@
 
 ## Summary
 
-In this video, the speaker alleges that a Kacheguda police officer would not file an FIR for the illegal detention and kidnapping of his daughter and instead told him to delete posts and have his father file the complaint.
+In this video, the speaker alleges that a Kacheguda police officer would not file an FIR for the illegal detention and kidnapping of his child and instead told him to delete posts and have his father file the complaint.
 
-* The speaker alleges that Deepakji Daga had his daughter illegally detained in an office, that she is now outside India, and that a court order requires her return to Indian jurisdiction [00:31]
+* The speaker alleges that Deepakji Daga had his child illegally detained in an office, that the child is now outside India, and that a court order requires the child’s return to Indian jurisdiction [00:31]
 * The speaker alleges that the child was later sent to Abu Dhabi and that this is an international parental child kidnapping case [04:40]
 * The officer says that if the speaker comes to India they can provide him security [00:48]
 * The officer says the speaker should first delete the Instagram and Facebook posts he is putting online [02:06]
 * The officer says that if an FIR is filed, publishing the evidence online tampers with that evidence [03:04]
 * The officer says the speaker's father is in Surat and should come and make a complaint, after the speaker said he did not want his father put at risk [05:39]
-* The speaker says he asked the officer to lodge the FIR, that an email about his daughter went from the Consulate General in Atlanta in June 2025, and he asks what action the police have taken for six or seven months [06:11]
+* The speaker says he asked the officer to lodge the FIR, that an email about his child went from the Consulate General in Atlanta in June 2025, and he asks what action the police have taken for six or seven months [06:11]
 
 **Search terms:** Kacheguda, FIR एफआईआर, Deepak Daga दीपक डागा, Deepakji Daga दीपक जी डागा, K. D., kidnapping किडनैपिंग, illegal detention, Abu Dhabi अबू धाबी, Surat सूरत, Atlanta, Consulate General, hawala हवाला, Vallabh Kul वल्लभ कुल, vashikaran वशीकरण, WhatsApp
 
@@ -29,7 +29,7 @@ The following transcript was supplied for this recording; overlap and uncertain 
 
 ### Transcript
 
-A personal name is abbreviated as K. D. in the transcript and translations.
+A personal name is abbreviated as K. D. References to the child are gender-neutral; original-language text has been edited for privacy.
 
 *(00:00 – 00:16: Phone ringing)*
 
@@ -37,14 +37,14 @@ A personal name is abbreviated as K. D. in the transcript and translations.
 - **Officer:** हेलो?
   - **English (Bhashini):** Hello?
   - **English (Bhashini):** Hello?
-- **Caller:** हाँ सर। सॉरी, कट गया दिखता शायद, मुझे लगा आप कॉल करेंगे तो मैंने कॉल कर दिया। तो मैंने आपको वॉट्सऐप पर पूरा डिटेल भेजा है। वो उसमें मेरी बच्ची का इल्लीगल डिटेंशन किया था उसने ऑफिस में, उसका कंप्लेंट है और अभी मेरी बच्ची भारत के बाहर है। कोर्ट का ऑर्डर भी है कि उसको भारत में लेके आओ जूरिसडिक्शन में। तो यह सब काम दीपक जी डागा ने करवाया है। मैंने आपको वॉट्सऐप पे पूरा पुलिस कंप्लेंट दिया है। बहुत सीरियस मैटर है सर, प्लीज़ आप प्लीज़ तहकीकात कीजिए।
+- **Caller:** हाँ सर। सॉरी, कट गया दिखता शायद, मुझे लगा आप कॉल करेंगे तो मैंने कॉल कर दिया। तो मैंने आपको वॉट्सऐप पर पूरा डिटेल भेजा है। वो उसमें मेरी [child] का इल्लीगल डिटेंशन किया था उसने ऑफिस में, उसका कंप्लेंट है और अभी मेरी [child] भारत के बाहर है। कोर्ट का ऑर्डर भी है कि उसको भारत में लेके आओ जूरिसडिक्शन में। तो यह सब काम दीपक जी डागा ने करवाया है। मैंने आपको वॉट्सऐप पे पूरा पुलिस कंप्लेंट दिया है। बहुत सीरियस मैटर है सर, प्लीज़ आप प्लीज़ तहकीकात कीजिए।
   - **English (Bhashini):** Yes sir. Sorry, looks cut off maybe, I thought you would call so I called. So I have sent you all the details on WhatsApp. He did illegal detention of my child in his office, he has a complaint and now my child is out of India. There is also a court order to bring him to India in the jurisdiction. So all this work has been done by Deepak ji Daga. I have given you a full police complaint on WhatsApp. It's a very serious matter sir, please investigate.
 
 **Translation by Gemini:**
 
 Officer: Hello?
 
-Caller: Yes, sir. Sorry, it looks like it got disconnected; I thought you would call back, so I called. I have sent you the complete details on WhatsApp. That includes the complaint about him illegally detaining my daughter in his office, and right now my daughter is outside India. There is also a court order to bring her back to Indian jurisdiction. Deepak Ji Daga got all of this done. I have sent you the complete police complaint on WhatsApp. It is a very serious matter, sir—please, please investigate it.
+Caller: Yes, sir. Sorry, it looks like it got disconnected; I thought you would call back, so I called. I have sent you the complete details on WhatsApp. That includes the complaint about him illegally detaining my child in his office, and right now my child is outside India. There is also a court order to bring the child back to Indian jurisdiction. Deepak Ji Daga got all of this done. I have sent you the complete police complaint on WhatsApp. It is a very serious matter, sir—please, please investigate it.
 
 **[00:47 – 00:52]**
 - **Officer:** एक काम करो दीपक, आप इंडिया आए तो आपको हम सिक्योरिटी प्रोवाइड कर सकते। आप इधर आके कंप्लेंट करो...
@@ -185,7 +185,7 @@ Officer (Telugu, speaking aside while caller talks, 03:23–03:27): ...[muffled 
 
 **[03:28 – 03:32]**
 - **Officer:** हेलो?
-- **Caller:** सर, मैटर सीरियस है यहाँ पे। सर, बच्ची के सेफ्टी का मैटर है सर।
+- **Caller:** सर, मैटर सीरियस है यहाँ पे। सर, [child] के सेफ्टी का मैटर है सर।
   - **English (Bhashini):** Sir, the matter is serious here. Sir, the safety of the child is a matter of concern, sir.
 
 **Translation by Gemini:**
@@ -195,7 +195,7 @@ Officer: Hello?
 Caller: Sir, the matter is serious here. Sir, it's a matter of a child's safety, sir.
 
 **[03:32 – 03:40]**
-- **Officer:** मेरी बात सुनो। एक काम करो। आपको बच्ची के साथ जो हुआ, गलत हुआ बोलके बोल रहे न? हाँ? आपके फादर इंडिया में हीच हैं न?
+- **Officer:** मेरी बात सुनो। एक काम करो। आपको [child] के साथ जो हुआ, गलत हुआ बोलके बोल रहे न? हाँ? आपके फादर इंडिया में हीच हैं न?
   - **English (Bhashini):** Listen to me. Do one thing. Are you talking about what went wrong with your child? Yes? Isn't your father in India?
 
 **Translation by Gemini:**
@@ -203,13 +203,13 @@ Caller: Sir, the matter is serious here. Sir, it's a matter of a child's safety,
 Officer: Listen to me. Do one thing. You're saying what happened to your child is wrong, right? Yes? Your father is right here in India [India mein heech hain na, Deccani emphasis], isn't he?
 
 **[03:40 – 04:48]**
-- **Caller:** नहीं सर, ये पूरा किडनैपिंग के उसमें आता है। उसने फोन कर-कर के मेरी बीवी को परेशान किया। मैं और मेरी बीवी बहुत सुख से रह रहे थे यहाँ पे यूएस में। उसने फोन कर-कर के मेरी बीवी को परेशान किया और वहाँ पे वो ये सुपरस्टिशन करता है सर, ये वशीकरण, सम्मोहन, ये सब तांत्रिक विद्याओं के नाम पे उल्टी-सीधी करके वो परिवार बर्बाद करने की कोशिश करता है। सुपरस्टिशन है सब ये सब। तो उसके बेसिस पे फिर वो मेरी बीवी को बोला कि तू लेके आजा बच्ची को यूएस से इंडिया। तो फिर वो मैंने भेजा। वो मेरी बीवी ने बोला कि "भाई मेरा... मतलब मेरे ससुर जी की तबीयत खराब थी", तो मैंने बोला "ठीक है, तू चले जा", है न? तो मैंने एयरपोर्ट छोड़ दिया उसको। फिर बाद में वो बोली कि एक हफ्ते के बाद में आ जाऊँगी, तो फिर आई नहीं बाद में, क्योंकि ये जो है इसने वो गलत सब कर दिया उसको, समझा दिया और ये सब सर ये सुपरस्टिशन के नाम पे तांत्रिक के वशीकरण, सम्मोहन, उच्चाटन ये सब क्रियाएँ करवाते हैं। और ये तो लिखा भी है, ये तो एडवोकेट आशीष ने बोला है वल्लभकुल में होता है ये, सब यूट्यूब पे सारी लेडीज़ आ-आ के बोल रही हैं ऐसा-ऐसा करते हैं, परिवार तोड़ने की कोशिश करते हैं ये लोग। तो उसके बाद में फिर बाद में इसको अबू धाबी भिजवा दिया मेरी बच्ची को। सर, ये किडनैपिंग, इंटरनेशनल पैरेंटल चाइल्ड किडनैपिंग का केस है। बहुत सीवियर मैटर है। सारा डिटेल्स मैंने आपको दिया है पीडीएफ में...
+- **Caller:** नहीं सर, ये पूरा किडनैपिंग के उसमें आता है। उसने फोन कर-कर के मेरी बीवी को परेशान किया। मैं और मेरी बीवी बहुत सुख से रह रहे थे यहाँ पे यूएस में। उसने फोन कर-कर के मेरी बीवी को परेशान किया और वहाँ पे वो ये सुपरस्टिशन करता है सर, ये वशीकरण, सम्मोहन, ये सब तांत्रिक विद्याओं के नाम पे उल्टी-सीधी करके वो परिवार बर्बाद करने की कोशिश करता है। सुपरस्टिशन है सब ये सब। तो उसके बेसिस पे फिर वो मेरी बीवी को बोला कि तू लेके आजा [child] को यूएस से इंडिया। तो फिर वो मैंने भेजा। वो मेरी बीवी ने बोला कि "भाई मेरा... मतलब मेरे ससुर जी की तबीयत खराब थी", तो मैंने बोला "ठीक है, तू चले जा", है न? तो मैंने एयरपोर्ट छोड़ दिया उसको। फिर बाद में वो बोली कि एक हफ्ते के बाद में आ जाऊँगी, तो फिर आई नहीं बाद में, क्योंकि ये जो है इसने वो गलत सब कर दिया उसको, समझा दिया और ये सब सर ये सुपरस्टिशन के नाम पे तांत्रिक के वशीकरण, सम्मोहन, उच्चाटन ये सब क्रियाएँ करवाते हैं। और ये तो लिखा भी है, ये तो एडवोकेट आशीष ने बोला है वल्लभकुल में होता है ये, सब यूट्यूब पे सारी लेडीज़ आ-आ के बोल रही हैं ऐसा-ऐसा करते हैं, परिवार तोड़ने की कोशिश करते हैं ये लोग। तो उसके बाद में फिर बाद में इसको अबू धाबी भिजवा दिया मेरी [child] को। सर, ये किडनैपिंग, इंटरनेशनल पैरेंटल चाइल्ड किडनैपिंग का केस है। बहुत सीवियर मैटर है। सारा डिटेल्स मैंने आपको दिया है पीडीएफ में...
   - **English (Bhashini):** No sir, it all comes down to kidnapping. He called and harassed my wife. My wife and I were very happy living here in the US. He called and harassed my wife and there he does this superstition sir, this vashikaran, hypnosis, all in the name of tantrik vidyas, he tries to ruin the family. Superstition is all of these. So on the basis of that, then he told my wife that you take the child from the US to India. And then I sent it. That my wife said that "Bhai my .......... means my father-in-law was unwell," so I said "Okay, you go away," right? So I left him at the airport. Then later she said that she will come after a week, then she did not come later, because this is what made her do all that wrong, explained to her and all these sirs do all these actions of tantric charm, hypnosis, elimination in the name of superstition. And this is also written, this is what advocate Ashish has said, Vallabhkul mein hota hai yeh, sab YouTube pe saari ladies aa-aa ke bol rahi hai aisa - these people do this, try to break the family. So after that, I later sent it to Abu Dhabi for my baby. Sir, this is a case of kidnapping, international parental child kidnapping. It is a very serious matter. I have given you all the details in PDF ..........
 - **Officer *(interjecting briefly at 03:45)*:** एक काम करो...
 
 **Translation by Gemini:**
 
-Caller: No sir, this falls squarely under kidnapping. He kept calling and harassing my wife. My wife and I were living very happily here in the US. He kept calling and troubling my wife, and there he practices superstition, sir—doing bizarre things in the name of tantric rituals like vashikaran [subjugation], sammohan [enthrallment/hypnotism] to try to destroy families. It's all superstition. On that basis, he told my wife to bring the child from the US to India. So I let her go. My wife said her father-in-law [or: my father-in-law] was unwell, so I said, "Okay, go ahead," right? I dropped her at the airport. Later she said she would return in a week, and then she didn't come back, because this man manipulated her and had these tantric rituals—vashikaran, sammohan, uchchatan [ritual banishment/alienation]—performed. And this is even documented—Advocate Ashish has said this happens in Vallabhkul, and women are coming on YouTube saying they do this and try to break families. And after that, he had my daughter sent to Abu Dhabi. Sir, this is kidnapping—an international parental child kidnapping case. It is a very severe matter. I have given you all the details in the PDF—
+Caller: No sir, this falls squarely under kidnapping. He kept calling and harassing my wife. My wife and I were living very happily here in the US. He kept calling and troubling my wife, and there he practices superstition, sir—doing bizarre things in the name of tantric rituals like vashikaran [subjugation], sammohan [enthrallment/hypnotism] to try to destroy families. It's all superstition. On that basis, he told my wife to bring the child from the US to India. So I let her go. My wife said her father-in-law [or: my father-in-law] was unwell, so I said, "Okay, go ahead," right? I dropped her at the airport. Later she said she would return in a week, and then she didn't come back, because this man manipulated her and had these tantric rituals—vashikaran, sammohan, uchchatan [ritual banishment/alienation]—performed. And this is even documented—Advocate Ashish has said this happens in Vallabhkul, and women are coming on YouTube saying they do this and try to break families. And after that, he had my child sent to Abu Dhabi. Sir, this is kidnapping—an international parental child kidnapping case. It is a very severe matter. I have given you all the details in the PDF—
 
 Officer (interjecting briefly at 03:45): Do one thing...
 
@@ -220,7 +220,7 @@ Officer (interjecting briefly at 03:45): Do one thing...
   - **English (Bhashini):** Because if you take this case up today ..........
 - **Officer *(overlapping)*:** एक काम करो... अरे यार, एक काम करो भाई! आपके फादर इंडिया में हैं न? इंडिया में हैं न? सूरत में हैं न?
   - **English (Bhashini):** Do one thing .......... Hey man, do one thing bro! Your father is in India, right? Are you in India? Are you in Surat?
-- **Caller *(overlapping)*:** हाँ, नहीं... मेरी बात समझिए, बहुत सीरियस मैटर है। अगर ये मामला ऊपर तक गया न, ये न्यूज़ में आएगा। न्यूज़ में आएगा तो सबको जो भी मामले में हैं, सब क्वेश्चन होएँगे कि भाई जब बच्ची के सेफ्टी का मैटर है तो तुमने ऑनलाइन पोस्ट, ऑनलाइन पोस्ट पे क्यों ध्यान दिया — ऐसा पूछेंगे सब।
+- **Caller *(overlapping)*:** हाँ, नहीं... मेरी बात समझिए, बहुत सीरियस मैटर है। अगर ये मामला ऊपर तक गया न, ये न्यूज़ में आएगा। न्यूज़ में आएगा तो सबको जो भी मामले में हैं, सब क्वेश्चन होएँगे कि भाई जब [child] के सेफ्टी का मैटर है तो तुमने ऑनलाइन पोस्ट, ऑनलाइन पोस्ट पे क्यों ध्यान दिया — ऐसा पूछेंगे सब।
   - **English (Bhashini):** Yes, no .......... get my point, it's a very serious matter. If this case does not go up, it will be in the news. When it comes to the news, everyone will have questions about whatever the case is, brother, when it is a matter of the child's safety, why did you pay attention to the online post, online post - everyone will ask this.
 
 **Translation by Gemini:**
@@ -290,14 +290,14 @@ Caller: No sir, I cannot send him, because if they do something wrong to my fath
 Officer: So then you don't file a complaint, you don't do anything, you don't want to take any risk... yet you want the work done. Is that how it works?
 
 **[05:55 – 06:21]**
-- **Caller:** नहीं सर, देखो मैटर ऐसा है कि पुलिस के वेबसाइट पे खुद बोला है कि आप ईमेल भेज दीजिए। मैंने भेज दिया ईमेल। एंबेसी से ईमेल चला गया है। एंबेसी का भी तो रिस्पेक्ट होना चाहिए न! कॉन्सुलट जनरल जो अटलांटा एंबेसी है वहाँ से ईमेल गया है। मेरी बच्ची *[अस्पष्ट / glitch]* के रिलेटेड एंबेसी से ईमेल गया है जून 2025 को। क्या एक्शन लिया गया है, आप बताइए? आप पूछेंगे, न्यूज़ में आएगा तो पूछेंगे कि भाई पुलिस ने क्या एक्शन लिया? बच्ची के सेफ्टी का मामला है। छह-सात महीने से क्या एक्शन लिया गया है? पूछेंगे लोग।
+- **Caller:** नहीं सर, देखो मैटर ऐसा है कि पुलिस के वेबसाइट पे खुद बोला है कि आप ईमेल भेज दीजिए। मैंने भेज दिया ईमेल। एंबेसी से ईमेल चला गया है। एंबेसी का भी तो रिस्पेक्ट होना चाहिए न! कॉन्सुलट जनरल जो अटलांटा एंबेसी है वहाँ से ईमेल गया है। मेरी [child] *[अस्पष्ट / glitch]* के रिलेटेड एंबेसी से ईमेल गया है जून 2025 को। क्या एक्शन लिया गया है, आप बताइए? आप पूछेंगे, न्यूज़ में आएगा तो पूछेंगे कि भाई पुलिस ने क्या एक्शन लिया? [child] के सेफ्टी का मामला है। छह-सात महीने से क्या एक्शन लिया गया है? पूछेंगे लोग।
   - **English (Bhashini):** No sir, look, the matter is that on the police website itself has said that you send the email. I sent an email. The email from the embassy is gone. Even the embassy should be respected! The email is from the Consulate General which is the Atlanta Embassy. My baby * [ambiguous / glitch] * has an email from a related embassy dated June 2025. What action has been taken, you tell me? You will ask, if you come to the news, what action did the brother police take? It is a matter of the child's safety. What action has been taken for six-seven months? People will ask.
 
 *(06:22 – 06:36: Silence / ambient movement noise, call ends.)*
 
 **Translation by Gemini:**
 
-Caller: No sir, look, the thing is the police website itself says to send an email. I sent the email. An email has gone from the embassy too. The embassy should be respected, right? An email was sent from the Consulate General—the Atlanta embassy. An email regarding my daughter [indistinct / glitch] was sent from the embassy in June 2025. What action has been taken, tell me? People will ask—when it comes in the news, they will ask what action the police took. It's a matter of a child's safety. What action has been taken over six or seven months? People will ask.
+Caller: No sir, look, the thing is the police website itself says to send an email. I sent the email. An email has gone from the embassy too. The embassy should be respected, right? An email was sent from the Consulate General—the Atlanta embassy. An email regarding my child [indistinct / glitch] was sent from the embassy in June 2025. What action has been taken, tell me? People will ask—when it comes in the news, they will ask what action the police took. It's a matter of a child's safety. What action has been taken over six or seven months? People will ask.
 
 ## Related police call
 
@@ -317,17 +317,17 @@ Caller: No sir, look, the thing is the police website itself says to send an ema
 [00:22](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=22s) I have sent you the complete details on WhatsApp,  
 मैंने आपको WhatsApp पर पूरा डिटेल भेजा  
 
-[00:24](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=24s) in that, the illegal detention of my daughter  
-है वो उसमें मेरी बच्ची का इललीगल डिटेंशन  
+[00:24](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=24s) in that, the illegal detention of my child  
+है वो उसमें मेरी [child] का इललीगल डिटेंशन  
 Tags: Minor abuse
 
 [00:28](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=28s) that he did in the office, there is a complaint about it,  
 किया था उसने ऑफिस में उसका कंप्लेंट है  
 
-[00:31](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=31s) and right now my daughter is outside India. There is a court  
-और अभी मेरी बच्ची भारत के बाहर है। कोर्ट  
+[00:31](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=31s) and right now my child is outside India. There is a court  
+और अभी मेरी [child] भारत के बाहर है। कोर्ट  
 
-[00:34](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=34s) order as well to bring her back to India  
+[00:34](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=34s) order as well to bring the child back to India  
 का आर्डर भी है कि उसको भारत में लेके आओ  
 
 [00:36](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=36s) into jurisdiction. So all this work Deepak ji  
@@ -578,14 +578,14 @@ WhatsApp मैसेज भेजा ठीक है वो WhatsApp
 डाला  
 
 [03:29](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=209s) Sir, the matter is serious here, sir, it's about the child's  
-सर मैटर सीरियस है यहां पे सर बच्ची के  
+सर मैटर सीरियस है यहां पे सर [child] के  
 Tags: Minor abuse
 
 [03:31](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=211s) safety, sir.  
 सेफ्टी का मैटर है सर  
 
 [03:32](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=212s) Listen to me, do one thing, you are saying that  
-मेरी बात सुनो एक एक काम करो आपको बच्ची  
+मेरी बात सुनो एक एक काम करो आपको [child]  
 
 [03:35](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=215s) what happened to the child was wrong,  
 के साथ जो हुआ गलत हुआ बोल के बोल रहे है  
@@ -628,7 +628,7 @@ Tags: Minor abuse
 पे फिर वो मेरी मेरी बीवी को बोला कि तू  
 
 [04:04](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=244s) bring the child from the US to India." So then  
-लेके आजा बच्ची को यूएस से इंडिया। तो फिर  
+लेके आजा [child] को यूएस से इंडिया। तो फिर  
 
 [04:06](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=246s) I sent her, my wife said that,  
 वो मैंने भेजा वो मेरी बीवी ने बोला कि  
@@ -675,8 +675,8 @@ YouTube पे सारी लेडिया यहां आ के बोल
 [04:37](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=277s) People do this, so after that, then later  
 करते हैं लोग तो उसके बाद में फिर बाद में  
 
-[04:40](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=280s) he had her sent to Abu Dhabi, my daughter.  
-इसको अबू धाबी भिजवा दिया मेरी बच्ची को  
+[04:40](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=280s) he had my child sent to Abu Dhabi.  
+इसको अबू धाबी भिजवा दिया मेरी [child] को  
 Tags: Minor abuse
 
 [04:43](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=283s) Sir, kidnapping, it is an international parental child  
@@ -806,8 +806,8 @@ Tags: Police / FIR refusal
 [06:06](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=366s) embassy, an email has gone from there.  
 एम्बेसी है वहां से ईमेल गया है।  
 
-[06:08](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=368s) Regarding my daughter, an email from the embassy  
-मेरी बच्ची के रिलेटेड एम्बेसी से ईमेल  
+[06:08](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=368s) Regarding my child, an email from the embassy  
+मेरी [child] के रिलेटेड एम्बेसी से ईमेल  
 
 [06:11](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=371s) was sent in June 2025. What action was taken?  
 गया है। जून 2025 को क्या एक्शन लिया गया?  
@@ -820,7 +820,7 @@ Tags: Police / FIR refusal
 Tags: Police / FIR refusal
 
 [06:17](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=377s) It is a matter of a child's safety. For six or seven months,  
-बच्ची के सेफ्टी का मामला है। छ सात महीने  
+[child] के सेफ्टी का मामला है। छ सात महीने  
 Tags: Minor abuse
 
 [06:19](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=379s) what action has been taken?" People will ask.  
