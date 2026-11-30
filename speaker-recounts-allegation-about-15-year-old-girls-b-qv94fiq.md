@@ -15,12 +15,18 @@ The speaker recounts a written allegation that a haveli religious leader kissed 
 
 **1.** [05:10](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=310s) · Flags: child_sexual_abuse
 
+[05:00](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=300s) A Vaishnav wrote to him, saying…<br>
+ભળવાઓ એટલે એ બચારા એક વૈષ્ણવ છે એમને લખ્યું કે
+
+[05:05](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=305s) “Brother, the Bawa of that haveli…”<br>
+ભાઈ એ હવેલીના બાવા
+
 [05:10](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=310s) After Rajbhog and Anavasar, he kisses and embraces 15-year-old girls.<br>
 રાજભોગ રાજભોગ થયા અનવસર પછી 15 વર્ષની છોકરીઓને કિસ કરે છે અને ગળે લગાડે છે 15
 
 The speaker introduces this as something a Vaishnav wrote to him. The automatic captions repeat words and may contain errors.
 
-Tags: Minor abuse, Sexual misconduct, Goswami / Bawa, Haveli, Hearsay
+Tags: Minor abuse, Goswami / Bawa, Haveli, Victim silencing, Hearsay
 
 **Search terms:** 15-year-old girls / 15 વર્ષની છોકરીઓ; Rajkot / રાજકોટ; haveli / હવેલી; Bawa / બાવા; Rajbhog / રાજભોગ; Anavasar / અનવસર.
 
@@ -154,19 +160,22 @@ Tags: Minor abuse, Sexual misconduct, Goswami / Bawa, Haveli, Hearsay
 
 [05:00](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=300s) ભળવાઓ એટલે એ બચારા એક વૈષ્ણવ છે એમને
 
-[05:00](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=300s) ભળવાઓ એટલે એ બચારા એક વૈષ્ણવ છે એમને લખ્યું કે
+[05:00](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=300s) A Vaishnav wrote to him, saying…<br>
+ભળવાઓ એટલે એ બચારા એક વૈષ્ણવ છે એમને લખ્યું કે
 
 [05:02](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=302s) લખ્યું કે
 
 [05:02](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=302s) લખ્યું કે ભાઈ એ હવેલીના બાવા
 
-[05:05](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=305s) ભાઈ એ હવેલીના બાવા
+[05:05](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=305s) “Brother, the Bawa of that haveli…”<br>
+ભાઈ એ હવેલીના બાવા
 
 [05:05](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=305s) ભાઈ એ હવેલીના બાવા રાજભોગ રાજભોગ થયા અનવસર પછી 15 વર્ષની
 
 [05:10](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=310s) રાજભોગ રાજભોગ થયા અનવસર પછી 15 વર્ષની
 
-[05:10](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=310s) રાજભોગ રાજભોગ થયા અનવસર પછી 15 વર્ષની છોકરીઓને કિસ કરે છે અને ગળે લગાડે છે 15
+[05:10](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=310s) After Rajbhog and Anavasar, he kisses and embraces 15-year-old girls.<br>
+રાજભોગ રાજભોગ થયા અનવસર પછી 15 વર્ષની છોકરીઓને કિસ કરે છે અને ગળે લગાડે છે 15
 
 [05:16](https://www.youtube.com/watch?v=_B-Qv94FIoQ&t=316s) છોકરીઓને કિસ કરે છે અને ગળે લગાડે છે 15
 

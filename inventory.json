@@ -9,8 +9,7 @@
     "total_entries": 137,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
-    "missing_fields": "A field left out of an entry has no value; a missing location means not stated.",
-    "claim_convention": "Claims in new entries are the speaker's allegations or statements; the prefix 'Alleges that' is omitted."
+    "missing_fields": "A field left out of an entry has no value; a missing location means not stated."
   },
   "entries": [
     {
@@ -1796,13 +1795,13 @@
       "language": "gu",
       "published_date": "2024-09-03",
       "duration_seconds": 6255,
-      "summary_en": "The speaker recounts alleged sexual exploitation and suicide. In a separate Godhra account, he alleges that a Bawa asked to be sent a girl aged about 13–14 and that she and her mother later died by suicide. He also describes alleged video-based blackmail.",
+      "summary_en": "The speaker recounts alleged sexual exploitation and suicide. In a separate account, he alleges that a Bawa asked to be sent a girl aged about 13–14 and that she and her mother later died by suicide. He also describes alleged video-based blackmail.",
       "claims": [
-        "A woman was subjected to angikar, became pregnant, and later died by suicide.",
-        "In a separate Godhra account, a Bawa asked a mother to send her daughter, described as around 13–14, to him for alleged sexual use.",
-        "The mother and daughter later died by suicide.",
-        "A sexual recording was allegedly used to threaten disclosure to a woman’s husband, and she returned repeatedly.",
-        "The speaker says he has clips in which a woman describes encounters with Vaishnavs and Balaks; their ages are not established."
+        "Alleges that a woman was subjected to angikar, became pregnant, and later died by suicide.",
+        "Alleges that, in a separate account, a Bawa asked a mother to send her daughter, described as around 13–14, to him for alleged sexual use.",
+        "Alleges that the mother and daughter later died by suicide.",
+        "Alleges that a sexual recording was used to threaten disclosure to a woman’s husband, and that she returned repeatedly.",
+        "Alleges that he has clips in which a woman describes encounters with Vaishnavs and Balaks; their ages are not established."
       ],
       "tags": [
         "Angikar",
@@ -6385,16 +6384,16 @@
       ],
       "summary_en": "The speaker recounts a written allegation that a haveli religious leader kissed and embraced 15-year-old girls. He also says he complained to police and alleges that associates threatened the person who wrote to him.",
       "claims": [
-        "A Vaishnav wrote to the speaker about the conduct of a haveli religious leader.",
-        "The religious leader kissed and embraced girls aged 15 after Rajbhog and Anavasar.",
-        "The speaker says that associates of the religious leader threatened the person who wrote to him.",
-        "The speaker says he made a complaint to the Rajkot police commissioner."
+        "Alleges that a Vaishnav wrote to the speaker about a Bawa’s conduct.",
+        "Alleges that the letter says the Bawa kisses and hugs girls aged 15 after Rajbhog and Anavasar.",
+        "Alleges that associates of the Bawa threatened the letter writer.",
+        "The speaker says he complained to the police in Rajkot."
       ],
       "tags": [
         "Minor abuse",
-        "Sexual misconduct",
         "Goswami / Bawa",
         "Haveli",
+        "Victim silencing",
         "Hearsay"
       ],
       "flags": [

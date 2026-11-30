@@ -90,14 +90,14 @@ Tags: Angikar, Grooming, Minor abuse
 [72:41](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4361s) 50 different Vaishnavs  
 અલગ અલગ આટલા 50 વૈષ્ણવો સાથે  
 
-[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 Balaks [religious title; ages not established], and I still<br>
+[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 Balaks [members of the Goswami lineage; ages not stated], and I still<br>
 અને 16 બાળકો સાથે જઈ આવી છું અને બસ મારે  
 
 [72:49](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4369s) have 64 Vaishnavs left to do—or 84 Vaishnavs…”  
 તો હજુ 64 વૈષ્ણવો કરવાના છે કે 84 વૈષ્ણવ  
 Tags: Angikar, Sexual misconduct
 
-**Context:** The captions later use the religious title “Balak.” The referents' ages are not established by this passage.
+**Context:** The captions later use the religious title “Balak.” The referents' ages are not established by this passage. Flags for this window were revised after review.
 
 **5.** [59:38](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3578s) · Flags: child_sexual_abuse, child_harm_nonsexual
 
@@ -114,17 +114,17 @@ The speaker recounts that the girl was about 13–14 when a Bawa asked her mothe
 
 Tags: Minor abuse, Sexual misconduct, Hearsay
 
-**6.** [1:04:20](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3860s) · Flags: blackmail_extortion
+**6.** [64:20](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3860s) · Flags: blackmail_extortion
 
 The speaker recounts an alleged incident involving multiple men and says a woman was threatened that a video would be shown to her husband. He says she returned repeatedly. The captions do not establish her age.
 
-[1:04:35](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3875s) She was sent a video: “Now tell me…”<br>
+[64:35](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3875s) She was sent a video: “Now tell me…”<br>
 નથી આવું તેને વિડીયો મોકલાયો કે બોલો હવે
 
-[1:04:37](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3877s) “…shall I show this video to your husband?” Then…<br>
+[64:37](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3877s) “…shall I show this video to your husband?” Then…<br>
 આ વિડીયો તારા વરને બતાવું એટલે પેશી પછી
 
-[1:04:40](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3880s) that woman went eight to ten times, and then…<br>
+[64:40](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3880s) that woman went eight to ten times, and then…<br>
 પેલી બેન આઠ થી 10 વખત ગઈ અને પછી બાવાની
 
 Tags: Blackmail, Sexual misconduct, Hearsay
@@ -2353,15 +2353,18 @@ Tags: Grooming, Rape, Minor abuse, Sexual misconduct
 
 [59:42](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3582s) 14 વર્ષની 13 14  
 
-[59:44](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3584s) વર્ષની હવે બાવાએ શું કીધું આને મારી પાસે  
+[59:44](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3584s) years old. Now what did the Bawa say? “To me…”<br>
+વર્ષની હવે બાવાએ શું કીધું આને મારી પાસે
 
-[59:47](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3587s) મોકલ એટલે પેલી ફટકી અરે કે છે તે એને  
+[59:47](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3587s) “…send her.” The woman became upset and said…<br>
+મોકલ એટલે પેલી ફટકી અરે કે છે તે એને
 
 [59:50](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3590s) ખોળામાં ઉછળીને ઉછાળી છે હું તારી હાથે  
 
 [59:52](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3592s) સૂતી હતી અને તો મારી છોકરી તો તારી પાસે  
 
-[59:54](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3594s) ખોળામાં ઉછળી છે તું હવે આને વાપરવાની વાત  
+[59:54](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3594s) “She grew up in your lap, and now you are talking about using her…”<br>
+ખોળામાં ઉછળી છે તું હવે આને વાપરવાની વાત
 
 [59:57](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3597s) કરે છે ત્યારે પેલીને ચમકી કે આ તો લોચો  
 
@@ -2540,11 +2543,14 @@ Tags: Angikar, Grooming, Minor abuse
 
 [64:33](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3873s) બીજી વખત માટે ના પાડી દીધી કે ના મારે  
 
-[64:35](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3875s) નથી આવું તેને વિડીયો મોકલાયો કે બોલો હવે  
+[64:35](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3875s) She was sent a video: “Now tell me…”<br>
+નથી આવું તેને વિડીયો મોકલાયો કે બોલો હવે
 
-[64:37](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3877s) આ વિડીયો તારા વરને બતાવું એટલે પેશી પછી  
+[64:37](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3877s) “…shall I show this video to your husband?” Then…<br>
+આ વિડીયો તારા વરને બતાવું એટલે પેશી પછી
 
-[64:40](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3880s) પેલી બેન આઠ થી 10 વખત ગઈ અને પછી બાવાની  
+[64:40](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3880s) that woman went eight to ten times, and then…<br>
+પેલી બેન આઠ થી 10 વખત ગઈ અને પછી બાવાની
 
 [64:43](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3883s) જગ્યા પેલો જ વાપરતો હતો એટલે તમે સમજી લો  
 
@@ -2842,7 +2848,7 @@ Tags: Angikar, Grooming, Minor abuse
 [72:41](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4361s) 50 different Vaishnavs  
 અલગ અલગ આટલા 50 વૈષ્ણવો સાથે  
 
-[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 Balaks [religious title; ages not established], and I still<br>
+[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 Balaks [members of the Goswami lineage; ages not stated], and I still<br>
 અને 16 બાળકો સાથે જઈ આવી છું અને બસ મારે  
 
 [72:49](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4369s) have 64 Vaishnavs left to do—or 84 Vaishnavs…”  
