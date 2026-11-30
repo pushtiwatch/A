@@ -5,11 +5,12 @@
       "md": "https://github.com/pushtiwatch/A/blob/main/{md_slug}.md"
     },
     "version": "1.0",
-    "last_updated": "2026-11-29",
-    "total_entries": 136,
+    "last_updated": "2026-11-30",
+    "total_entries": 137,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
-    "missing_fields": "A field left out of an entry has no value; a missing location means not stated."
+    "missing_fields": "A field left out of an entry has no value; a missing location means not stated.",
+    "claim_convention": "Claims in new entries are the speaker's allegations or statements; the prefix 'Alleges that' is omitted."
   },
   "entries": [
     {
@@ -1795,12 +1796,13 @@
       "language": "gu",
       "published_date": "2024-09-03",
       "duration_seconds": 6255,
-      "summary_en": "The speaker alleges that a woman became pregnant after an encounter with a Bawa and later died by suicide, and separately alleges that a woman and her daughter died by suicide. The speaker also claims to possess clips containing a woman’s statements about encounters with Vaishnavs and children.",
+      "summary_en": "The speaker recounts alleged sexual exploitation and suicide. In a separate Godhra account, he alleges that a Bawa asked to be sent a girl aged about 13–14 and that she and her mother later died by suicide. He also describes alleged video-based blackmail.",
       "claims": [
-        "Alleges that a woman was subjected to angikar and spent seven days with a Bawa.",
-        "Alleges that the woman became pregnant and later died by suicide.",
-        "Alleges that another woman and her daughter died by suicide.",
-        "Alleges that a woman in a clip described encounters with 50 Vaishnavs and 16 children."
+        "A woman was subjected to angikar, became pregnant, and later died by suicide.",
+        "In a separate Godhra account, a Bawa asked a mother to send her daughter, described as around 13–14, to him for alleged sexual use.",
+        "The mother and daughter later died by suicide.",
+        "A sexual recording was allegedly used to threaten disclosure to a woman’s husband, and she returned repeatedly.",
+        "The speaker says he has clips in which a woman describes encounters with Vaishnavs and Balaks; their ages are not established."
       ],
       "tags": [
         "Angikar",
@@ -6370,6 +6372,43 @@
         "sexual exploitation / यौन शोषण"
       ],
       "md_slug": "speakers-discuss-liquor-and-allege-exploitation-t4mi3z2wt4q"
+    },
+    {
+      "youtube_id": "_B-Qv94FIoQ",
+      "title_gu": "વ્યાભિચારી ઓ ડરી જજો-----ગબ્બર IS BACK",
+      "title_en": "Speaker Recounts Allegation Concerning 15-Year-Old Girls",
+      "language": "gu",
+      "published_date": "2025-04-21",
+      "duration_seconds": 628,
+      "location": [
+        "Rajkot"
+      ],
+      "summary_en": "The speaker recounts a written allegation that a haveli religious leader kissed and embraced 15-year-old girls. He also says he complained to police and alleges that associates threatened the person who wrote to him.",
+      "claims": [
+        "A Vaishnav wrote to the speaker about the conduct of a haveli religious leader.",
+        "The religious leader kissed and embraced girls aged 15 after Rajbhog and Anavasar.",
+        "The speaker says that associates of the religious leader threatened the person who wrote to him.",
+        "The speaker says he made a complaint to the Rajkot police commissioner."
+      ],
+      "tags": [
+        "Minor abuse",
+        "Sexual misconduct",
+        "Goswami / Bawa",
+        "Haveli",
+        "Hearsay"
+      ],
+      "flags": [
+        "child_sexual_abuse"
+      ],
+      "keywords": [
+        "15-year-old girls / 15 વર્ષની છોકરીઓ",
+        "Rajkot / રાજકોટ",
+        "haveli / હવેલી",
+        "Bawa / બાવા",
+        "Rajbhog / રાજભોગ",
+        "Anavasar / અનવસર"
+      ],
+      "md_slug": "speaker-recounts-allegation-about-15-year-old-girls-b-qv94fiq"
     }
   ]
 }

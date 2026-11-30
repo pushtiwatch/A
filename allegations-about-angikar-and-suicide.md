@@ -9,7 +9,7 @@
 
 ## Summary
 
-The speaker alleges that a woman became pregnant after an encounter with a Bawa and later died by suicide, and separately alleges that a woman and her daughter died by suicide. The speaker also claims to possess clips containing a woman’s statements about encounters with Vaishnavs and children.
+The speaker recounts an allegation that a woman became pregnant after an encounter with a Bawa and later died by suicide. In a separate account, he alleges that a Bawa asked to be sent a girl aged about 13–14 and that the girl and her mother later died by suicide. He also describes alleged threats to distribute sexual recordings.
 
 ## Top allegations
 
@@ -76,7 +76,7 @@ Tags: Angikar, Grooming, Rape, Minor abuse, Sexual misconduct
 બાવાનો રસ લઈ લેશો એટલે વાયદા પડશે ચોદ્યા  
 Tags: Angikar, Grooming, Minor abuse
 
-**4.** [72:33](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4353s) · Flags: gang_rape, child_sexual_abuse, group_sexual_ritual, angikar, first_hand  
+**4.** [72:33](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4353s) · Flags: angikar
 
 [72:33](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4353s) …and let me tell you, I have  
 રહીએ અને અને તમને કહું મારી પાસે  
@@ -90,12 +90,44 @@ Tags: Angikar, Grooming, Minor abuse
 [72:41](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4361s) 50 different Vaishnavs  
 અલગ અલગ આટલા 50 વૈષ્ણવો સાથે  
 
-[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 children, and I still  
+[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 Balaks [religious title; ages not established], and I still<br>
 અને 16 બાળકો સાથે જઈ આવી છું અને બસ મારે  
 
 [72:49](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4369s) have 64 Vaishnavs left to do—or 84 Vaishnavs…”  
 તો હજુ 64 વૈષ્ણવો કરવાના છે કે 84 વૈષ્ણવ  
-Tags: Angikar, Rape, Minor abuse, Sexual misconduct
+Tags: Angikar, Sexual misconduct
+
+**Context:** The captions later use the religious title “Balak.” The referents' ages are not established by this passage.
+
+**5.** [59:38](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3578s) · Flags: child_sexual_abuse, child_harm_nonsexual
+
+The speaker recounts that the girl was about 13–14 when a Bawa asked her mother to send her to him; the mother objects that he is talking about using her. He later alleges that the mother and daughter died by suicide. The account does not establish that the requested conduct occurred.
+
+[59:44](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3584s) years old. Now what did the Bawa say? “To me…”<br>
+વર્ષની હવે બાવાએ શું કીધું આને મારી પાસે
+
+[59:47](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3587s) “…send her.” The woman became upset and said…<br>
+મોકલ એટલે પેલી ફટકી અરે કે છે તે એને
+
+[59:54](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3594s) “She grew up in your lap, and now you are talking about using her…”<br>
+ખોળામાં ઉછળી છે તું હવે આને વાપરવાની વાત
+
+Tags: Minor abuse, Sexual misconduct, Hearsay
+
+**6.** [1:04:20](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3860s) · Flags: blackmail_extortion
+
+The speaker recounts an alleged incident involving multiple men and says a woman was threatened that a video would be shown to her husband. He says she returned repeatedly. The captions do not establish her age.
+
+[1:04:35](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3875s) She was sent a video: “Now tell me…”<br>
+નથી આવું તેને વિડીયો મોકલાયો કે બોલો હવે
+
+[1:04:37](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3877s) “…shall I show this video to your husband?” Then…<br>
+આ વિડીયો તારા વરને બતાવું એટલે પેશી પછી
+
+[1:04:40](https://www.youtube.com/watch?v=HB18nxM-8j0&t=3880s) that woman went eight to ten times, and then…<br>
+પેલી બેન આઠ થી 10 વખત ગઈ અને પછી બાવાની
+
+Tags: Blackmail, Sexual misconduct, Hearsay
 
 **Search terms:** angikar / અંગીકાર / अंगीकार, haveli / હવેલી, Vraj yatra / વ્રજયાત્રા, Bawa / બાવા, Vaishnav / વૈષ્ણવ, Pushtimarg / પુષ્ટિમાર્ગ, satsang / સત્સંગ, Junagadh / જુનાગઢ, vyabhichar / વ્યાભિચાર / व्यभिचार, charan sparsh / ચરણ સ્પર્શ, murder / death, gang rape / સામૂહિક બળાત્કાર
 
@@ -2810,7 +2842,7 @@ Tags: Angikar, Grooming, Minor abuse
 [72:41](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4361s) 50 different Vaishnavs  
 અલગ અલગ આટલા 50 વૈષ્ણવો સાથે  
 
-[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 children, and I still  
+[72:45](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4365s) and 16 Balaks [religious title; ages not established], and I still<br>
 અને 16 બાળકો સાથે જઈ આવી છું અને બસ મારે  
 
 [72:49](https://www.youtube.com/watch?v=HB18nxM-8j0&t=4369s) have 64 Vaishnavs left to do—or 84 Vaishnavs…”  
