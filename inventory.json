@@ -9,7 +9,8 @@
     "total_entries": 138,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
-    "missing_fields": "A field left out of an entry has no value; a missing location means not stated."
+    "missing_fields": "A field left out of an entry has no value; a missing location means not stated.",
+    "claim_convention": "Summaries and claims describe speakers’ statements, not independently verified facts. Preserve reported uncertainty and attribution to other sources."
   },
   "entries": [
     {
@@ -21,11 +22,11 @@
       "duration_seconds": 466,
       "summary_en": "In this video, the speaker asks Vaishnavs not to question women who speak about angikar, and alleges that haveli associates and even her own guru use women.",
       "claims": [
-        "Alleges that at two different havelis, people close to the Baba said they would do her two-and-a-half-year-old daughter's Naam Nivedan only if she took Brahma Sambandh again.",
-        "Alleges that the guru who gave her the Brahma Sambandh mantra also has the habit of using women.",
-        "Alleges that she has seen Vaishnavs who visit the haveli weekly being slowly lured in.",
-        "Alleges that people who stay close to the Bawas each have several affairs.",
-        "Alleges that men have no right to question a woman who comes forward about what happened to her."
+        "At two different havelis, people close to the Baba said they would do her two-and-a-half-year-old daughter's Naam Nivedan only if she took Brahma Sambandh again.",
+        "The guru who gave her the Brahma Sambandh mantra also has the habit of using women.",
+        "She has seen Vaishnavs who visit the haveli weekly being slowly lured in.",
+        "People who stay close to the Bawas each have several affairs.",
+        "Men have no right to question a woman who comes forward about what happened to her."
       ],
       "tags": [
         "Angikar",
@@ -74,11 +75,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that a Kacheguda police officer would not file an FIR for the illegal detention and kidnapping of his daughter and instead told him to delete posts and have his father file the complaint.",
       "claims": [
-        "Alleges that a Kacheguda police officer would not file an FIR for the illegal detention and kidnapping of his daughter.",
-        "Alleges that the officer told him to delete Instagram and Facebook posts and have his father file the complaint.",
-        "Alleges that his daughter was illegally detained in an office, is now outside India, and that a court order requires her return to Indian jurisdiction.",
-        "Alleges that the child was later sent to Abu Dhabi and that this is an international parental child kidnapping case.",
-        "Alleges that he asked the officer to lodge the FIR and asks what action the police have taken for six or seven months.",
+        "A Kacheguda police officer would not file an FIR for the illegal detention and kidnapping of his daughter.",
+        "The officer told him to delete Instagram and Facebook posts and have his father file the complaint.",
+        "His daughter was illegally detained in an office, is now outside India, and that a court order requires her return to Indian jurisdiction.",
+        "The child was later sent to Abu Dhabi and that this is an international parental child kidnapping case.",
+        "He asked the officer to lodge the FIR and asks what action the police have taken for six or seven months.",
         "The caller says his lawyer did not directly confirm pressure and describes alleged pressure involving Kailash Dalia."
       ],
       "tags": [
@@ -154,11 +155,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that a Goswami Balak tried to pull her into angikar leela, came to her house at night, and that she saw the same practice on yatra and in other homes.",
       "claims": [
-        "Alleges that a Goswami Balak mentally tortured her because she was not ready to take part in his angikar leela.",
-        "Alleges that he told her to let people stay at her house so he could come at night and do leela, and that she refused.",
-        "Alleges that at one o'clock at night he came to her house, hugged her and kissed her forehead.",
-        "Alleges that a Vaishnav in Sion invited her to a supposed Manorath, took her into a decorated bedroom, and wanted a Goswami to do her angikar there.",
-        "Alleges that in Nathdwara he asked whether her complete angikar should happen there, and that she refused."
+        "A Goswami Balak mentally tortured her because she was not ready to take part in his angikar leela.",
+        "He told her to let people stay at her house so he could come at night and do leela, and that she refused.",
+        "At one o'clock at night he came to her house, hugged her and kissed her forehead.",
+        "A Vaishnav in Sion invited her to a supposed Manorath, took her into a decorated bedroom, and wanted a Goswami to do her angikar there.",
+        "In Nathdwara he asked whether her complete angikar should happen there, and that she refused."
       ],
       "tags": [
         "Angikar",
@@ -211,11 +212,11 @@
       ],
       "summary_en": "In this video, the speaker explains that after a Balak came to her house at night she stopped going upstairs in the haveli, and went on Vraj yatra only with elders who stayed with her.",
       "claims": [
-        "Alleges that on the yatra a sister tried to take her during Sharad Manorath, which she found to be torture.",
-        "Alleges that after a Balak came to her house at night she could not sleep and would cry during seva.",
-        "Alleges that after a Balak came to her house at night she stopped going upstairs in the haveli.",
-        "Alleges that the first experience was with the Balak, and the second was when a Vaishnav called her to a house for a Manorath, which is how she learned of dalal Vaishnavs.",
-        "Alleges that she went on Vraj yatra only because elders in her pal knew her situation and promised to stay with her."
+        "On the yatra a sister tried to take her during Sharad Manorath, which she found to be torture.",
+        "After a Balak came to her house at night she could not sleep and would cry during seva.",
+        "After a Balak came to her house at night she stopped going upstairs in the haveli.",
+        "The first experience was with the Balak, and the second was when a Vaishnav called her to a house for a Manorath, which is how she learned of dalal Vaishnavs.",
+        "She went on Vraj yatra only because elders in her pal knew her situation and promised to stay with her."
       ],
       "tags": [
         "Angikar",
@@ -263,11 +264,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that about 22 years ago, on Pavitra Agiyaras in Junagadh, Navneetlalji performed angikar with the speaker's friend inside the haveli.",
       "claims": [
-        "Alleges that about 22 years ago, on Pavitra Agiyaras, a Goswami performed angikar with the speaker's friend inside a haveli in Junagadh.",
-        "Alleges that a khavas, also called a dalal woman, told the friend to accept angikar and seated her on a bed in a back room.",
-        "Alleges that after the pavitra offerings he went into the bhitar and performed angikar with the friend.",
-        "Alleges that on the way home the friend told the speaker that he had sexual intercourse with her.",
-        "Alleges that even on the sacred day of Pavitra Baras, Vallabhkul misused their position and did not keep lust under control."
+        "About 22 years ago, on Pavitra Agiyaras, a Goswami performed angikar with the speaker's friend inside a haveli in Junagadh.",
+        "A khavas, also called a dalal woman, told the friend to accept angikar and seated her on a bed in a back room.",
+        "After the pavitra offerings he went into the bhitar and performed angikar with the friend.",
+        "On the way home the friend told the speaker that he had sexual intercourse with her.",
+        "Even on the sacred day of Pavitra Baras, Vallabhkul misused their position and did not keep lust under control."
       ],
       "tags": [
         "Angikar",
@@ -314,11 +315,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that relatives and a man who also used the name Tushar tried to draw her into angikar, first among Vaishnavs and then with a Bavashri in Kandivali.",
       "claims": [
-        "Alleges that relatives tried to draw her into angikar, first among Vaishnavs and then with a Bavashri in Kandivali.",
-        "Alleges that the plan was that she would first do angikar with him and then be taken to a Bavashri in Kandivali.",
-        "Alleges that a relative brought a Vaishnav to her house at night, saying Thakorji had given him prerna to come.",
-        "Alleges that when she was alone at home he explained the meanings of seva offerings in obscene language.",
-        "Alleges that they will blackmail a person who does angikar with them by mistake or under brainwashing."
+        "Relatives tried to draw her into angikar, first among Vaishnavs and then with a Bavashri in Kandivali.",
+        "The plan was that she would first do angikar with him and then be taken to a Bavashri in Kandivali.",
+        "A relative brought a Vaishnav to her house at night, saying Thakorji had given him prerna to come.",
+        "When she was alone at home he explained the meanings of seva offerings in obscene language.",
+        "They will blackmail a person who does angikar with them by mistake or under brainwashing."
       ],
       "tags": [
         "Angikar",
@@ -373,11 +374,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that on a Vraj yatra about 15 years ago a Bawashri tried to hug her, that his followers pressed her to accept, and that London devotees also take part.",
       "claims": [
-        "Alleges that a man from the Haveli told her that in Junagadh a father leaves his own daughter with Babashri for the whole night.",
-        "Alleges that on a Vraj yatra about 15 years ago a Bawashri made gestures to hug her, then insulted her and told her to leave when she refused.",
-        "Alleges that the sakhis, the men around him, and Mukhiyaji all pressed her to accept.",
-        "Alleges that the sakhis who stayed near him would go to bathe him.",
-        "Alleges that people from London and other countries also take part and arrange long stays with Bawashri in Vraj."
+        "A man from the Haveli told her that in Junagadh a father leaves his own daughter with Babashri for the whole night.",
+        "On a Vraj yatra about 15 years ago a Bawashri made gestures to hug her, then insulted her and told her to leave when she refused.",
+        "The sakhis, the men around him, and Mukhiyaji all pressed her to accept.",
+        "The sakhis who stayed near him would go to bathe him.",
+        "People from London and other countries also take part and arrange long stays with Bawashri in Vraj."
       ],
       "tags": [
         "Coercion / trapping",
@@ -425,11 +426,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that women in her mother's Vaishnav satsang circle in Bombay engage in intimate physical conduct and claim divine encounters with Thakorji, and argues that this defames the marg.",
       "claims": [
-        "Alleges that members described Thakorji drinking their milk and doing leela with them at night.",
-        "Alleges that Vaishnavs perform angikar on each other, before Bavashris do, and that she saw this with her own eyes.",
-        "Alleges that she saw women in her mother's Bombay satsang hug and kiss each other and feed each other lip to lip, calling each other gopi.",
-        "Alleges that her mother told her that questioning these practices would bring aparadh.",
-        "Alleges that a guest who stayed overnight at her family's Bombay flat later said Thakorji was doing leela with her."
+        "Members described Thakorji drinking their milk and doing leela with them at night.",
+        "Vaishnavs perform angikar on each other, before Bavashris do, and that she saw this with her own eyes.",
+        "She saw women in her mother's Bombay satsang hug and kiss each other and feed each other lip to lip, calling each other gopi.",
+        "Her mother told her that questioning these practices would bring aparadh.",
+        "A guest who stayed overnight at her family's Bombay flat later said Thakorji was doing leela with her."
       ],
       "tags": [
         "Angikar",
@@ -478,11 +479,11 @@
       ],
       "summary_en": "In this video, the speaker confronts Maganbhai by phone, alleges that he asked three sisters about angikar on a Vraj yatra, and presses him to admit he wanted sexual pleasure.",
       "claims": [
-        "Alleges that a village elder asked three sisters on a recent Vraj yatra whether they had had angikar.",
-        "Alleges that he talks of doing angikar with women from all over the village.",
-        "Alleges that he has village girls do angikar but has not had his own daughter do it.",
-        "Alleges that after being pressed many times, the man said from his own mouth that he wanted to enjoy bodily pleasure.",
-        "Alleges that the speaker is a lawyer and will file a complaint and bring the police to Bhesan."
+        "A village elder asked three sisters on a recent Vraj yatra whether they had had angikar.",
+        "He talks of doing angikar with women from all over the village.",
+        "He has village girls do angikar but has not had his own daughter do it.",
+        "After being pressed many times, the man said from his own mouth that he wanted to enjoy bodily pleasure.",
+        "The speaker is a lawyer and will file a complaint and bring the police to Bhesan."
       ],
       "tags": [
         "Angikar",
@@ -528,11 +529,11 @@
       ],
       "summary_en": "In this video, the speaker alleges that during a Vraj yatra about 15 years ago Babashri tried to hug her, that she was pressed to accept, and that even London devotees take part.",
       "claims": [
-        "Alleges that a man from the Haveli told her that in Junagadh a father leaves his own daughter with Babashri for the whole night.",
-        "Alleges that men around him said they send their daughters-in-law and daughters.",
-        "Alleges that during a Vraj yatra about 15 years ago a Babashri made gestures to hug her, then insulted her and told her to leave when she refused.",
-        "Alleges that the sakhis, the men around him, and Mukhiyaji all pressed her to accept.",
-        "Alleges that the sakhis who stayed around him would go to bathe him."
+        "A man from the Haveli told her that in Junagadh a father leaves his own daughter with Babashri for the whole night.",
+        "Men around him said they send their daughters-in-law and daughters.",
+        "During a Vraj yatra about 15 years ago a Babashri made gestures to hug her, then insulted her and told her to leave when she refused.",
+        "The sakhis, the men around him, and Mukhiyaji all pressed her to accept.",
+        "The sakhis who stayed around him would go to bathe him."
       ],
       "tags": [
         "Coercion / trapping",
@@ -577,11 +578,11 @@
       "duration_seconds": 126,
       "summary_en": "In this video, the speaker alleges that a man did not spare sisters, made a video call to her daughter when she was alone, and says they will not do seva of Vallabh Kul.",
       "claims": [
-        "Alleges that a man does not even spare anyone's sisters.",
-        "Alleges that he could video call her daughter and asked if she was alone so he could talk to her.",
-        "Alleges that during that call he used suggestive words about her body.",
-        "Alleges that she stood behind her daughter and heard this.",
-        "Alleges that they want to do Thakurji's seva and do not do Vallabh Kul's seva."
+        "A man does not even spare anyone's sisters.",
+        "He could video call her daughter and asked if she was alone so he could talk to her.",
+        "During that call he used suggestive words about her body.",
+        "She stood behind her daughter and heard this.",
+        "They want to do Thakurji's seva and do not do Vallabh Kul's seva."
       ],
       "tags": [
         "Angikar",
@@ -626,11 +627,11 @@
       ],
       "summary_en": "In this video, the speaker presents a pamphlet against angikar and alleges that Balaks and their associates in Bapunagar and Surat misuse women in the name of religion.",
       "claims": [
-        "Alleges that men take turns using a woman who comes to a house for seva, and that she became pregnant.",
-        "Alleges that people are told they attain Bhagvat prapti if they do angikruti with balaks.",
-        "Alleges that an unmarried girl became pregnant after being used at a man's house, and that she named him when a doctor threatened a police case.",
-        "Alleges that perverse teachings of angikruti leela are used to misuse unmarried women, married women, and widows in the name of religion.",
-        "Alleges that some Balaks have sexual contact with women during menstruation, calling it khata goras."
+        "Men take turns using a woman who comes to a house for seva, and that she became pregnant.",
+        "People are told they attain Bhagvat prapti if they do angikruti with balaks.",
+        "An unmarried girl became pregnant after being used at a man's house, and that she named him when a doctor threatened a police case.",
+        "Perverse teachings of angikruti leela are used to misuse unmarried women, married women, and widows in the name of religion.",
+        "Some Balaks have sexual contact with women during menstruation, calling it khata goras."
       ],
       "tags": [
         "Angikar",
@@ -679,10 +680,10 @@
       "duration_seconds": 326,
       "summary_en": "In this video, the speaker alleges that an elderly Vaishnav turned a health visit into talk of angikar aimed at the speaker's wife, and urges support for those who speak against the practice.",
       "claims": [
-        "Alleges that an elderly Vaishnav turned a health visit into talk of angikar aimed at the speaker's wife.",
-        "Alleges that the man said Baba had not partaken of beautiful samagri for a long time, speaking with intent toward the speaker's wife.",
-        "Alleges that the man said the tilak Thakorji wears is of a woman's private parts.",
-        "Alleges that about two days later he went to Junagadh after hearing an explanation of Kamakhya Dosh."
+        "An elderly Vaishnav turned a health visit into talk of angikar aimed at the speaker's wife.",
+        "The man said Baba had not partaken of beautiful samagri for a long time, speaking with intent toward the speaker's wife.",
+        "The man said the tilak Thakorji wears is of a woman's private parts.",
+        "About two days later he went to Junagadh after hearing an explanation of Kamakhya Dosh."
       ],
       "tags": [
         "Angikar",
@@ -726,10 +727,10 @@
       "duration_seconds": 1010,
       "summary_en": "The speaker alleges that a 16-year-old girl was raped and criticizes religious authorities and community members for defending alleged offenders and demanding photographic or video evidence.",
       "claims": [
-        "Alleges that photographic or video evidence is demanded to establish sexual assault.",
-        "Alleges that a 16-year-old girl was raped and experienced bleeding.",
-        "Alleges that community members overlook serious wrongdoing by religious figures.",
-        "Alleges that people demonstrate insufficient concern for the safety and dignity of other people's daughters."
+        "Photographic or video evidence is demanded to establish sexual assault.",
+        "A 16-year-old girl was raped and experienced bleeding.",
+        "Community members overlook serious wrongdoing by religious figures.",
+        "People demonstrate insufficient concern for the safety and dignity of other people's daughters."
       ],
       "tags": [
         "Angikar",
@@ -772,11 +773,11 @@
       "duration_seconds": 9861,
       "summary_en": "The speaker alleges that a woman experienced forced confinement, repeated Angikar encounters involving a religious figure, and subsequent sexual exploitation by another man. The speaker also describes marital difficulties and pressure concerning childbirth.",
       "claims": [
-        "Alleges that a woman was forcibly restrained and confined in a bathroom.",
-        "Alleges that arrangements were made to send a vehicle to assist her.",
-        "Alleges that a religious figure subjected a woman to Angikar two or three times.",
-        "Alleges that another man was subsequently sent to sexually exploit her.",
-        "Alleges that the woman experienced marital difficulties and pressure concerning childbirth."
+        "A woman was forcibly restrained and confined in a bathroom.",
+        "Arrangements were made to send a vehicle to assist her.",
+        "A religious figure subjected a woman to Angikar two or three times.",
+        "Another man was subsequently sent to sexually exploit her.",
+        "The woman experienced marital difficulties and pressure concerning childbirth."
       ],
       "tags": [
         "Angikar",
@@ -826,11 +827,11 @@
       "duration_seconds": 1835,
       "summary_en": "The speaker alleges that Angikar is defended as a religious practice despite harmful consequences for participants and insufficient community accountability. The discussion includes an account of Angikar involving married women and concerns about the values imparted to future generations.",
       "claims": [
-        "Alleges that participants in Angikar do not receive adequate dignity or lifelong support.",
-        "Alleges that affected individuals are driven to suicide.",
-        "Alleges that angikar has involved multiple women together.",
-        "Alleges that surrendering one's body to a religious figure is presented as a legitimate religious practice.",
-        "Alleges that the practice raises concerns about the values transmitted to future generations."
+        "Participants in Angikar do not receive adequate dignity or lifelong support.",
+        "Affected individuals are driven to suicide.",
+        "Angikar has involved multiple women together.",
+        "Surrendering one's body to a religious figure is presented as a legitimate religious practice.",
+        "The practice raises concerns about the values transmitted to future generations."
       ],
       "tags": [
         "Angikar",
@@ -871,10 +872,10 @@
       "duration_seconds": 2040,
       "summary_en": "The speaker alleges that the Angikar practice is being misused to manipulate Vaishnav families into exposing their daughters and daughters-in-law to sexual exploitation. The speaker urges the Vaishnav community to recognize and stop the alleged abuse.",
       "claims": [
-        "Alleges that families are manipulated into sending their daughters for Angikar.",
-        "Alleges that angikar is used as a pretext for sexual gratification.",
-        "Alleges that newly married women are exposed to sexual exploitation.",
-        "Alleges that religious status is used to facilitate sexual abuse."
+        "Families are manipulated into sending their daughters for Angikar.",
+        "Angikar is used as a pretext for sexual gratification.",
+        "Newly married women are exposed to sexual exploitation.",
+        "Religious status is used to facilitate sexual abuse."
       ],
       "tags": [
         "Angikar",
@@ -926,10 +927,10 @@
       "duration_seconds": 410,
       "summary_en": "The speaker alleges that religious imagery, claims of divine grace, and interpretations of Angikar and divine pastimes were used to manipulate her. She calls for greater community awareness to protect daughters and daughters-in-law.",
       "claims": [
-        "Alleges that claims of divine grace are used to gradually manipulate devotees.",
-        "Alleges that disturbing meanings are attached to Angikar and divine pastimes.",
-        "Alleges that social restrictions discourage women from speaking openly.",
-        "Alleges that a new form of Angikar is being promoted in the name of religion."
+        "Claims of divine grace are used to gradually manipulate devotees.",
+        "Disturbing meanings are attached to Angikar and divine pastimes.",
+        "Social restrictions discourage women from speaking openly.",
+        "A new form of Angikar is being promoted in the name of religion."
       ],
       "tags": [
         "Angikar",
@@ -969,11 +970,11 @@
       "duration_seconds": 1491,
       "summary_en": "The speaker alleges inappropriate physical contact, sexual misconduct, and manipulation associated with Angikar, including conduct involving male devotees. She also discusses alleged suicide threats and objects to describing such conduct using sacred religious terminology.",
       "claims": [
-        "Alleges that inappropriate physical contact occurs during ritual prostration.",
-        "Alleges that male devotees may also be subjected to sexual misconduct.",
-        "Alleges that suicide threats are used as a form of pressure.",
-        "Alleges that daughters and wives are subjected to degrading treatment.",
-        "Alleges that the sacred term Prasadi is misused to describe inappropriate conduct."
+        "Inappropriate physical contact occurs during ritual prostration.",
+        "Male devotees may also be subjected to sexual misconduct.",
+        "Suicide threats are used as a form of pressure.",
+        "Daughters and wives are subjected to degrading treatment.",
+        "The sacred term Prasadi is misused to describe inappropriate conduct."
       ],
       "tags": [
         "Angikar",
@@ -1020,10 +1021,10 @@
       "duration_seconds": 438,
       "summary_en": "The speaker alleges that religious leaders engage in sexual activities with female followers under the pretext of Angikar. She claims that devotees have been misled about the practice.",
       "claims": [
-        "Alleges that a religious leader engages in sexual activities with ten women simultaneously.",
-        "Alleges that a female follower was regularly summoned for sexual activities under the pretext of Angikar.",
-        "Alleges that devotees have been deceived about the religious legitimacy of Angikar.",
-        "Alleges that the religious leader's younger son is also involved."
+        "A religious leader engages in sexual activities with ten women simultaneously.",
+        "A female follower was regularly summoned for sexual activities under the pretext of Angikar.",
+        "Devotees have been deceived about the religious legitimacy of Angikar.",
+        "The religious leader's younger son is also involved."
       ],
       "tags": [
         "Angikar",
@@ -1067,11 +1068,11 @@
       "duration_seconds": 3405,
       "summary_en": "The speaker alleges that invoking the threat of extremism is being used to conceal wrongdoing within the Vaishnav community, with serious consequences for female followers. He also expresses fear of being murdered because of his disclosures.",
       "claims": [
-        "Alleges that concerns exist regarding religious leaders' physical contact with daughters of devotees.",
-        "Alleges that questioning young men engaged in religious service can provoke physical aggression.",
-        "Alleges that invoking extremism is being used to keep people away from the truth.",
-        "Alleges that girls are being trapped and that some have died by suicide.",
-        "Alleges that individuals with connections to previous murders could arrange his murder."
+        "Concerns exist regarding religious leaders' physical contact with daughters of devotees.",
+        "Questioning young men engaged in religious service can provoke physical aggression.",
+        "Invoking extremism is being used to keep people away from the truth.",
+        "Girls are being trapped and that some have died by suicide.",
+        "Individuals with connections to previous murders could arrange his murder."
       ],
       "tags": [
         "Angikar",
@@ -1119,11 +1120,11 @@
       "duration_seconds": 1164,
       "summary_en": "The speaker alleges that a religious leader used intermediaries to persuade her to undergo Angikar without her understanding its intended purpose. She further alleges that women involved in these activities were preparing their teenage daughters to participate.",
       "claims": [
-        "Alleges that a religious leader expressed a desire to sexually engage with her using indirect language.",
-        "Alleges that intermediaries attempted to persuade her through religious discussions.",
-        "Alleges that women were preparing girls aged 16–17 to participate.",
-        "Alleges that she indirectly informed the women's husbands about these activities.",
-        "Alleges that the women would continue participating despite their concerns being exposed."
+        "A religious leader expressed a desire to sexually engage with her using indirect language.",
+        "Intermediaries attempted to persuade her through religious discussions.",
+        "Women were preparing girls aged 16–17 to participate.",
+        "She indirectly informed the women's husbands about these activities.",
+        "The women would continue participating despite their concerns being exposed."
       ],
       "tags": [
         "Angikar",
@@ -1168,10 +1169,10 @@
       "duration_seconds": 310,
       "summary_en": "The speaker recounts an alleged historical incident in which a female friend persuaded her married sister to undergo Angikar with a religious leader while she was staying at her parental home. The speaker alleges that her sister subsequently became pregnant.",
       "claims": [
-        "Alleges that a religious leader regularly visited their village.",
-        "Alleges that a female friend persuaded the speaker's sister through devotional and divine-play narratives.",
-        "Alleges that the religious leader performed Angikar involving her sister.",
-        "Alleges that her sister missed her menstrual periods following the incident."
+        "A religious leader regularly visited their village.",
+        "A female friend persuaded the speaker's sister through devotional and divine-play narratives.",
+        "The religious leader performed Angikar involving her sister.",
+        "Her sister missed her menstrual periods following the incident."
       ],
       "tags": [
         "Angikar",
@@ -1206,10 +1207,10 @@
       "duration_seconds": 4997,
       "summary_en": "The speaker alleges that a caller told a tenth-grade student to send her mother out and take off her T-shirt. The speaker also recounts a separate allegation about a mother and daughter that they say they learned from a YouTube comment.",
       "claims": [
-        "Alleges that the caller asked the student to send her mother out.",
-        "Alleges that the caller told the student to let down her hair and remove her T-shirt.",
-        "Alleges that the frightened student dropped the phone after someone told her to throw it down.",
-        "Alleges that alleges, citing a YouTube comment, that a mother killed her daughter and then died herself."
+        "The caller asked the student to send her mother out.",
+        "The caller told the student to let down her hair and remove her T-shirt.",
+        "The frightened student dropped the phone after someone told her to throw it down.",
+        "Alleges, citing a YouTube comment, that a mother killed her daughter and then died herself."
       ],
       "tags": [
         "Angikar",
@@ -1262,10 +1263,10 @@
       "duration_seconds": 5220,
       "summary_en": "The speaker alleges that intermediaries pursued the speaker’s mother and that one conveyed an offer of Angikar. The speaker also alleges that someone claimed a right to have sexual relations with Vaishnav women and that turtles are killed during a Som Yajna.",
       "claims": [
-        "Alleges that intermediaries pursued the speaker’s mother.",
-        "Alleges that someone used an intermediary to offer Angikar to the speaker’s mother.",
-        "Alleges that someone called sexual relations with Vaishnav women a birthright and invoked Mahaprabhuji.",
-        "Alleges that turtles are cut up during a Som Yajna."
+        "Intermediaries pursued the speaker’s mother.",
+        "Someone used an intermediary to offer Angikar to the speaker’s mother.",
+        "Someone called sexual relations with Vaishnav women a birthright and invoked Mahaprabhuji.",
+        "Turtles are cut up during a Som Yajna."
       ],
       "tags": [
         "Angikar",
@@ -1313,10 +1314,10 @@
       "duration_seconds": 3120,
       "summary_en": "The speaker alleges that people arranging large Vaishnav gatherings seek money and sexual encounters, and that activities presented as Raas are used to initiate sexual encounters. The speaker also alleges that old cutouts are reused for Thakorji’s religious observances.",
       "claims": [
-        "Alleges that attention or smiles are used to draw people into a Baithakji to give money or have sex.",
-        "Alleges that people organize gatherings of about four thousand Vaishnavs and have sex with women there.",
-        "Alleges that activities presented as Raas are used to initiate sexual encounters.",
-        "Alleges that the same old cutouts are reused for Thakorji’s religious observances."
+        "Attention or smiles are used to draw people into a Baithakji to give money or have sex.",
+        "People organize gatherings of about four thousand Vaishnavs and have sex with women there.",
+        "Activities presented as Raas are used to initiate sexual encounters.",
+        "The same old cutouts are reused for Thakorji’s religious observances."
       ],
       "tags": [
         "Angikar",
@@ -1365,10 +1366,10 @@
       "duration_seconds": 4060,
       "summary_en": "The speakers discuss a video, a condition involving alcohol, and what may have been a child’s initiation. They also discuss whether someone placed a sacred form in another person’s mouth.",
       "claims": [
-        "Alleges that someone made a video involving drinking water.",
-        "Alleges that someone said he would give up his name if another person did not quit drinking.",
-        "Alleges that a child may have been given Angikar.",
-        "Alleges that someone had another person take something into their mouth repeatedly."
+        "Someone made a video involving drinking water.",
+        "Someone said he would give up his name if another person did not quit drinking.",
+        "A child may have been given Angikar.",
+        "Someone had another person take something into their mouth repeatedly."
       ],
       "tags": [
         "Angikar",
@@ -1411,10 +1412,10 @@
       "duration_seconds": 6300,
       "summary_en": "The speaker alleges that members of a religious leader’s group raped a woman after the leader left. The speaker also recounts a woman’s death by suicide and says that a mother and son were thrown out.",
       "claims": [
-        "Alleges that people came out onto the road intent on taking someone to a religious leader.",
-        "Alleges that the religious leader left before members of his group raped a woman one after another.",
-        "Alleges that a woman died by suicide after being taken home and told never to return.",
-        "Alleges that a mother and son were both thrown out."
+        "People came out onto the road intent on taking someone to a religious leader.",
+        "The religious leader left before members of his group raped a woman one after another.",
+        "A woman died by suicide after being taken home and told never to return.",
+        "A mother and son were both thrown out."
       ],
       "tags": [
         "Angikar",
@@ -1469,9 +1470,9 @@
       "duration_seconds": 951,
       "summary_en": "The speaker alleges that someone had already received Angikar and refers to other incidents a daughter-in-law might have been unaware of. The conversation also mentions a religious figure’s donation and a devotional offering.",
       "claims": [
-        "Alleges that someone had already received Angikar.",
-        "Alleges that other incidents may have been happening without the daughter-in-law’s knowledge.",
-        "Alleges that a religious figure made a donation."
+        "Someone had already received Angikar.",
+        "Other incidents may have been happening without the daughter-in-law’s knowledge.",
+        "A religious figure made a donation."
       ],
       "tags": [
         "Angikar",
@@ -1511,9 +1512,9 @@
       "duration_seconds": 1555,
       "summary_en": "The speaker alleges that girls and boys are singled out during Angikar and describes incidents of sexual exploitation involving minors.",
       "claims": [
-        "Alleges that when it happens to young boys, to minors, it’s called child abuse, and this has been going on for a long time. You see, there are some Vaishnav devotees in the temple who are gay, and they look at these young boys with improper intentions and touch them in inappropriate….",
-        "Alleges that what happens during Angikar? There are girls aged 16 or 18, or young women aged 20, and you take them to the haveli. That person looks at the girl with improper intentions and says, “She performs devotional service so well. She’s so beautiful. Look at her artwork. She’s….",
-        "Alleges that just watch. This is how all these problems arise. Then they assign a woman to act as a go-between, and she persuades the girl to go with this religious leader. The same thing happens with your young sons, even boys as young as 12, or 14. In the case of a girl who is alone..."
+        "When it happens to young boys, to minors, it’s called child abuse, and this has been going on for a long time. You see, there are some Vaishnav devotees in the temple who are gay, and they look at these young boys with improper intentions and touch them in inappropriate….",
+        "What happens during Angikar? There are girls aged 16 or 18, or young women aged 20, and you take them to the haveli. That person looks at the girl with improper intentions and says, “She performs devotional service so well. She’s so beautiful. Look at her artwork. She’s….",
+        "Just watch. This is how all these problems arise. Then they assign a woman to act as a go-between, and she persuades the girl to go with this religious leader. The same thing happens with your young sons, even boys as young as 12, or 14. In the case of a girl who is alone..."
       ],
       "tags": [
         "Angikar",
@@ -1554,9 +1555,9 @@
       ],
       "summary_en": "The speaker alleges that some families take teenage girls or newlyweds to religious leaders for ritual purposes. The speaker also describes a claim that sexual activity would bring spiritual salvation.",
       "claims": [
-        "Alleges that some families take a 16-year-old girl to a religious leader when she first menstruates.",
-        "Alleges that a mother-in-law tells her son to refrain from touching his bride until she undergoes a ritual of complete surrender.",
-        "Alleges that sexual activity is presented as a way to bring spiritual salvation."
+        "Some families take a 16-year-old girl to a religious leader when she first menstruates.",
+        "A mother-in-law tells her son to refrain from touching his bride until she undergoes a ritual of complete surrender.",
+        "Sexual activity is presented as a way to bring spiritual salvation."
       ],
       "tags": [
         "Angikar",
@@ -1604,10 +1605,10 @@
       "duration_seconds": 6024,
       "summary_en": "The speaker alleges that a religious leader asked for a tenth-grade girl to be sent to him alone. In a separate account, the speaker alleges that a woman was subjected to sexual misconduct by two men and blackmailed with video recordings before she died by suicide.",
       "claims": [
-        "Alleges that a religious leader asked for a tenth-grade girl to be sent to him alone.",
-        "Alleges that a religious leader invoked a devotional story about a shared meal to pressure a woman to accept another man’s involvement.",
-        "Alleges that another man also committed a sexual act with the woman.",
-        "Alleges that the woman was recorded and blackmailed before she died by suicide."
+        "A religious leader asked for a tenth-grade girl to be sent to him alone.",
+        "A religious leader invoked a devotional story about a shared meal to pressure a woman to accept another man’s involvement.",
+        "Another man also committed a sexual act with the woman.",
+        "The woman was recorded and blackmailed before she died by suicide."
       ],
       "tags": [
         "Angikar",
@@ -1660,10 +1661,10 @@
       "duration_seconds": 4569,
       "summary_en": "The speaker alleges that the teachings of the Shikshapatra are being set aside and questions how customs are applied. The speaker also uses a hypothetical five-crore-rupee payment to raise a question about personal access to Thakurji.",
       "claims": [
-        "Alleges that the teachings of the Shikshapatra are being set aside.",
-        "Alleges that citing a Vahuji’s passing as the occasion for writing the Shikshapatra does not justify limiting its recitation to such occasions.",
-        "Alleges that the custom is to avoid saying Swamiji’s name directly.",
-        "Alleges that a payment of five crore rupees might secure access to touch Thakurji’s feet."
+        "The teachings of the Shikshapatra are being set aside.",
+        "Citing a Vahuji’s passing as the occasion for writing the Shikshapatra does not justify limiting its recitation to such occasions.",
+        "The custom is to avoid saying Swamiji’s name directly.",
+        "A payment of five crore rupees might secure access to touch Thakurji’s feet."
       ],
       "tags": [
         "Angikar",
@@ -1699,10 +1700,10 @@
       "duration_seconds": 2377,
       "summary_en": "The speaker alleges sexual misconduct and claims that different girls are invited to a woman’s home. The speaker also recounts an alleged remark by a friend about a CA exam.",
       "claims": [
-        "Alleges that someone gradually established a presence after being encouraged to expand.",
-        "Alleges that a person bites people during sex.",
-        "Alleges that different girls are invited to a woman’s home.",
-        "Alleges that a friend threatened an unspecified act if the speaker failed a CA exam attempt."
+        "Someone gradually established a presence after being encouraged to expand.",
+        "A person bites people during sex.",
+        "Different girls are invited to a woman’s home.",
+        "A friend threatened an unspecified act if the speaker failed a CA exam attempt."
       ],
       "tags": [
         "Angikar",
@@ -1748,10 +1749,10 @@
       "duration_seconds": 1606,
       "summary_en": "The speaker alleges that people seek sexual access to women and describes this as a method connected with angikar. The speaker also alleges that recordings are used for blackmail and makes accusations about sexual activity involving spouses.",
       "claims": [
-        "Alleges that people seek sexual access to women through an angikar method.",
-        "Alleges that associates expect to share sexual access.",
-        "Alleges that recordings of angikar are used to blackmail women into sex.",
-        "Alleges that a person arranges sex involving his wife and other people."
+        "People seek sexual access to women through an angikar method.",
+        "Associates expect to share sexual access.",
+        "Recordings of angikar are used to blackmail women into sex.",
+        "A person arranges sex involving his wife and other people."
       ],
       "tags": [
         "Angikar",
@@ -1797,11 +1798,11 @@
       "duration_seconds": 6255,
       "summary_en": "The speaker recounts alleged sexual exploitation and suicide. In a separate account, he alleges that a Bawa asked to be sent a girl aged about 13–14 and that she and her mother later died by suicide. He also describes alleged video-based blackmail.",
       "claims": [
-        "Alleges that a woman was subjected to angikar, became pregnant, and later died by suicide.",
+        "A woman was subjected to angikar, became pregnant, and later died by suicide.",
         "Alleges that, in a separate account, a Bawa asked a mother to send her daughter, described as around 13–14, to him for alleged sexual use.",
-        "Alleges that the mother and daughter later died by suicide.",
-        "Alleges that a sexual recording was used to threaten disclosure to a woman’s husband, and that she returned repeatedly.",
-        "Alleges that he has clips in which a woman describes encounters with Vaishnavs and Balaks; their ages are not established."
+        "The mother and daughter later died by suicide.",
+        "A sexual recording was used to threaten disclosure to a woman’s husband, and that she returned repeatedly.",
+        "He has clips in which a woman describes encounters with Vaishnavs and Balaks; their ages are not established."
       ],
       "tags": [
         "Angikar",
@@ -1853,10 +1854,10 @@
       "duration_seconds": 1285,
       "summary_en": "The speaker criticizes people he describes as outwardly Vaishnav but inwardly tantric and discusses publicly revealing names. He also refers to a defamation case and urges people to speak with their daughters about pressure from mothers-in-law.",
       "claims": [
-        "Alleges that some people present themselves as Vaishnav while following tantric practices.",
-        "Alleges that he may publicly reveal names if the people concerned do not change.",
-        "Alleges that a defamation case was brought and mentions a sexually transmitted disease, though the caption is incomplete.",
-        "Alleges that mothers-in-law are pressuring daughters and urges families to speak with them."
+        "Some people present themselves as Vaishnav while following tantric practices.",
+        "He may publicly reveal names if the people concerned do not change.",
+        "A defamation case was brought and mentions a sexually transmitted disease, though the caption is incomplete.",
+        "Mothers-in-law are pressuring daughters and urges families to speak with them."
       ],
       "tags": [
         "Angikar",
@@ -1902,10 +1903,10 @@
       "duration_seconds": 860,
       "summary_en": "The speaker alleges that some religious leaders have relationships with women other than their wives. He also questions how many have traveled to give Brahma Sambandh and criticizes people he associates with LGBTQ rights.",
       "claims": [
-        "Alleges that some religious leaders have relationships with other people's wives.",
-        "Alleges that those he addresses are excessively preoccupied with sex.",
-        "Alleges that sexual conduct could result in AIDS or another sexually transmitted disease.",
-        "Alleges that people advocating LGBTQ rights should remove religious symbols before doing so."
+        "Some religious leaders have relationships with other people's wives.",
+        "Those he addresses are excessively preoccupied with sex.",
+        "Sexual conduct could result in AIDS or another sexually transmitted disease.",
+        "People advocating LGBTQ rights should remove religious symbols before doing so."
       ],
       "tags": [
         "Angikar",
@@ -1942,10 +1943,10 @@
       ],
       "summary_en": "The speaker alleges that women and girls are sent to religious figures for blessings and recounts an incomplete allegation about a woman at a Surat haveli. He also describes questioning a woman about unwanted touching and alleged rape.",
       "claims": [
-        "Alleges that an incident involving a married woman occurred at a Surat haveli after she was taken to offer respects.",
-        "Alleges that some mothers in Surat send girls to religious figures for blessings.",
-        "Alleges that some mothers-in-law in Ahmedabad send daughters-in-law for blessings before they sleep with their husbands.",
-        "Alleges that a woman described being touched on the cheek and discusses alleged rape."
+        "An incident involving a married woman occurred at a Surat haveli after she was taken to offer respects.",
+        "Some mothers in Surat send girls to religious figures for blessings.",
+        "Some mothers-in-law in Ahmedabad send daughters-in-law for blessings before they sleep with their husbands.",
+        "A woman described being touched on the cheek and discusses alleged rape."
       ],
       "tags": [
         "Angikar",
@@ -1991,10 +1992,10 @@
       "duration_seconds": 470,
       "summary_en": "The speaker alleges that religious leaders have prompted people to request a victim’s identifying details and threatens legal action against those making the requests. The speaker also alleges that occult rituals were performed, including the sacrifice of buffaloes.",
       "claims": [
-        "Alleges that religious leaders told people to post comments requesting details.",
-        "Alleges that people requesting names and addresses will face POCSO action.",
-        "Alleges that occult rituals, including rituals intended to cause death, were performed.",
-        "Alleges that buffaloes were sacrificed at Kamakhya."
+        "Religious leaders told people to post comments requesting details.",
+        "People requesting names and addresses will face POCSO action.",
+        "Occult rituals, including rituals intended to cause death, were performed.",
+        "Buffaloes were sacrificed at Kamakhya."
       ],
       "tags": [
         "Angikar",
@@ -2033,11 +2034,11 @@
       "duration_seconds": 5240,
       "summary_en": "The speaker alleges that religious figures exploit followers and describes alleged sexual misconduct involving women and an 18-year-old girl. The speaker urges listeners to question the belief that these figures are Krishna.",
       "claims": [
-        "Alleges that a religious figure pursued a devotional singer’s wife.",
-        "Alleges that an 18-year-old girl was also pursued.",
-        "Alleges that a religious figure has prolonged sex after taking Viagra and shilajit.",
-        "Alleges that women are passed to three other men, which the speaker calls rape.",
-        "Alleges that followers mistakenly believe these figures are Krishna."
+        "A religious figure pursued a devotional singer’s wife.",
+        "An 18-year-old girl was also pursued.",
+        "A religious figure has prolonged sex after taking Viagra and shilajit.",
+        "Women are passed to three other men, which the speaker calls rape.",
+        "Followers mistakenly believe these figures are Krishna."
       ],
       "tags": [
         "Angikar",
@@ -2088,10 +2089,10 @@
       ],
       "summary_en": "The speaker alleges sexual exploitation of a 16-year-old girl by a religious figure and sexual activity in front of a deity. He refers to a location and challenges listeners to verify his statements.",
       "claims": [
-        "Alleges that a 40-year-old religious figure had sex with a 16-year-old girl.",
-        "Alleges that the girl was told she was fortunate to have lost her virginity.",
-        "Alleges that people arrange sex in front of a deity.",
-        "Alleges that 18 people engage in sex in front of a deity at a location he mentions."
+        "A 40-year-old religious figure had sex with a 16-year-old girl.",
+        "The girl was told she was fortunate to have lost her virginity.",
+        "People arrange sex in front of a deity.",
+        "18 people engage in sex in front of a deity at a location he mentions."
       ],
       "tags": [
         "Angikar",
@@ -2143,11 +2144,11 @@
       "duration_seconds": 4970,
       "summary_en": "The speaker alleges that men had sex with 16-year-old girls while claiming a divine identity and promising their salvation. He also refers to an alleged victim and accuses others of sending girls to people’s homes.",
       "claims": [
-        "Alleges that men had sex with 16-year-old girls while claiming to be Vallabh himself.",
-        "Alleges that girls were told penetration would bring them salvation.",
-        "Alleges that a girl was left bleeding and her family regarded the act as her salvation.",
-        "Alleges that a woman victimized a girl.",
-        "Alleges that girls were sent to people’s homes by those he addresses."
+        "Men had sex with 16-year-old girls while claiming to be Vallabh himself.",
+        "Girls were told penetration would bring them salvation.",
+        "A girl was left bleeding and her family regarded the act as her salvation.",
+        "A woman victimized a girl.",
+        "Girls were sent to people’s homes by those he addresses."
       ],
       "tags": [
         "Angikar",
@@ -2193,10 +2194,10 @@
       "duration_seconds": 3364,
       "summary_en": "The speaker alleges that sexual misconduct occurs in religious gatherings and makes an allegation about sexual activity involving a young religious leader and a caretaker.",
       "claims": [
-        "Alleges that men conducting religious gatherings engage in sexual activity with women attendees.",
-        "Alleges that some people criticize religious leaders and then engage in similar conduct themselves.",
-        "Alleges that sexual misconduct is introduced into religious gatherings held at home.",
-        "Alleges that a young religious leader's first sexual encounter may be with an older caretaker."
+        "Men conducting religious gatherings engage in sexual activity with women attendees.",
+        "Some people criticize religious leaders and then engage in similar conduct themselves.",
+        "Sexual misconduct is introduced into religious gatherings held at home.",
+        "A young religious leader's first sexual encounter may be with an older caretaker."
       ],
       "tags": [
         "Angikar",
@@ -2242,10 +2243,10 @@
       "duration_seconds": 2130,
       "summary_en": "The speaker alleges that religious teachings are misused to encourage sexual conduct between family members and describes alleged sexual conduct at gatherings. The speaker also alleges that a person made a girl pregnant.",
       "claims": [
-        "Alleges that religious texts are misused to encourage sexual relationships between family members.",
-        "Alleges that a gathering brings women together to kiss and touch each other sexually.",
-        "Alleges that a person made a girl from Rajkot pregnant and believed it was acceptable.",
-        "Alleges that instructions are given to engage in sexual conduct with parents and siblings."
+        "Religious texts are misused to encourage sexual relationships between family members.",
+        "A gathering brings women together to kiss and touch each other sexually.",
+        "A person made a girl from Rajkot pregnant and believed it was acceptable.",
+        "Instructions are given to engage in sexual conduct with parents and siblings."
       ],
       "tags": [
         "Angikar",
@@ -2293,10 +2294,10 @@
       ],
       "summary_en": "The speaker recounts an allegation involving a religious leader and other men and describes the woman's apparent inability to object as mental bondage. The speaker also alleges that a woman in Ahmedabad sustained genital injuries during a sexual assault.",
       "claims": [
-        "Alleges that a religious leader took a girl's clothes away before other men approached her in succession.",
-        "Alleges that a woman felt unable to object because of her relationship with the religious leader.",
-        "Alleges that the encounter described amounted to rape.",
-        "Alleges that a woman in Ahmedabad suffered genital injuries and bleeding and that the man did not stop."
+        "A religious leader took a girl's clothes away before other men approached her in succession.",
+        "A woman felt unable to object because of her relationship with the religious leader.",
+        "The encounter described amounted to rape.",
+        "A woman in Ahmedabad suffered genital injuries and bleeding and that the man did not stop."
       ],
       "tags": [
         "Angikar",
@@ -2347,10 +2348,10 @@
       "duration_seconds": 1285,
       "summary_en": "The speaker alleges that impressionable girls are misled and subjected to psychological abuse and coercion. She also alleges that threats and repeated unwanted touching can cause lasting harm.",
       "claims": [
-        "Alleges that impressionable girls are led to believe that what is happening is right.",
-        "Alleges that girls experience psychological abuse even where physical sex does not occur.",
-        "Alleges that girls are threatened with the release of photographs and audio recordings.",
-        "Alleges that repeated touching by different people can affect a woman’s capacity for emotional connection."
+        "Impressionable girls are led to believe that what is happening is right.",
+        "Girls experience psychological abuse even where physical sex does not occur.",
+        "Girls are threatened with the release of photographs and audio recordings.",
+        "Repeated touching by different people can affect a woman’s capacity for emotional connection."
       ],
       "tags": [
         "Angikar",
@@ -2401,9 +2402,9 @@
       "duration_seconds": 1883,
       "summary_en": "The speaker alleges sexual abuse of girls and describes an alleged incident in Mandvi involving a girl. The captions also contain a warning about violence toward boys and a call to oppose abuse.",
       "claims": [
-        "Alleges that girls aged 16 and under are subjected to sexual violence.",
-        "Alleges that people are prepared to hurt girls until they bleed.",
-        "Alleges that a girl was used by someone associated with an OYO establishment in an incident in Mandvi."
+        "Girls aged 16 and under are subjected to sexual violence.",
+        "People are prepared to hurt girls until they bleed.",
+        "A girl was used by someone associated with an OYO establishment in an incident in Mandvi."
       ],
       "tags": [
         "Angikar",
@@ -2453,10 +2454,10 @@
       "duration_seconds": 2363,
       "summary_en": "The speaker alleges that a woman was asked to give up her home and was told not to return to the haveli after she refused. The speaker also makes accusations about the conduct and relationships of the people addressed.",
       "claims": [
-        "Alleges that a woman was asked to hand over her home and told she could go wherever she wanted.",
-        "Alleges that she was told not to return to the haveli after refusing.",
-        "Alleges that people addressed are caught having sex and that their marriages end in divorce.",
-        "Alleges that they have devotees sponsor condoms for use with their wives."
+        "A woman was asked to hand over her home and told she could go wherever she wanted.",
+        "She was told not to return to the haveli after refusing.",
+        "People addressed are caught having sex and that their marriages end in divorce.",
+        "They have devotees sponsor condoms for use with their wives."
       ],
       "tags": [
         "Blackmail",
@@ -2490,9 +2491,9 @@
       "duration_seconds": 4037,
       "summary_en": "The speaker describes a campaign against the Angikar practice and alleges sexual abuse involving religious figures and their associates. The speaker also alleges that young women are offered to religious figures in parts of Kathiawar.",
       "claims": [
-        "Alleges that campaign participants pressure Goswami children to state on video that they disagree with the practice.",
-        "Alleges that associates sexually assault a person after a religious figure has done so.",
-        "Alleges that that, in parts of Kathiawar, 18-year-old daughters are offered as virgins to religious figures."
+        "Campaign participants pressure Goswami children to state on video that they disagree with the practice.",
+        "Associates sexually assault a person after a religious figure has done so.",
+        "In parts of Kathiawar, 18-year-old daughters are offered as virgins to religious figures."
       ],
       "tags": [
         "Angikar",
@@ -2545,10 +2546,10 @@
       "duration_seconds": 347,
       "summary_en": "The speaker alleges that a woman was described as an offering and condemns alleged sexual conduct carried out in the name of religion and Angikar. The speaker calls on people to speak out and questions the motives of those who criticize the campaign.",
       "claims": [
-        "Alleges that a man’s wife was described as an offering.",
-        "Alleges that sexual conduct is carried out in the name of religion and Angikar.",
-        "Alleges that such conduct is a grave sin and does not bring spiritual welfare.",
-        "Alleges that someone calling the campaigner antisocial may themselves be involved in sexual misconduct."
+        "A man’s wife was described as an offering.",
+        "Sexual conduct is carried out in the name of religion and Angikar.",
+        "Such conduct is a grave sin and does not bring spiritual welfare.",
+        "Someone calling the campaigner antisocial may themselves be involved in sexual misconduct."
       ],
       "tags": [
         "Angikar",
@@ -2580,9 +2581,9 @@
       "duration_seconds": 3113,
       "summary_en": "The speaker alleges misconduct involving young women who come to serve and criticizes a religious initiation involving a teenage girl and an older man. The excerpts also contain an incomplete account involving several young men.",
       "claims": [
-        "Alleges that a man in Ahmedabad committed a wrongful act against a young woman from London.",
-        "Alleges that daughters come to the community in the name of service.",
-        "Alleges that a 16-year-old girl was sent to a man aged 55–60 for an initiation while female relatives waited outside."
+        "A man in Ahmedabad committed a wrongful act against a young woman from London.",
+        "Daughters come to the community in the name of service.",
+        "A 16-year-old girl was sent to a man aged 55–60 for an initiation while female relatives waited outside."
       ],
       "tags": [
         "Angikar",
@@ -2633,10 +2634,10 @@
       "duration_seconds": 2827,
       "summary_en": "The speaker says he is a witness and claims to possess information about children and other witnesses. He also warns those he addresses and makes threats of violence.",
       "claims": [
-        "Alleges that audio clips exist from other witnesses concerning children.",
-        "Alleges that he is personally a witness.",
-        "Alleges that he has kept substantial information to himself.",
-        "Alleges that those he addresses would be responsible if he were harmed."
+        "Audio clips exist from other witnesses concerning children.",
+        "He is personally a witness.",
+        "He has kept substantial information to himself.",
+        "Those he addresses would be responsible if he were harmed."
       ],
       "tags": [
         "Angikar",
@@ -2679,10 +2680,10 @@
       "duration_seconds": 1726,
       "summary_en": "The speaker alleges that girls have been exploited and refers to two alleged suicides. The speaker also recounts a student’s allegation that a religious scholar sought to abuse him.",
       "claims": [
-        "Alleges that two girls died by suicide in a recent case.",
-        "Alleges that girls are exploited by people in India.",
-        "Alleges that a scholar sought to abuse a 15- or 16-year-old student.",
-        "Alleges that the scholar called the student daily and that the student was afraid."
+        "Two girls died by suicide in a recent case.",
+        "Girls are exploited by people in India.",
+        "A scholar sought to abuse a 15- or 16-year-old student.",
+        "The scholar called the student daily and that the student was afraid."
       ],
       "tags": [
         "Angikar",
@@ -2727,10 +2728,10 @@
       "duration_seconds": 3099,
       "summary_en": "The speaker alleges sexual abuse of a niece and criticizes the community’s response. The speaker also refers to a girl in Leicester and raises an unclear concern involving teenage girls and a religious figure.",
       "claims": [
-        "Alleges that a man sexually abuses his niece.",
-        "Alleges that religious figures help sort out such incidents.",
-        "Alleges that a girl in Leicester was rescued but community awareness remained lacking.",
-        "Alleges that an uncle justified abusing his niece with a remark about tasting his own flower."
+        "A man sexually abuses his niece.",
+        "Religious figures help sort out such incidents.",
+        "A girl in Leicester was rescued but community awareness remained lacking.",
+        "An uncle justified abusing his niece with a remark about tasting his own flower."
       ],
       "tags": [
         "Angikar",
@@ -2780,10 +2781,10 @@
       "duration_seconds": 1705,
       "summary_en": "The speaker recounts allegations of sexual exploitation linked to promises of spiritual experience. The speaker also alleges that videos connected with Angikar were used to threaten people, while parts of the captions are unclear.",
       "claims": [
-        "Alleges that a girl was persuaded to have sex repeatedly through promises of a spiritual experience.",
-        "Alleges that the girl later understood that she had been exploited.",
-        "Alleges that videos were recorded in connection with Angikar.",
-        "Alleges that someone threatened to leak a video if a person refused sex."
+        "A girl was persuaded to have sex repeatedly through promises of a spiritual experience.",
+        "The girl later understood that she had been exploited.",
+        "Videos were recorded in connection with Angikar.",
+        "Someone threatened to leak a video if a person refused sex."
       ],
       "tags": [
         "Angikar",
@@ -2832,10 +2833,10 @@
       "duration_seconds": 1090,
       "summary_en": "The speaker alleges that women have been trapped and sexually exploited, and calls for accountability. The speaker also urges men to consider women’s experiences.",
       "claims": [
-        "Alleges that women have been forcibly trapped.",
-        "Alleges that the experience leaves victims emotionally devastated.",
-        "Alleges that religious figures in Amreli have exploited women.",
-        "Alleges that some husbands send their wives to religious figures."
+        "Women have been forcibly trapped.",
+        "The experience leaves victims emotionally devastated.",
+        "Religious figures in Amreli have exploited women.",
+        "Some husbands send their wives to religious figures."
       ],
       "tags": [
         "Angikar",
@@ -2883,10 +2884,10 @@
       "duration_seconds": 2683,
       "summary_en": "The speaker alleges that some women have sexual relationships with religious figures without their husbands’ knowledge. The speaker also warns that religious figures and their sons may pose a threat to daughters.",
       "claims": [
-        "Alleges that some women visit a religious figure for sex without their husbands’ knowledge.",
-        "Alleges that religious figures pose a threat to women in families.",
-        "Alleges that the sons of religious figures may cast inappropriate looks at daughters.",
-        "Alleges that a religious figure who looks inappropriately at daughters is sitting among the community."
+        "Some women visit a religious figure for sex without their husbands’ knowledge.",
+        "Religious figures pose a threat to women in families.",
+        "The sons of religious figures may cast inappropriate looks at daughters.",
+        "A religious figure who looks inappropriately at daughters is sitting among the community."
       ],
       "tags": [
         "Angikar",
@@ -2937,11 +2938,11 @@
       "duration_seconds": 2059,
       "summary_en": "The speaker alleges sexual wrongdoing involving a 16-year-old and calls for investigation into three reported suicides. The speaker also alleges that some members of a religious community lure women by claiming to be Krishna.",
       "claims": [
-        "Alleges that sexual wrongdoing involving a 16-year-old and a 55-year-old man.",
-        "Alleges that evidence is available in YouTube videos.",
-        "Alleges that three cases of suicide were identified by name and should be investigated.",
-        "Alleges that some Goswami youths engage in sexual misconduct and lure women by claiming to be Krishna.",
-        "Alleges that a 16-year-old was raped while her mother and grandmother waited outside."
+        "The speaker describes alleged sexual wrongdoing involving a 16-year-old and a 55-year-old man.",
+        "Evidence is available in YouTube videos.",
+        "Three cases of suicide were identified by name and should be investigated.",
+        "Some Goswami youths engage in sexual misconduct and lure women by claiming to be Krishna.",
+        "A 16-year-old was raped while her mother and grandmother waited outside."
       ],
       "tags": [
         "Angikar",
@@ -2989,10 +2990,10 @@
       "duration_seconds": 3357,
       "summary_en": "The speaker alleges misconduct involving a ninth-grade girl and describes an incident involving a man’s ritual hair tuft. The speaker also alleges that Goswami religious figures issue death threats.",
       "claims": [
-        "Alleges that a Goswami looked at a ninth-grade girl inappropriately.",
-        "Alleges that the girl fled and later experienced severe psychological distress.",
-        "Alleges that a daughter-in-law cut off a man’s ritual hair tuft after finding him with another woman.",
-        "Alleges that goswami religious figures make death threats."
+        "A Goswami looked at a ninth-grade girl inappropriately.",
+        "The girl fled and later experienced severe psychological distress.",
+        "A daughter-in-law cut off a man’s ritual hair tuft after finding him with another woman.",
+        "Goswami religious figures make death threats."
       ],
       "tags": [
         "Angikar",
@@ -3036,10 +3037,10 @@
       "duration_seconds": 4910,
       "summary_en": "The speaker alleges that sexually explicit gatherings and coercive practices occur in several places. The speaker also describes an alleged sexual assault of a 16-year-old and claims that young girls are brought to Goswami religious figures.",
       "claims": [
-        "Alleges that a gathering involving extensive nudity takes place under the name Vrajyuvati Satsang.",
-        "Alleges that sexual activity occurs in several cities and that mothers and grandmothers force participation in some areas.",
-        "Alleges that a 60-year-old religious figure sexually assaulted a 16-year-old girl.",
-        "Alleges that young girls in Gondal are brought to or embrace Goswami religious figures."
+        "A gathering involving extensive nudity takes place under the name Vrajyuvati Satsang.",
+        "Sexual activity occurs in several cities and that mothers and grandmothers force participation in some areas.",
+        "A 60-year-old religious figure sexually assaulted a 16-year-old girl.",
+        "Young girls in Gondal are brought to or embrace Goswami religious figures."
       ],
       "tags": [
         "Angikar",
@@ -3091,11 +3092,11 @@
       "duration_seconds": 521,
       "summary_en": "The speaker alleges that people used religious warnings and repeated persuasion to pressure the family into accepting initiation. The speaker says they also wanted to involve a daughter, but the family resisted.",
       "claims": [
-        "Alleges that people warned the family of punishment and hell.",
-        "Alleges that people harassed and exploited the family.",
-        "Alleges that the family was urged to offer body, mind and wealth.",
-        "Alleges that people wanted to involve the speaker’s daughter.",
-        "Alleges that the family resisted initiation."
+        "People warned the family of punishment and hell.",
+        "People harassed and exploited the family.",
+        "The family was urged to offer body, mind and wealth.",
+        "People wanted to involve the speaker’s daughter.",
+        "The family resisted initiation."
       ],
       "tags": [
         "Angikar",
@@ -3137,11 +3138,11 @@
       "duration_seconds": 406,
       "summary_en": "The speaker alleges that people used religious gatherings and promises to try to draw Vaishnavs into sexual misconduct. She also alleges that one person threatened to abduct her after she refused his proposal.",
       "claims": [
-        "Alleges that religious gatherings were used to try to draw Vaishnavs into sexual misconduct.",
-        "Alleges that people gradually shifted their conversations toward trapping her.",
-        "Alleges that a man proposed marriage and promised an excellent son through rituals.",
-        "Alleges that she refused the proposal by phone.",
-        "Alleges that the man threatened to abduct her."
+        "Religious gatherings were used to try to draw Vaishnavs into sexual misconduct.",
+        "People gradually shifted their conversations toward trapping her.",
+        "A man proposed marriage and promised an excellent son through rituals.",
+        "She refused the proposal by phone.",
+        "The man threatened to abduct her."
       ],
       "tags": [
         "Angikar",
@@ -3184,9 +3185,9 @@
       "duration_seconds": 1960,
       "summary_en": "The speaker alleges that Vaishnav women and girls are being sexually exploited and calls for an end to sexual misconduct. The speaker says devotees may visit havelis where Goswamis provide darshan, accept offerings and refrain from such misconduct.",
       "claims": [
-        "Alleges that vaishnav women and girls are being used and abandoned.",
-        "Alleges that some people claim supernatural powers.",
-        "Alleges that sexual misconduct occurs at havelis."
+        "Vaishnav women and girls are being used and abandoned.",
+        "Some people claim supernatural powers.",
+        "Sexual misconduct occurs at havelis."
       ],
       "tags": [
         "Angikar",
@@ -3224,10 +3225,10 @@
       "duration_seconds": 2327,
       "summary_en": "The speaker alleges that girls are groomed and taken to Goswamis and that women have reported sexual demands and encounters. The speaker also alleges instances of sacrifice and suicide and claims to have witnessed the practice.",
       "claims": [
-        "Alleges that girls are gradually groomed and taken to Goswamis.",
-        "Alleges that women have reported sexual encounters or demands associated with the practice.",
-        "Alleges that attempts were made to sacrifice women and that some women died by suicide.",
-        "Alleges that the speaker witnessed the Angikar practice and is willing to name those involved."
+        "Girls are gradually groomed and taken to Goswamis.",
+        "Women have reported sexual encounters or demands associated with the practice.",
+        "Attempts were made to sacrifice women and that some women died by suicide.",
+        "The speaker witnessed the Angikar practice and is willing to name those involved."
       ],
       "tags": [
         "Angikar",
@@ -3281,10 +3282,10 @@
       "duration_seconds": 1330,
       "summary_en": "The speaker alleges that sexual misconduct has contributed to suicides and refers to the alleged rape of a 16-year-old girl. The speaker calls for Goswamis who engage in misconduct to be barred and says local trustees have not supported the campaign.",
       "claims": [
-        "Alleges that sexual misconduct has contributed to an increase in suicides.",
-        "Alleges that a 16-year-old girl was raped.",
-        "Alleges that no Vadodara trustee supports the speaker or the campaign against the practice.",
-        "Alleges that goswamis have engaged in sexual misconduct."
+        "Sexual misconduct has contributed to an increase in suicides.",
+        "A 16-year-old girl was raped.",
+        "No Vadodara trustee supports the speaker or the campaign against the practice.",
+        "Goswamis have engaged in sexual misconduct."
       ],
       "tags": [
         "Angikar",
@@ -3329,10 +3330,10 @@
       "duration_seconds": 127,
       "summary_en": "The speaker alleges that a man associated with a temple harmed her sister and made an inappropriate remark to her daughter during a video call.",
       "claims": [
-        "Alleges that a temple-associated man did not spare her sister.",
-        "Alleges that her sister became mentally unwell.",
-        "Alleges that the man asked whether her daughter was alone during a video call.",
-        "Alleges that he made a suggestive remark about her daughter’s hair and mountain peaks."
+        "A temple-associated man did not spare her sister.",
+        "Her sister became mentally unwell.",
+        "The man asked whether her daughter was alone during a video call.",
+        "He made a suggestive remark about her daughter’s hair and mountain peaks."
       ],
       "tags": [
         "Angikar",
@@ -3376,10 +3377,10 @@
       "duration_seconds": 5072,
       "summary_en": "The speaker urges collective marriages for Vaishnav young people and criticizes what he describes as inappropriate attitudes toward girls. He also refers to threats and makes other remarks whose context is unclear.",
       "claims": [
-        "Alleges that some people do not treat girls as their own daughters.",
-        "Alleges that a man of 55 may lust after a 16-year-old girl.",
-        "Alleges that videos have not yet been released.",
-        "Alleges that someone’s son was threatened."
+        "Some people do not treat girls as their own daughters.",
+        "A man of 55 may lust after a 16-year-old girl.",
+        "Videos have not yet been released.",
+        "Someone’s son was threatened."
       ],
       "tags": [
         "Grooming",
@@ -3414,10 +3415,10 @@
       "duration_seconds": 995,
       "summary_en": "The speaker alleges sexual misconduct and harmful attitudes toward girls within the community. He criticizes those he believes fail to protect girls’ dignity.",
       "claims": [
-        "Alleges that a Goswami exploits his position to pursue sexual desires.",
-        "Alleges that people direct inappropriate looks at girls aged 16 or 17.",
-        "Alleges that female relatives tell girls that bleeding does not matter in a situation described unclearly.",
-        "Alleges that a girl’s self-respect and dignity are being destroyed."
+        "A Goswami exploits his position to pursue sexual desires.",
+        "People direct inappropriate looks at girls aged 16 or 17.",
+        "Female relatives tell girls that bleeding does not matter in a situation described unclearly.",
+        "A girl’s self-respect and dignity are being destroyed."
       ],
       "tags": [
         "Angikar",
@@ -3456,10 +3457,10 @@
       "duration_seconds": 4304,
       "summary_en": "The speaker alleges inappropriate conduct involving a pillow during a religious practice and makes accusations of sexual misconduct. The speaker warns that daughters could face serious harm, including suicide or sexually transmitted infections.",
       "claims": [
-        "Alleges that a pillow is placed between figures during a ritual of putting them to bed.",
-        "Alleges that an opening is made in the pillow.",
-        "Alleges that sexual misconduct involving a religious leader.",
-        "Alleges that daughters could face suicide or sexually transmitted infections."
+        "A pillow is placed between figures during a ritual of putting them to bed.",
+        "An opening is made in the pillow.",
+        "The speaker describes alleged sexual misconduct involving a religious leader.",
+        "Daughters could face suicide or sexually transmitted infections."
       ],
       "tags": [
         "Angikar",
@@ -3508,11 +3509,11 @@
       "duration_seconds": 2605,
       "summary_en": "The speaker alleges sexual misconduct involving religious figures and says evidence exists concerning a death in a Godhra case. The speaker also alleges misconduct involving children after religious initiation in other religious communities.",
       "claims": [
-        "Alleges that sexual misconduct involving Goswami religious figures.",
-        "Alleges that having evidence concerning how a person died in a Godhra case.",
-        "Alleges that a case involving the daughter of a woman known to the speaker.",
-        "Alleges that sexual misconduct within the Swaminarayan and Jain communities.",
-        "Alleges that some children are abused after being initiated."
+        "The speaker describes alleged sexual misconduct involving Goswami religious figures.",
+        "The speaker says evidence exists concerning how a person died in a Godhra case.",
+        "The speaker mentions a case involving the daughter of a woman they know.",
+        "The speaker alleges sexual misconduct within the Swaminarayan and Jain communities.",
+        "Some children are abused after being initiated."
       ],
       "tags": [
         "Angikar",
@@ -3562,10 +3563,10 @@
       "duration_seconds": 2478,
       "summary_en": "The speaker alleges that a 16-year-old girl is sent for angikar and questions whether sexual activity between a minor and an older man can be justified. The speaker also makes a threat involving turpentine and a sheet.",
       "claims": [
-        "Alleges that a 60-year-old man has sex with a 16-year-old girl.",
-        "Alleges that a young girl was married to an older man and kept hungry until she agreed to sex.",
-        "Alleges that a celebration followed her agreement.",
-        "Alleges that parents send their 16-year-old daughters for angikar because of blind faith."
+        "A 60-year-old man has sex with a 16-year-old girl.",
+        "A young girl was married to an older man and kept hungry until she agreed to sex.",
+        "A celebration followed her agreement.",
+        "Parents send their 16-year-old daughters for angikar because of blind faith."
       ],
       "tags": [
         "Angikar",
@@ -3620,10 +3621,10 @@
       ],
       "summary_en": "The speaker alleges that a woman is being drawn into another angikar episode and that sexual activity is being planned again at a farmhouse in Ahmedabad. The speaker says he has the address and details and warns of a possible raid.",
       "claims": [
-        "Alleges that a woman is being trapped in some way.",
-        "Alleges that another angikar episode has been started.",
-        "Alleges that sexual activities are being planned again at a farmhouse in Ahmedabad.",
-        "Alleges that he has the farmhouse address and proper details."
+        "A woman is being trapped in some way.",
+        "Another angikar episode has been started.",
+        "Sexual activities are being planned again at a farmhouse in Ahmedabad.",
+        "He has the farmhouse address and proper details."
       ],
       "tags": [
         "Angikar",
@@ -3666,10 +3667,10 @@
       "duration_seconds": 6731,
       "summary_en": "The speaker alleges sexual misconduct involving people attending a satsang and a visiting religious figure. The speaker also refers to sending virgin girls to a place called the “doodhghar,” though the captioned account is fragmentary.",
       "claims": [
-        "Alleges that couples attending a satsang engage in sexual activity with others.",
-        "Alleges that a visiting religious figure stays in devotees’ homes and approaches a woman after her husband leaves for work.",
-        "Alleges that a person was involved in sending virgin girls to the “doodhghar.”.",
-        "Alleges that someone has taken a child into their mouth and should stop."
+        "Couples attending a satsang engage in sexual activity with others.",
+        "A visiting religious figure stays in devotees’ homes and approaches a woman after her husband leaves for work.",
+        "A person was involved in sending virgin girls to the “doodhghar.”.",
+        "Someone has taken a child into their mouth and should stop."
       ],
       "tags": [
         "Angikar",
@@ -3723,10 +3724,10 @@
       "duration_seconds": 2915,
       "summary_en": "The speaker questions stories about Thakorji and food offerings made in the name of a Goswami child. The speaker also alleges that people commit sexual misconduct in India and urges that it stop.",
       "claims": [
-        "Alleges that a story claims Thakorji appeared to a girl, after which she stopped going outside.",
-        "Alleges that someone prepares an offering in a Goswami child’s name and presents it to Thakorji.",
-        "Alleges that people commit sexual misconduct in India.",
-        "Alleges that people at a US haveli would listen if asked to stop such conduct."
+        "A story claims Thakorji appeared to a girl, after which she stopped going outside.",
+        "Someone prepares an offering in a Goswami child’s name and presents it to Thakorji.",
+        "People commit sexual misconduct in India.",
+        "People at a US haveli would listen if asked to stop such conduct."
       ],
       "tags": [
         "Angikar",
@@ -3773,10 +3774,10 @@
       "duration_seconds": 916,
       "summary_en": "The speaker alleges that efforts to protect a girl were met with abuse and raises concerns about grooming and taking women somewhere. The speaker also discusses whether to delete a video and mentions a possible sting operation involving young people.",
       "claims": [
-        "Alleges that efforts to prevent a girl from being drawn in are met with abuse.",
-        "Alleges that a religious figure or others sent a message to a friend’s wife.",
-        "Alleges that people groom women and take them somewhere.",
-        "Alleges that a woman became frightened after the speaker intended to show her a video."
+        "Efforts to prevent a girl from being drawn in are met with abuse.",
+        "A religious figure or others sent a message to a friend’s wife.",
+        "People groom women and take them somewhere.",
+        "A woman became frightened after the speaker intended to show her a video."
       ],
       "tags": [
         "Angikar",
@@ -3822,10 +3823,10 @@
       "duration_seconds": 3250,
       "summary_en": "The speaker discusses surrender and initiation, suggesting that true surrender keeps a devotee focused on God. The speaker also begins discussing devotional service and conduct toward the deity.",
       "claims": [
-        "Alleges that surrender keeps the soul focused on God throughout the day.",
-        "Alleges that genuine initiation should leave no desire for anything else.",
-        "Alleges that initiation will not occur merely by assuming one is surrendering.",
-        "Alleges that conduct toward the deity should follow the manner appropriate to devotional service."
+        "Surrender keeps the soul focused on God throughout the day.",
+        "Genuine initiation should leave no desire for anything else.",
+        "Initiation will not occur merely by assuming one is surrendering.",
+        "Conduct toward the deity should follow the manner appropriate to devotional service."
       ],
       "tags": [
         "Angikar",
@@ -3857,10 +3858,10 @@
       "duration_seconds": 1740,
       "summary_en": "The speaker describes devotees discussing worldly affairs and criticizes what the speaker sees as reluctance to serve the deity. The speaker also refers to worship and religious practices outside that service.",
       "claims": [
-        "Alleges that devotees gather or use the phone to gossip about worldly affairs.",
-        "Alleges that some devotees engage in other forms of worship or tantric practices.",
-        "Alleges that devotees are unwilling to apply themselves to serving the Lord.",
-        "Alleges that some wake and put the deity to rest early and regard it as a relief."
+        "Devotees gather or use the phone to gossip about worldly affairs.",
+        "Some devotees engage in other forms of worship or tantric practices.",
+        "Devotees are unwilling to apply themselves to serving the Lord.",
+        "Some wake and put the deity to rest early and regard it as a relief."
       ],
       "tags": [
         "Angikar",
@@ -3905,10 +3906,10 @@
       ],
       "summary_en": "The speaker alleges that sexual activity occurs at gatherings described as “kotdi satsang” in several locations. The speaker also alleges incestuous sexual activity within households in Surat.",
       "claims": [
-        "Alleges that women engage in sexual activity with other women at gatherings called “kotdi satsang.”.",
-        "Alleges that some gatherings involve women and several men, including partners other than their spouses, before an open shrine.",
-        "Alleges that similar activity occurs in Ahmedabad, Vasai, Mira Road and Surat.",
-        "Alleges that incestuous sexual activity occurs within households in Surat."
+        "Women engage in sexual activity with other women at gatherings called “kotdi satsang.”.",
+        "Some gatherings involve women and several men, including partners other than their spouses, before an open shrine.",
+        "Similar activity occurs in Ahmedabad, Vasai, Mira Road and Surat.",
+        "Incestuous sexual activity occurs within households in Surat."
       ],
       "tags": [
         "Angikar",
@@ -3954,11 +3955,11 @@
       "duration_seconds": 3050,
       "summary_en": "The speaker recounts an alleged invitation to embrace a religious figure and describes concerns about resistance and reputation. The speaker also recounts an allegation involving a girl and a religious figure.",
       "claims": [
-        "Alleges that a religious figure invited a woman into his embrace.",
-        "Alleges that a person feared reputational harm if they resisted.",
-        "Alleges that people are falsely taught to stay away from feelings toward the opposite sex.",
-        "Alleges that a religious figure asked a woman to send her daughter to him.",
-        "Alleges that a woman's husband said their daughter was the religious figure's child."
+        "A religious figure invited a woman into his embrace.",
+        "A person feared reputational harm if they resisted.",
+        "People are falsely taught to stay away from feelings toward the opposite sex.",
+        "A religious figure asked a woman to send her daughter to him.",
+        "A woman's husband said their daughter was the religious figure's child."
       ],
       "tags": [
         "Angikar",
@@ -4007,11 +4008,11 @@
       "duration_seconds": 2314,
       "summary_en": "The speaker alleges that an older man impregnated a young woman and arranged an abortion. The speaker also alleges that religious verses and gatherings are misused for sexual activity.",
       "claims": [
-        "Alleges that an older man impregnated a young woman.",
-        "Alleges that an abortion was arranged through a doctor.",
-        "Alleges that sexual activity takes place before a deity under the name of satsang.",
-        "Alleges that people misinterpret religious verses during spring gatherings.",
-        "Alleges that children are summoned to farmhouses and resorts for gatherings involving religious figures."
+        "An older man impregnated a young woman.",
+        "An abortion was arranged through a doctor.",
+        "Sexual activity takes place before a deity under the name of satsang.",
+        "People misinterpret religious verses during spring gatherings.",
+        "Children are summoned to farmhouses and resorts for gatherings involving religious figures."
       ],
       "tags": [
         "Angikar",
@@ -4063,10 +4064,10 @@
       "duration_seconds": 2039,
       "summary_en": "The speaker challenges certain conduct associated with Brahma Sambandh and questions the actions of religious figures. The captions are fragmentary, and some of their meaning is uncertain.",
       "claims": [
-        "Alleges that the practice should be described and conducted openly.",
-        "Alleges that a physical aspect of Brahma Sambandh is treated differently for women.",
-        "Alleges that lineage is invoked as authority to establish a devotee’s relationship with God.",
-        "Alleges that certain conduct by a religious figure does not make that person Mahaprabhuji."
+        "The practice should be described and conducted openly.",
+        "A physical aspect of Brahma Sambandh is treated differently for women.",
+        "Lineage is invoked as authority to establish a devotee’s relationship with God.",
+        "Certain conduct by a religious figure does not make that person Mahaprabhuji."
       ],
       "tags": [
         "Angikar",
@@ -4107,10 +4108,10 @@
       "duration_seconds": 3620,
       "summary_en": "The speaker alleges that some religious figures engage in occult practices and recounts an alleged unwanted embrace during Brahma Sambandh. The speaker also refers to a video-call incident involving a schoolgirl, but the excerpt does not state what was said.",
       "claims": [
-        "Alleges that some religious figures engage in occult practices.",
-        "Alleges that a religious figure made a video call to a girl in tenth grade.",
-        "Alleges that a religious figure embraced a woman during Brahma Sambandh without her consent.",
-        "Alleges that the woman pushed him away and fled."
+        "Some religious figures engage in occult practices.",
+        "A religious figure made a video call to a girl in tenth grade.",
+        "A religious figure embraced a woman during Brahma Sambandh without her consent.",
+        "The woman pushed him away and fled."
       ],
       "tags": [
         "Angikar",
@@ -4156,10 +4157,10 @@
       "duration_seconds": 652,
       "summary_en": "The speaker alleges sexual misconduct involving people associated with the Angikar practice and their followers. The speaker challenges them and says that old audio clips could be played publicly.",
       "claims": [
-        "Alleges that people involved in the Angikar practice and their followers engage in sexual misconduct.",
-        "Alleges that medical tests could reveal the extent of their alleged misconduct.",
-        "Alleges that audio clips involving some people went viral seven or eight years earlier.",
-        "Alleges that the named audio clips could expose those involved if a defamation case reaches court."
+        "People involved in the Angikar practice and their followers engage in sexual misconduct.",
+        "Medical tests could reveal the extent of their alleged misconduct.",
+        "Audio clips involving some people went viral seven or eight years earlier.",
+        "The named audio clips could expose those involved if a defamation case reaches court."
       ],
       "tags": [
         "Angikar",
@@ -4200,10 +4201,10 @@
       "duration_seconds": 1955,
       "summary_en": "The speaker discusses Vaishnav religious practice and alleges that some religious figures perform rituals for money. The speaker also alleges a sexual motive behind some instances of Angikar.",
       "claims": [
-        "Alleges that some religious figures perform chants and rituals in exchange for money.",
-        "Alleges that religious figures may distinguish between people based on caste.",
-        "Alleges that some fear losing their livelihood if they refuse requests.",
-        "Alleges that some instances of Angikar are motivated by a desire for sex."
+        "Some religious figures perform chants and rituals in exchange for money.",
+        "Religious figures may distinguish between people based on caste.",
+        "Some fear losing their livelihood if they refuse requests.",
+        "Some instances of Angikar are motivated by a desire for sex."
       ],
       "tags": [
         "Angikar",
@@ -4247,10 +4248,10 @@
       "duration_seconds": 4005,
       "summary_en": "The speaker alleges that sending a child to certain religious teachers could weaken the child’s devotion and expose the child to physical abuse. The speaker also discusses allowing children to play with a household deity and questions a devotional practice.",
       "claims": [
-        "Alleges that sending a child to certain religious teachers could deprive the child of devotion.",
-        "Alleges that a child sent to such a teacher could be physically abused.",
-        "Alleges that some people keep children away from religious practice to prevent them from touching the household deity.",
-        "Alleges that a devotional practice involving repeated chanting of Radha’s name sidelines Krishna."
+        "Sending a child to certain religious teachers could deprive the child of devotion.",
+        "A child sent to such a teacher could be physically abused.",
+        "Some people keep children away from religious practice to prevent them from touching the household deity.",
+        "A devotional practice involving repeated chanting of Radha’s name sidelines Krishna."
       ],
       "tags": [
         "Angikar",
@@ -4289,10 +4290,10 @@
       "duration_seconds": 2412,
       "summary_en": "The speaker alleges that a religious teacher in his forties touched a boy inappropriately and that the boy told him about it. He also discusses alleged child exploitation and invokes compassion for potential victims.",
       "claims": [
-        "Alleges that a religious teacher touched a boy inappropriately.",
-        "Alleges that the boy told the speaker about the touching on his platform.",
-        "Alleges that a child was asked to show a nude photograph.",
-        "Alleges that some people take women to bed under the guise of devotion."
+        "A religious teacher touched a boy inappropriately.",
+        "The boy told the speaker about the touching on his platform.",
+        "A child was asked to show a nude photograph.",
+        "Some people take women to bed under the guise of devotion."
       ],
       "tags": [
         "Angikar",
@@ -4340,9 +4341,9 @@
       "duration_seconds": 960,
       "summary_en": "The speaker alleges that a religious figure could sexually pursue a young woman and calls for legal action against alleged abusers. He says that a person who commits rape remains a rapist regardless of their status as a guru.",
       "claims": [
-        "Alleges that a religious figure might cast a predatory eye on a girl when she turns 18.",
-        "Alleges that predatory people are present within the religious community.",
-        "Alleges that a person who commits rape remains a rapist even if he becomes a prominent guru."
+        "A religious figure might cast a predatory eye on a girl when she turns 18.",
+        "Predatory people are present within the religious community.",
+        "A person who commits rape remains a rapist even if he becomes a prominent guru."
       ],
       "tags": [
         "Angikar",
@@ -4383,10 +4384,10 @@
       "duration_seconds": 3580,
       "summary_en": "The speaker alleges that religious figures have sex with women under the pretext of receiving donations. He also refers to the potential abuse of a seven-year-old girl and describes alleged sexual conduct.",
       "claims": [
-        "Alleges that people have sex with multiple women under the pretext of receiving donations.",
-        "Alleges that a Goswami Balak has engaged in misconduct in the homes he visits.",
-        "Alleges that beliefs described as superstition may obscure the risk of abuse of a young girl.",
-        "Alleges that some men pursue women repeatedly and behave aggressively during sexual encounters."
+        "People have sex with multiple women under the pretext of receiving donations.",
+        "A Goswami Balak has engaged in misconduct in the homes he visits.",
+        "Beliefs described as superstition may obscure the risk of abuse of a young girl.",
+        "Some men pursue women repeatedly and behave aggressively during sexual encounters."
       ],
       "tags": [
         "Angikar",
@@ -4433,10 +4434,10 @@
       "duration_seconds": 1253,
       "summary_en": "The speaker criticizes what he describes as hypocrisy surrounding traditional dress and offerings. He alleges exploitation and warns against sending children to Goswami religious leaders.",
       "claims": [
-        "Alleges that someone changes into traditional dress to create a misleading impression.",
-        "Alleges that a Goswami religious leader engages in sexual misconduct.",
-        "Alleges that money is collected and people’s goodwill is exploited.",
-        "Alleges that children are sent to Goswami religious leaders after being taught the Yamunashtak."
+        "Someone changes into traditional dress to create a misleading impression.",
+        "A Goswami religious leader engages in sexual misconduct.",
+        "Money is collected and people’s goodwill is exploited.",
+        "Children are sent to Goswami religious leaders after being taught the Yamunashtak."
       ],
       "tags": [
         "Angikar",
@@ -4471,10 +4472,10 @@
       "duration_seconds": 1797,
       "summary_en": "The speaker alleges that Vaishnav devotees are being groomed and warns that girls aged 17 and 18 are being targeted. The speaker also objects to a statement about Yashoda and the nature of her devotion.",
       "claims": [
-        "Alleges that vaishnav devotees are being groomed.",
-        "Alleges that sexual activity will occur under a pretext.",
-        "Alleges that women caught up in grooming may become groomers themselves.",
-        "Alleges that girls aged 17 and 18 are being targeted."
+        "Vaishnav devotees are being groomed.",
+        "Sexual activity will occur under a pretext.",
+        "Women caught up in grooming may become groomers themselves.",
+        "Girls aged 17 and 18 are being targeted."
       ],
       "tags": [
         "Angikar",
@@ -4517,10 +4518,10 @@
       "duration_seconds": 3389,
       "summary_en": "The speaker alleges sexual misconduct involving Goswamis and children, and describes alleged sexual conduct during pilgrimages. The speaker also refers to a possible commission connected with a large pilgrimage.",
       "claims": [
-        "Alleges that some Goswamis seek sexual relations with children.",
-        "Alleges that a commission was discussed in connection with a large pilgrimage.",
-        "Alleges that people were kissed daily during an earlier pilgrimage.",
-        "Alleges that sexual conduct continued during a recent pilgrimage."
+        "Some Goswamis seek sexual relations with children.",
+        "A commission was discussed in connection with a large pilgrimage.",
+        "People were kissed daily during an earlier pilgrimage.",
+        "Sexual conduct continued during a recent pilgrimage."
       ],
       "tags": [
         "Angikar",
@@ -4559,10 +4560,10 @@
       "duration_seconds": 2282,
       "summary_en": "The speaker rejects the idea that sex can purify a person or grant access to divine play, and discusses devotion and religious teachings. The speaker urges listeners to attend to foundational texts before discussing more advanced devotional themes.",
       "claims": [
-        "Alleges that some people claim sex can purify them or grant access to divine play.",
-        "Alleges that such a claim is incompatible with the purpose of the body given for service.",
-        "Alleges that describes a transformation of rajoguna in connection with devotional depictions.",
-        "Alleges that urges listeners to study foundational texts before discussing advanced devotional themes."
+        "Some people claim sex can purify them or grant access to divine play.",
+        "Such a claim is incompatible with the purpose of the body given for service.",
+        "The speaker describes a transformation of rajoguna in connection with devotional depictions.",
+        "The speaker urges listeners to study foundational texts before discussing advanced devotional themes."
       ],
       "tags": [
         "Angikar",
@@ -4594,10 +4595,10 @@
       "duration_seconds": 2024,
       "summary_en": "The speaker alleges that people have threatened him and describes allegations concerning an initiation ritual and other conduct. He also says he will show the accounts involved.",
       "claims": [
-        "Alleges that a man threatened to break his legs.",
-        "Alleges that people from Ahmedabad openly threatened him.",
-        "Alleges that a woman had a daughter conceived with a man's semen after an initiation ritual.",
-        "Alleges that women bathed a man while he was naked and that a raid uncovered gold and silver."
+        "A man threatened to break his legs.",
+        "People from Ahmedabad openly threatened him.",
+        "A woman had a daughter conceived with a man's semen after an initiation ritual.",
+        "Women bathed a man while he was naked and that a raid uncovered gold and silver."
       ],
       "tags": [
         "Angikar",
@@ -4645,10 +4646,10 @@
       "duration_seconds": 585,
       "summary_en": "The speaker alleges sexual misconduct and asks for names, addresses, and information about people he says are involved in the Angikar practice. He says he intends to involve police and take further action.",
       "claims": [
-        "Alleges that people are involved in the Angikar practice.",
-        "Alleges that a chairman had sex with someone's sister.",
-        "Alleges that people are running brothels.",
-        "Alleges that those concerned should face adultery accusations."
+        "People are involved in the Angikar practice.",
+        "A chairman had sex with someone's sister.",
+        "People are running brothels.",
+        "Those concerned should face adultery accusations."
       ],
       "tags": [
         "Angikar",
@@ -4687,11 +4688,11 @@
       "duration_seconds": 883,
       "summary_en": "The speaker alleges that he heard of the sexual abuse of a 16-year-old girl by a 60-year-old man over two years. He also expresses concern that he could be made to disappear.",
       "claims": [
-        "Alleges that people who block him enjoy the Angikar practice.",
-        "Alleges that a 60-year-old man sexually abused a 16-year-old girl and caused bleeding.",
-        "Alleges that the abuse continued for two years.",
-        "Alleges that the man told another person to use the girl when he was away.",
-        "Alleges that the people concerned might make him disappear."
+        "People who block him enjoy the Angikar practice.",
+        "A 60-year-old man sexually abused a 16-year-old girl and caused bleeding.",
+        "The abuse continued for two years.",
+        "The man told another person to use the girl when he was away.",
+        "The people concerned might make him disappear."
       ],
       "tags": [
         "Angikar",
@@ -4736,9 +4737,9 @@
       "duration_seconds": 3061,
       "summary_en": "The speaker alleges that some Goswami Balaks engage in sexual misconduct and look at women inappropriately. The speaker also criticizes trust-run havelis where no Goswami Balak presides.",
       "claims": [
-        "Alleges that some Goswami Balaks engage in sexual misconduct.",
-        "Alleges that some Goswami Balaks look at women inappropriately.",
-        "Alleges that trust-run havelis without a presiding Goswami Balak violate Pushtimarg principles."
+        "Some Goswami Balaks engage in sexual misconduct.",
+        "Some Goswami Balaks look at women inappropriately.",
+        "Trust-run havelis without a presiding Goswami Balak violate Pushtimarg principles."
       ],
       "tags": [
         "Angikar",
@@ -4783,10 +4784,10 @@
       "duration_seconds": 2096,
       "summary_en": "The speaker recounts a parent’s allegation that a man in his forties or fifties stared inappropriately at their 16-year-old daughter during a sermon. The speaker also alleges that similar misconduct occurs abroad and says a woman slapped a Goswami Balak there.",
       "claims": [
-        "Alleges that a man in his forties or fifties stared inappropriately at a 16-year-old girl during a sermon.",
-        "Alleges that some men behave inappropriately toward women and girls while abroad.",
-        "Alleges that a woman slapped a Goswami Balak eight or ten times abroad.",
-        "Alleges that some men continue to touch women inappropriately abroad."
+        "A man in his forties or fifties stared inappropriately at a 16-year-old girl during a sermon.",
+        "Some men behave inappropriately toward women and girls while abroad.",
+        "A woman slapped a Goswami Balak eight or ten times abroad.",
+        "Some men continue to touch women inappropriately abroad."
       ],
       "tags": [
         "Minor abuse",
@@ -4820,10 +4821,10 @@
       "duration_seconds": 2750,
       "summary_en": "The speaker recounts suspicions about intermediaries bringing girls in connection with Angikar and about the use of sex in tantric practice. The speaker also describes alleged inappropriate attention toward teenage girls and questions what action listeners took after a girl died by suicide.",
       "claims": [
-        "Alleges that intermediaries may have brought girls in connection with Angikar.",
-        "Alleges that sexual intercourse may have been used in tantric practice.",
-        "Alleges that girls as young as 15 or 16 were involved.",
-        "Alleges that a 40-year-old man could look inappropriately at a girl younger than his own daughter."
+        "Intermediaries may have brought girls in connection with Angikar.",
+        "Sexual intercourse may have been used in tantric practice.",
+        "Girls as young as 15 or 16 were involved.",
+        "A 40-year-old man could look inappropriately at a girl younger than his own daughter."
       ],
       "tags": [
         "Angikar",
@@ -4876,10 +4877,10 @@
       ],
       "summary_en": "The speaker recounts a story about a queen visiting Shrinathji and an incident involving temple service. The speaker also criticizes those who perform the ceremonial installation of a religious leader and alleges that people who speak out in Nathdwara disappear or are killed.",
       "claims": [
-        "Alleges that a queen’s clothes came off in a crowd after Shrinathji opened the temple doors.",
-        "Alleges that someone took keys from a sleeping religious leader’s pillow and performed the Mangala service.",
-        "Alleges that those who perform the ceremonial installation of the religious leader are at fault.",
-        "Alleges that people who raise their voices in Nathdwara disappear or are killed."
+        "A queen’s clothes came off in a crowd after Shrinathji opened the temple doors.",
+        "Someone took keys from a sleeping religious leader’s pillow and performed the Mangala service.",
+        "Those who perform the ceremonial installation of the religious leader are at fault.",
+        "People who raise their voices in Nathdwara disappear or are killed."
       ],
       "tags": [
         "Angikar",
@@ -4918,11 +4919,11 @@
       "duration_seconds": 1296,
       "summary_en": "The speaker alleges that female foeticide and the handing over of daughters to Goswami religious figures contribute to difficulties finding brides. The speaker also condemns what he describes as sexual misconduct associated with angikar.",
       "claims": [
-        "Alleges that families face difficulty finding brides for their sons.",
-        "Alleges that female foeticide contributes to this difficulty.",
-        "Alleges that daughters are handed over to Goswami religious figures, particularly in Kathiawar.",
-        "Alleges that a practice involving a daughter’s first night with a religious figure is a principal cause of the problem.",
-        "Alleges that sexual misconduct is being carried on in connection with angikar."
+        "Families face difficulty finding brides for their sons.",
+        "Female foeticide contributes to this difficulty.",
+        "Daughters are handed over to Goswami religious figures, particularly in Kathiawar.",
+        "A practice involving a daughter’s first night with a religious figure is a principal cause of the problem.",
+        "Sexual misconduct is being carried on in connection with angikar."
       ],
       "tags": [
         "Angikar",
@@ -4974,10 +4975,10 @@
       ],
       "summary_en": "The speaker alleges that a group neglects religious service and grooms a devotee and his family. The speaker also seeks information about alleged trafficking and threatens action against people in Jamnagar and Junagadh.",
       "claims": [
-        "Alleges that a group shows no commitment to religious service.",
-        "Alleges that a devotee and his entire family are being groomed.",
-        "Alleges that someone acts as a middleman supplying girls.",
-        "Alleges that a person is connected to circumstances involving a girl who died by suicide and her mother."
+        "A group shows no commitment to religious service.",
+        "A devotee and his entire family are being groomed.",
+        "Someone acts as a middleman supplying girls.",
+        "A person is connected to circumstances involving a girl who died by suicide and her mother."
       ],
       "tags": [
         "Angikar",
@@ -5019,11 +5020,11 @@
       "duration_seconds": 3480,
       "summary_en": "The speaker alleges that a young man engaged in sexual misconduct involving boys and created a new profile after his chats were discovered. The speaker also alleges that a religious service was taught incorrectly and that someone threatened them.",
       "claims": [
-        "Alleges that a young man was caught engaging in conduct involving boys.",
-        "Alleges that sexual chats with boys were discovered.",
-        "Alleges that the young man sexually harassed boys and created a new profile.",
-        "Alleges that someone threatened them in connection with religious service.",
-        "Alleges that the method of serving God was taught incorrectly."
+        "A young man was caught engaging in conduct involving boys.",
+        "Sexual chats with boys were discovered.",
+        "The young man sexually harassed boys and created a new profile.",
+        "Someone threatened them in connection with religious service.",
+        "The method of serving God was taught incorrectly."
       ],
       "tags": [
         "Blackmail",
@@ -5059,10 +5060,10 @@
       "duration_seconds": 1270,
       "summary_en": "The speaker alleges that religious ideas are used to groom and sexually exploit girls. The captions refer to a 17-year-old and to exploitation lasting several years.",
       "claims": [
-        "Alleges that religious ideas are used to groom girls.",
-        "Alleges that a woman came to corrupt a 17-year-old girl.",
-        "Alleges that girls are sexually exploited for several years.",
-        "Alleges that the grooming must be stopped."
+        "Religious ideas are used to groom girls.",
+        "A woman came to corrupt a 17-year-old girl.",
+        "Girls are sexually exploited for several years.",
+        "The grooming must be stopped."
       ],
       "tags": [
         "Angikar",
@@ -5107,10 +5108,10 @@
       "duration_seconds": 1330,
       "summary_en": "The speaker recounts a woman’s allegation that a Goswami used tantra on her, causing recurring dreams and thoughts about him. The speaker attributes this to a lack of refuge in God.",
       "claims": [
-        "Alleges that a woman reported being subjected to tantra by a Goswami.",
-        "Alleges that the woman dreamed of a physical relationship with him.",
-        "Alleges that the woman saw him repeatedly in her thoughts and during worship.",
-        "Alleges that a lack of refuge in God was the reason for her experience."
+        "A woman reported being subjected to tantra by a Goswami.",
+        "The woman dreamed of a physical relationship with him.",
+        "The woman saw him repeatedly in her thoughts and during worship.",
+        "A lack of refuge in God was the reason for her experience."
       ],
       "tags": [
         "Blackmail",
@@ -5145,10 +5146,10 @@
       "duration_seconds": 2630,
       "summary_en": "The speaker alleges that people seeking to turn illicit money into legitimate funds placed Mahaprabhuji on the road. The speaker also alludes to alleged misconduct and says a video was removed following a copyright claim.",
       "claims": [
-        "Alleges that people seeking to convert illicit money placed Mahaprabhuji on the road.",
-        "Alleges that a network of homosexual people is present at an unspecified place.",
-        "Alleges that disclosing more about the situation would cause controversy.",
-        "Alleges that a religious organization used a copyright claim to have a video deleted."
+        "People seeking to convert illicit money placed Mahaprabhuji on the road.",
+        "A network of homosexual people is present at an unspecified place.",
+        "Disclosing more about the situation would cause controversy.",
+        "A religious organization used a copyright claim to have a video deleted."
       ],
       "tags": [
         "Coercion / trapping",
@@ -5186,10 +5187,10 @@
       "duration_seconds": 3788,
       "summary_en": "The speaker alleges that some people support objectionable conduct and describes a mantra initiation involving a woman. The speaker also criticizes a card-playing video and comments on devotees’ interactions with Goswami children.",
       "claims": [
-        "Alleges that some people support objectionable conduct.",
-        "Alleges that a woman is persuaded to receive a mantra initiation.",
-        "Alleges that a card-playing activity took place in a satsang hall and was posted on video.",
-        "Alleges that some devotees place themselves in the hands of Goswami children."
+        "Some people support objectionable conduct.",
+        "A woman is persuaded to receive a mantra initiation.",
+        "A card-playing activity took place in a satsang hall and was posted on video.",
+        "Some devotees place themselves in the hands of Goswami children."
       ],
       "tags": [
         "Angikar",
@@ -5228,10 +5229,10 @@
       "duration_seconds": 2140,
       "summary_en": "The speaker alleges that Goswamis entice girls and use the language of devotion and surrender in connection with them. The speaker also recounts an alleged suicide following a husband’s accusation about a pregnancy.",
       "claims": [
-        "Alleges that a Goswami entices a girl to come close to him.",
-        "Alleges that conduct is linked to Raslila and complete surrender.",
-        "Alleges that goswamis, including younger ones, entrap girls in a similar way.",
-        "Alleges that a woman died by suicide after her husband left and accused her of carrying a religious leader’s child."
+        "A Goswami entices a girl to come close to him.",
+        "Conduct is linked to Raslila and complete surrender.",
+        "Goswamis, including younger ones, entrap girls in a similar way.",
+        "A woman died by suicide after her husband left and accused her of carrying a religious leader’s child."
       ],
       "tags": [
         "Angikar",
@@ -5279,10 +5280,10 @@
       "duration_seconds": 1235,
       "summary_en": "The speaker alleges that sexual acts are presented to women as a means of spiritual salvation and initiation. The speaker also describes a young Vallabhkul child being pressured to have “Om” marked on his tongue to bring him under another religious allegiance.",
       "claims": [
-        "Alleges that sexual intercourse is presented as a means of salvation.",
-        "Alleges that women are told this is the only way to receive angikar.",
-        "Alleges that women are led to believe this will bring them to Nikunj Lila.",
-        "Alleges that a young Vallabhkul child was pressured to have “Om” marked on his tongue to establish another religious allegiance."
+        "Sexual intercourse is presented as a means of salvation.",
+        "Women are told this is the only way to receive angikar.",
+        "Women are led to believe this will bring them to Nikunj Lila.",
+        "A young Vallabhkul child was pressured to have “Om” marked on his tongue to establish another religious allegiance."
       ],
       "tags": [
         "Angikar",
@@ -5326,10 +5327,10 @@
       "duration_seconds": 655,
       "summary_en": "The speaker alleges that girls are manipulated into becoming attracted to a Goswami through repeated praise and religious claims. The speaker warns that such conduct could extend to men if people are prevented from speaking about incidents.",
       "claims": [
-        "Alleges that girls are brainwashed.",
-        "Alleges that people exploit adolescent hormonal changes.",
-        "Alleges that repeated praise and claims that a Goswami embodies Krishna encourage attraction.",
-        "Alleges that similar conduct could eventually affect men."
+        "Girls are brainwashed.",
+        "People exploit adolescent hormonal changes.",
+        "Repeated praise and claims that a Goswami embodies Krishna encourage attraction.",
+        "Similar conduct could eventually affect men."
       ],
       "tags": [
         "Angikar",
@@ -5371,10 +5372,10 @@
       "duration_seconds": 3995,
       "summary_en": "The speaker alleges wrongdoing in religious practice and describes accounts of relationships involving religious figures and married women. The speaker also recounts an allegation that a religious figure asked a father to bring his adult daughter.",
       "claims": [
-        "Alleges that serious wrongdoing toward Thakorji in contemporary religious practice.",
-        "Alleges that incidents involving married women have been discussed in Vadodara.",
-        "Alleges that a woman began a relationship with a religious figure after visiting a haveli in Surat.",
-        "Alleges that the same religious figure later asked for the woman's daughter to be brought."
+        "The speaker alleges serious wrongdoing toward Thakorji in contemporary religious practice.",
+        "Incidents involving married women have been discussed in Vadodara.",
+        "A woman began a relationship with a religious figure after visiting a haveli in Surat.",
+        "The same religious figure later asked for the woman's daughter to be brought."
       ],
       "tags": [
         "Angikar",
@@ -5425,11 +5426,11 @@
       "duration_seconds": 1110,
       "summary_en": "The speaker alleges that Hindu victims were targeted because of their religion and that some were left alive to remember the killings. The speaker also refers to a girl experiencing an unspecified incident and asks whether anyone is prepared to die for Hinduism.",
       "claims": [
-        "Alleges that something happened to a girl.",
-        "Alleges that people were asked whether they were Hindu and then killed.",
-        "Alleges that one person from each household was killed so survivors would remember.",
-        "Alleges that one member of a honeymooning couple was deliberately left alive.",
-        "Alleges that 28 people were killed because they were Hindu."
+        "Something happened to a girl.",
+        "People were asked whether they were Hindu and then killed.",
+        "One person from each household was killed so survivors would remember.",
+        "One member of a honeymooning couple was deliberately left alive.",
+        "28 people were killed because they were Hindu."
       ],
       "tags": [
         "Angikar",
@@ -5467,10 +5468,10 @@
       "duration_seconds": 2965,
       "summary_en": "The speaker alleges that women and girls are being trapped and sexually exploited, and accuses intermediaries of helping facilitate it. The speaker threatens to target those intermediaries first.",
       "claims": [
-        "Alleges that girls may be trapped and sexually exploited.",
-        "Alleges that women relatives are sent to sleep with people before others are offered to them.",
-        "Alleges that intermediaries facilitate the exploitation.",
-        "Alleges that young girls are given sexual explanations involving Krishna."
+        "Girls may be trapped and sexually exploited.",
+        "Women relatives are sent to sleep with people before others are offered to them.",
+        "Intermediaries facilitate the exploitation.",
+        "Young girls are given sexual explanations involving Krishna."
       ],
       "tags": [
         "Angikar",
@@ -5521,10 +5522,10 @@
       "duration_seconds": 751,
       "summary_en": "The speaker alleges that certain Goswami youths ensnare women and use their photographs for sexual gratification and black magic. The speaker says he has eight names and threatens to have a raid conducted.",
       "claims": [
-        "Alleges that eight Goswami youths are involved in tantric practices.",
-        "Alleges that women are ensnared in connection with those practices.",
-        "Alleges that newly married women are asked to send photographs.",
-        "Alleges that the photographs are used for sexual gratification and black magic."
+        "Eight Goswami youths are involved in tantric practices.",
+        "Women are ensnared in connection with those practices.",
+        "Newly married women are asked to send photographs.",
+        "The photographs are used for sexual gratification and black magic."
       ],
       "tags": [
         "Grooming",
@@ -5559,10 +5560,10 @@
       "duration_seconds": 2251,
       "summary_en": "The speaker alleges that some religious figures have multiple sexual partners, experience sexually transmitted illnesses, and take Viagra before seeking women. The speaker also recounts receiving a message involving a woman and her husband, though the account is incomplete.",
       "claims": [
-        "Alleges that some religious figures have multiple sexual partners.",
-        "Alleges that some have contracted AIDS or other sexually transmitted illnesses.",
-        "Alleges that some take Viagra before going out to seek women.",
-        "Alleges that some experience subsequent health complications."
+        "Some religious figures have multiple sexual partners.",
+        "Some have contracted AIDS or other sexually transmitted illnesses.",
+        "Some take Viagra before going out to seek women.",
+        "Some experience subsequent health complications."
       ],
       "tags": [
         "Angikar",
@@ -5607,10 +5608,10 @@
       ],
       "summary_en": "The speaker alleges that a man in Vadodara offered religious adornments and other items to boys in exchange for sex, and that many boys were caught in his trap. The speaker also alleges that a Goswami religious figure is involved and urges parents to understand the issue.",
       "claims": [
-        "Alleges that a man offered boys religious adornments and other items in exchange for sex.",
-        "Alleges that many boys were caught in the man’s trap.",
-        "Alleges that the case concerns Vadodara.",
-        "Alleges that a Goswami religious figure is involved."
+        "A man offered boys religious adornments and other items in exchange for sex.",
+        "Many boys were caught in the man’s trap.",
+        "The case concerns Vadodara.",
+        "A Goswami religious figure is involved."
       ],
       "tags": [
         "Angikar",
@@ -5652,10 +5653,10 @@
       "duration_seconds": 2917,
       "summary_en": "The speaker argues that household worship can be adapted to circumstances and kept private. The speaker also criticizes people who object to how others dress and serve their deity.",
       "claims": [
-        "Alleges that household offerings and dressing rituals can be adapted to circumstances.",
-        "Alleges that speaking about private worship to others can cause problems.",
-        "Alleges that nothing comes between a devotee and their deity.",
-        "Alleges that some people object when others perform worship without their permission."
+        "Household offerings and dressing rituals can be adapted to circumstances.",
+        "Speaking about private worship to others can cause problems.",
+        "Nothing comes between a devotee and their deity.",
+        "Some people object when others perform worship without their permission."
       ],
       "tags": [
         "Angikar",
@@ -5692,11 +5693,11 @@
       "duration_seconds": 1618,
       "summary_en": "The speaker complains about late-night calls and makes a personal allegation involving a Goswami. The speaker also threatens violence against Goswami initiators caught performing angikar.",
       "claims": [
-        "Alleges that people call the speaker at two or two-thirty in the morning.",
-        "Alleges that misconduct involving a Goswami and another person's wife.",
-        "Alleges that a man had intended to jump into the Tapi River but no longer does.",
-        "Alleges that the speaker does not want to form a group.",
-        "Alleges that goswami initiators caught performing angikar will face a violent threat."
+        "People call the speaker at two or two-thirty in the morning.",
+        "The speaker alleges misconduct involving a Goswami and another person's wife.",
+        "A man had intended to jump into the Tapi River but no longer does.",
+        "The speaker does not want to form a group.",
+        "Goswami initiators caught performing angikar will face a violent threat."
       ],
       "tags": [
         "Angikar",
@@ -5732,10 +5733,10 @@
       "duration_seconds": 3246,
       "summary_en": "The speaker discusses reactions when children touch a deity and criticizes adults who deny children tulsi for prayer until they receive Brahma Sambandh. The speaker also describes a woman becoming a Pushtimargiya Vaishnav.",
       "claims": [
-        "Alleges that some adults become distressed when a child tries to touch or pull the deity.",
-        "Alleges that some people tell children to wait for Brahma Sambandh before taking tulsi in their hands.",
-        "Alleges that those who respond this way do not understand the meaning of Brahma Sambandh.",
-        "Alleges that a woman received a deity for worship and became a Pushtimargiya Vaishnav."
+        "Some adults become distressed when a child tries to touch or pull the deity.",
+        "Some people tell children to wait for Brahma Sambandh before taking tulsi in their hands.",
+        "Those who respond this way do not understand the meaning of Brahma Sambandh.",
+        "A woman received a deity for worship and became a Pushtimargiya Vaishnav."
       ],
       "tags": [
         "Angikar"
@@ -5765,10 +5766,10 @@
       "duration_seconds": 1221,
       "summary_en": "The speaker discusses alleged misconduct associated with religious initiation and refers to a death by suicide. He also describes alleged pressure on women and physical closeness with a religious leader.",
       "claims": [
-        "Alleges that a young woman from Godhra died by suicide following an unspecified incident.",
-        "Alleges that a religious leader sought to bring a friend's wife for initiation.",
-        "Alleges that initiation contributed to family disruption and estrangement from Pushtimarg.",
-        "Alleges that a religious leader encouraged physical embraces as devotees became closer to him."
+        "A young woman from Godhra died by suicide following an unspecified incident.",
+        "A religious leader sought to bring a friend's wife for initiation.",
+        "Initiation contributed to family disruption and estrangement from Pushtimarg.",
+        "A religious leader encouraged physical embraces as devotees became closer to him."
       ],
       "tags": [
         "Angikar",
@@ -5811,10 +5812,10 @@
       "duration_seconds": 1163,
       "summary_en": "The speaker alleges that religious leaders exploit young people and describes alleged sexual propositions and interactions. He also claims that such encounters made some young men gay.",
       "claims": [
-        "Alleges that a religious leader takes young women who come alone.",
-        "Alleges that a young man was offered religious adornments in exchange for sexual conduct.",
-        "Alleges that a young man slept with a religious leader to obtain adornments.",
-        "Alleges that young men discuss sexual encounters with a religious leader."
+        "A religious leader takes young women who come alone.",
+        "A young man was offered religious adornments in exchange for sexual conduct.",
+        "A young man slept with a religious leader to obtain adornments.",
+        "Young men discuss sexual encounters with a religious leader."
       ],
       "tags": [
         "Angikar",
@@ -5854,10 +5855,10 @@
       "duration_seconds": 2099,
       "summary_en": "The speaker alleges that a young Goswami exploits a girl until her youth fades and then abandons her. The speaker also describes alleged sexual conduct during gatherings.",
       "claims": [
-        "Alleges that families send their daughters to a Goswami.",
-        "Alleges that a young Goswami exploits a girl for years and then abandons her.",
-        "Alleges that a person engages in sexual conduct during a gathering.",
-        "Alleges that a religious leader has sex with several women while people watch from outside."
+        "Families send their daughters to a Goswami.",
+        "A young Goswami exploits a girl for years and then abandons her.",
+        "A person engages in sexual conduct during a gathering.",
+        "A religious leader has sex with several women while people watch from outside."
       ],
       "tags": [
         "Angikar",
@@ -5901,9 +5902,9 @@
       "duration_seconds": 3965,
       "summary_en": "The speaker describes welcoming the Lord and preparing offerings for Janmashtami. The speaker also discusses the motives behind Annakut celebrations and encourages listeners to persuade others to offer sakhdi.",
       "claims": [
-        "Alleges that the Janmashtami mahābhog includes foods similar to those offered at Annakut.",
-        "Alleges that some people hold Annakut when inviting relatives for a meal.",
-        "Alleges that encouraging someone to offer sakhdi may persuade them to do so."
+        "The Janmashtami mahābhog includes foods similar to those offered at Annakut.",
+        "Some people hold Annakut when inviting relatives for a meal.",
+        "Encouraging someone to offer sakhdi may persuade them to do so."
       ],
       "tags": [
         "Angikar",
@@ -5935,10 +5936,10 @@
       "duration_seconds": 1864,
       "summary_en": "The speaker describes an interpretation of divine conduct toward the gopis and alleges that women tried to persuade his mother about Nikunj Lila. He recalls a discussion involving the heart, a seat for Thakorji, and attention to the breast.",
       "claims": [
-        "Alleges that an interpretation describes the deity pressing the gopis’ breasts.",
-        "Alleges that women acting as intermediaries tried to persuade his mother about Nikunj Lila.",
-        "Alleges that a woman explained that the heart is the deity’s seat.",
-        "Alleges that particular attention was given to the breast during that discussion."
+        "An interpretation describes the deity pressing the gopis’ breasts.",
+        "Women acting as intermediaries tried to persuade his mother about Nikunj Lila.",
+        "A woman explained that the heart is the deity’s seat.",
+        "Particular attention was given to the breast during that discussion."
       ],
       "tags": [
         "Angikar",
@@ -5981,10 +5982,10 @@
       "duration_seconds": 1414,
       "summary_en": "The speaker alleges that a religious leader looks at schoolgirls with inappropriate intent and warns that girls may be touched or sexually exploited. The speaker urges listeners to take wrongdoing seriously and refers to the rape of a girl as an example.",
       "claims": [
-        "Alleges that a religious leader looks at ninth- and tenth-grade girls with inappropriate intent.",
-        "Alleges that a girl could be touched under the pretext of “doodhghar.”.",
-        "Alleges that a religious leader could lure and sexually exploit a girl.",
-        "Alleges that people may overlook harm to another person’s daughter."
+        "A religious leader looks at ninth- and tenth-grade girls with inappropriate intent.",
+        "A girl could be touched under the pretext of “doodhghar.”.",
+        "A religious leader could lure and sexually exploit a girl.",
+        "People may overlook harm to another person’s daughter."
       ],
       "tags": [
         "Angikar",
@@ -6032,9 +6033,9 @@
       "duration_seconds": 560,
       "summary_en": "The speaker discusses performing machki on Shravani with the devotional intention that the Lord be present. The speaker also begins to mention the types of materials.",
       "claims": [
-        "Alleges that machki can be performed on Shravani with the intention that the Lord be present.",
-        "Alleges that a person may perform machki if they wish.",
-        "Alleges that it may not be possible later."
+        "Machki can be performed on Shravani with the intention that the Lord be present.",
+        "A person may perform machki if they wish.",
+        "It may not be possible later."
       ],
       "flags": [
         "first_hand"
@@ -6056,9 +6057,9 @@
       "duration_seconds": 3716,
       "summary_en": "The speaker urges devotees not to turn Adhik Maas worship into a spectacle. The speaker also recounts a temple decoration that attracted ants.",
       "claims": [
-        "Alleges that some devotees turn Adhik Maas worship into a spectacle.",
-        "Alleges that sugarcane decorations attracted ants to a temple swing.",
-        "Alleges that dDT powder was then sprinkled during the celebration."
+        "Some devotees turn Adhik Maas worship into a spectacle.",
+        "Sugarcane decorations attracted ants to a temple swing.",
+        "DDT powder was then sprinkled during the celebration."
       ],
       "tags": [
         "Angikar",
@@ -6092,10 +6093,10 @@
       "duration_seconds": 905,
       "summary_en": "The speaker alleges that some girls have begun refusing religious participation after being taken there by family members. The speaker also discusses possible past experiences and says they are working to stop practices they associate with initiation.",
       "claims": [
-        "Alleges that families previously took girls to religious gatherings.",
-        "Alleges that some girls now refuse to participate.",
-        "Alleges that a grandmother may recall an experience involving a religious institution or devotee.",
-        "Alleges that the group is working to stop initiation-related practices involving women and men."
+        "Families previously took girls to religious gatherings.",
+        "Some girls now refuse to participate.",
+        "A grandmother may recall an experience involving a religious institution or devotee.",
+        "The group is working to stop initiation-related practices involving women and men."
       ],
       "tags": [
         "Angikar",
@@ -6138,10 +6139,10 @@
       "duration_seconds": 2205,
       "summary_en": "The speaker describes a hypothetical situation involving a minor and a religious leader and raises concerns about potential harm. The speaker also refers to allegations of child abuse against a prominent member of a religious community without naming him.",
       "claims": [
-        "Alleges that a minor could be placed in the care of an older religious leader.",
-        "Alleges that a mother might entrust her daughter's virginity to that leader.",
-        "Alleges that harm to a person's wife or daughter should not be ignored.",
-        "Alleges that a prominent member of the Pushtimarg community faces child-abuse allegations."
+        "A minor could be placed in the care of an older religious leader.",
+        "A mother might entrust her daughter's virginity to that leader.",
+        "Harm to a person's wife or daughter should not be ignored.",
+        "A prominent member of the Pushtimarg community faces child-abuse allegations."
       ],
       "tags": [
         "Angikar",
@@ -6186,10 +6187,10 @@
       "duration_seconds": 280,
       "summary_en": "The speaker alleges that threats were made to stop the videos and refers to visits abroad by members of the Vallabh family. The speaker says they will decide what to do and will not offer further explanations.",
       "claims": [
-        "Alleges that threats were made in connection with the videos.",
-        "Alleges that someone asked for all the videos to be stopped.",
-        "Alleges that threats concerned overseas visits by members of the Vallabh family.",
-        "Alleges that a profile and photographs could be provided in a cybercrime complaint."
+        "Threats were made in connection with the videos.",
+        "Someone asked for all the videos to be stopped.",
+        "Threats concerned overseas visits by members of the Vallabh family.",
+        "A profile and photographs could be provided in a cybercrime complaint."
       ],
       "tags": [
         "Blackmail",
@@ -6221,10 +6222,10 @@
       "duration_seconds": 2093,
       "summary_en": "The speaker discusses using respectful language for devotional objects and describes aspects of worship and service. The speaker also refers to the care of a damaged image and to devotion associated with Shri Yamunaji.",
       "claims": [
-        "Alleges that respectful language should be used when speaking about the Lord and devotional objects.",
-        "Alleges that a damaged devotional image may be repaired and put in order.",
-        "Alleges that devotional sentiment should be maintained while offering water and bathing the Lord.",
-        "Alleges that service associated with Shri Yamunaji should be undertaken."
+        "Respectful language should be used when speaking about the Lord and devotional objects.",
+        "A damaged devotional image may be repaired and put in order.",
+        "Devotional sentiment should be maintained while offering water and bathing the Lord.",
+        "Service associated with Shri Yamunaji should be undertaken."
       ],
       "tags": [
         "Angikar"
@@ -6250,10 +6251,10 @@
       "duration_seconds": 875,
       "summary_en": "The speaker recounts the appearance of Narasimha and alleges wrongdoing involving agents and intermediaries. The speaker threatens to write to husbands and report those involved to the police.",
       "claims": [
-        "Alleges that agents and intermediaries are involved in wrongdoing.",
-        "Alleges that a man taking his wife to another person is equivalent to prostitution.",
-        "Alleges that people are running a brothel and threatens to report them to police.",
-        "Alleges that an intuition suggests those addressed will have their ribs torn open."
+        "Agents and intermediaries are involved in wrongdoing.",
+        "A man taking his wife to another person is equivalent to prostitution.",
+        "People are running a brothel and threatens to report them to police.",
+        "An intuition suggests those addressed will have their ribs torn open."
       ],
       "tags": [
         "Blackmail",
@@ -6289,9 +6290,9 @@
       "duration_seconds": 995,
       "summary_en": "The speaker alleges that some people engage in wrongdoing, scams, and prostitution behind the scenes. The speaker also refers to the names of Swamiji and the Sakhis.",
       "claims": [
-        "Alleges that certain people engage in wrongdoing behind the scenes.",
-        "Alleges that those people carry out scams.",
-        "Alleges that those people run prostitution operations."
+        "Certain people engage in wrongdoing behind the scenes.",
+        "Those people carry out scams.",
+        "Those people run prostitution operations."
       ],
       "tags": [
         "Sexual misconduct"
@@ -6321,9 +6322,9 @@
       ],
       "summary_en": "The speaker mentions knowing about Surat and Vadodara and offers to show the current situation. The speaker also refers to a festival of Shri Yamunaji and something at their home.",
       "claims": [
-        "Alleges that familiarity with the situation in Surat and Vadodara.",
-        "Alleges that the current situation can be shown to the audience.",
-        "Alleges that the day is regarded as a festival of Shri Yamunaji."
+        "The speaker says they know about the situation in Surat and Vadodara.",
+        "The current situation can be shown to the audience.",
+        "The day is regarded as a festival of Shri Yamunaji."
       ],
       "flags": [
         "first_hand"
@@ -6384,9 +6385,9 @@
       ],
       "summary_en": "The speaker recounts a written allegation that a haveli religious leader kissed and embraced 15-year-old girls. He also says he complained to police and alleges that associates threatened the person who wrote to him.",
       "claims": [
-        "Alleges that a Vaishnav wrote to the speaker about a Bawa’s conduct.",
-        "Alleges that the letter says the Bawa kisses and hugs girls aged 15 after Rajbhog and Anavasar.",
-        "Alleges that associates of the Bawa threatened the letter writer.",
+        "A Vaishnav wrote to the speaker about a Bawa’s conduct.",
+        "The letter says the Bawa kisses and hugs girls aged 15 after Rajbhog and Anavasar.",
+        "Associates of the Bawa threatened the letter writer.",
         "The speaker says he complained to the police in Rajkot."
       ],
       "tags": [
@@ -6416,7 +6417,7 @@
       "language": "gu",
       "published_date": "2025-04-19",
       "duration_seconds": 1675,
-      "summary_en": "The speaker says a woman died by suicide and alleges police closed the file in one day. Separately, the speaker alleges a politician–Goswami scheme involving stalled or disputed land and a haveli, and questions whether irregularities occurred concerning Pushti Sanskar World and Pushti Sanskar Dham. The captions do not establish the cause of death or wrongdoing by either project.",
+      "summary_en": "The speaker reports a woman’s suicide and says police closed the file in one day. They describe an alleged politician–Goswami scheme involving stalled or disputed land and a haveli, and question whether irregularities occurred concerning Pushti Sanskar World and Pushti Sanskar Dham. The captions do not establish the cause of death or wrongdoing by either project.",
       "claims": [
         "The speaker says a woman died by suicide and police closed the file in one day.",
         "The speaker alleges a scheme involving politicians, Goswami figures, stalled or disputed land, and a small haveli used to clear development and sales.",
