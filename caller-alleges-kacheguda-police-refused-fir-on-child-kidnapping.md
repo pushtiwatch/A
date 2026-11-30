@@ -19,7 +19,7 @@ In this video, the speaker alleges that a Kacheguda police officer would not fil
 * The officer says the speaker's father is in Surat and should come and make a complaint, after the speaker said he did not want his father put at risk [05:39]
 * The speaker says he asked the officer to lodge the FIR, that an email about his daughter went from the Consulate General in Atlanta in June 2025, and he asks what action the police have taken for six or seven months [06:11]
 
-**Search terms:** Kacheguda, FIR एफआईआर, Deepak Daga दीपक डागा, Deepakji Daga दीपक जी डागा, Kailash Dalia कैलाश डालिया, kidnapping किडनैपिंग, illegal detention, Abu Dhabi अबू धाबी, Surat सूरत, Atlanta, Consulate General, hawala हवाला, Vallabh Kul वल्लभ कुल, vashikaran वशीकरण, WhatsApp
+**Search terms:** Kacheguda, FIR एफआईआर, Deepak Daga दीपक डागा, Deepakji Daga दीपक जी डागा, K. D., kidnapping किडनैपिंग, illegal detention, Abu Dhabi अबू धाबी, Surat सूरत, Atlanta, Consulate General, hawala हवाला, Vallabh Kul वल्लभ कुल, vashikaran वशीकरण, WhatsApp
 
 ## Detailed transcript provided by the caller
 
@@ -28,6 +28,8 @@ In this video, the speaker alleges that a Kacheguda police officer would not fil
 The following transcript was supplied for this recording; overlap and uncertain speech are marked in the text. The caller identifies the call date as 13 February 2026. The publication date above is separate.
 
 ### Transcript
+
+A personal name is abbreviated as K. D. in the transcript and translations.
 
 *(00:00 – 00:16: Phone ringing)*
 
@@ -85,12 +87,12 @@ Caller: No sir, nowadays that happens via video conferencing. If I have to come,
 Officer: Yes, listen, listen. You caught the right point. You talk to your lawyer, right? Tell that lawyer to come here to Kacheguda.
 
 **[01:34 – 01:53]**
-- **Caller:** हाँ सर, मैं बात करके दे... मैंने वो लॉयर को बोला भी है कि मजिस्ट्रेट में डायरेक्टली पुलिस कंप्लेंट करें, लेकिन उन लोगों ने मेरे लॉयर पे भी प्रेशर डाला है। वो मेरा लॉयर डायरेक्टली बोला नहीं है, लेकिन वो कोई कैलाश डालिया करके कोई है, कोई बहुत बड़ा आदमी है, उसको भेजा मेरे लॉयर के पास में। तो बहुत प्रेशर डाल रहे हैं हम पे, हमको बहुत परेशान कर रहे हैं।
-  - **English (Bhashini):** Yes sir, I have told the lawyer to file a police complaint directly to the magistrate, but they have also put pressure on my lawyer. Woh mera lawyer direct bola nahi hai, but woh koi Kailash daliya karke koi hai, koi bahut badh aadmi hai, usko bheja mere lawyer ke paas mein. So they are putting a lot of pressure on us, troubling us a lot.
+- **Caller:** हाँ सर, मैं बात करके दे... मैंने वो लॉयर को बोला भी है कि मजिस्ट्रेट में डायरेक्टली पुलिस कंप्लेंट करें, लेकिन उन लोगों ने मेरे लॉयर पे भी प्रेशर डाला है। वो मेरा लॉयर डायरेक्टली बोला नहीं है, लेकिन वो कोई K. D. करके कोई है, कोई बहुत बड़ा आदमी है, उसको भेजा मेरे लॉयर के पास में। तो बहुत प्रेशर डाल रहे हैं हम पे, हमको बहुत परेशान कर रहे हैं।
+  - **English (Bhashini):** Yes sir, I have told the lawyer to file a police complaint directly to the magistrate, but they have also put pressure on my lawyer. Woh mera lawyer direct bola nahi hai, but woh koi K. D. karke koi hai, koi bahut badh aadmi hai, usko bheja mere lawyer ke paas mein. So they are putting a lot of pressure on us, troubling us a lot.
 
 **Translation by Gemini:**
 
-Caller: Yes sir, I'll talk and... I even told my lawyer to file a police complaint directly before a magistrate, but they put pressure on my lawyer too. My lawyer didn't say it directly, but there is some very influential person named Kailash Dalia whom they sent to my lawyer. So they are putting a lot of pressure on us and harassing us a great deal.
+Caller: Yes sir, I'll talk and... I even told my lawyer to file a police complaint directly before a magistrate, but they put pressure on my lawyer too. My lawyer didn't say it directly, but there is some very influential person named K. D. whom they sent to my lawyer. So they are putting a lot of pressure on us and harassing us a great deal.
 
 **[01:54 – 02:02]**
 - **Officer:** आपको एक ही बात बोल रहा हूँ, पहले वो...
@@ -419,8 +421,8 @@ Tags: Minor abuse
 [01:42](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=102s) lawyer hasn't said it directly, but  
 लॉयर डायरेक्टली बोला नहीं है। लेकिन वो  
 
-[01:44](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=104s) there is someone named Kailash Dalia, some very  
-कोई कैलाश डालिया करके कोई है कोई बहुत  
+[01:44](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=104s) there is someone named K. D., some very  
+कोई K. D. करके कोई है कोई बहुत  
 
 [01:47](https://www.youtube.com/watch?v=1LoWd2IiKE0&t=107s) big man. They sent him to my lawyer,  
 बड़ा आदमी है। उसको उसको भेजा मेरे लॉयर  
