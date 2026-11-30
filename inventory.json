@@ -6,7 +6,7 @@
     },
     "version": "1.0",
     "last_updated": "2026-11-30",
-    "total_entries": 137,
+    "total_entries": 138,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
     "missing_fields": "A field left out of an entry has no value; a missing location means not stated."
@@ -6408,6 +6408,31 @@
         "Anavasar / અનવસર"
       ],
       "md_slug": "speaker-recounts-allegation-about-15-year-old-girls-b-qv94fiq"
+    },
+    {
+      "youtube_id": "XSSTbyE5XSI",
+      "title_gu": "વૈષ્ણવો ને હાકલ - વોટ્સએપ ગ્રુપ ની લિંક [invite link redacted]",
+      "title_en": "Speaker Alleges Police File Closure and Haveli Land Scheme",
+      "language": "gu",
+      "published_date": "2025-04-19",
+      "duration_seconds": 1675,
+      "summary_en": "The speaker says a woman died by suicide and alleges police closed the file in one day. Separately, the speaker alleges a politician–Goswami scheme involving stalled or disputed land and a haveli, and questions whether irregularities occurred concerning Pushti Sanskar World and Pushti Sanskar Dham. The captions do not establish the cause of death or wrongdoing by either project.",
+      "claims": [
+        "The speaker says a woman died by suicide and police closed the file in one day.",
+        "The speaker alleges a scheme involving politicians, Goswami figures, stalled or disputed land, and a small haveli used to clear development and sales.",
+        "The speaker questions whether irregularities occurred regarding Pushti Sanskar World and Pushti Sanskar Dham.",
+        "The speaker says land documents may be shown later."
+      ],
+      "flags": [],
+      "keywords": [
+        "police file closure / પોલીસ ફાઈલ",
+        "suicide / આત્મહત્યા",
+        "land scheme / જમીન",
+        "haveli / હવેલી",
+        "Pushti Sanskar World / પુષ્ટિ સંસ્કાર વર્લ્ડ",
+        "Pushti Sanskar Dham / પુષ્ટિ સંસ્કાર ધામ"
+      ],
+      "md_slug": "speaker-alleges-police-file-closure-and-haveli-land-scheme-xsstbye5xsi"
     }
   ]
 }
