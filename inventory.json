@@ -6,7 +6,7 @@
     },
     "version": "1.0",
     "last_updated": "2026-11-29",
-    "total_entries": 135,
+    "total_entries": 136,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
     "missing_fields": "A field left out of an entry has no value; a missing location means not stated."
@@ -6333,6 +6333,43 @@
         "Vadodara"
       ],
       "md_slug": "the-present-situation-and-yamunajis-festival"
+    },
+    {
+      "youtube_id": "T4Mi3z2WT4Q",
+      "title_gu": "#vallabhkul #hyderabad #marwadi #marwari #maheshwari #poscocase #childabuse #minorabuse #grape",
+      "title_en": "Speakers Discuss Liquor Requests and Allege Exploitation of Children",
+      "language": "hi",
+      "published_date": "2026-07-05",
+      "duration_seconds": 170,
+      "location": [
+        "Gujarat",
+        "United States"
+      ],
+      "summary_en": "One speaker recounts requests for liquor and a visit to a relative’s home, and describes roles at Balbodhini Pathshala. A second speaker alleges that teachers prepare children for exploitation, while acknowledging a lack of proof.",
+      "claims": [
+        "One speaker says a relative and his son repeatedly asked him to bring liquor and did not pay for it.",
+        "The speaker says he saw liquor bottles and drinking at the relative’s home and describes the relative and his wife as a treasurer and teacher at Balbodhini Pathshala.",
+        "The second speaker alleges broadly that teachers prepare children for exploitation, says there is no proof available, and also says he has seen it."
+      ],
+      "tags": [
+        "Grooming",
+        "Minor abuse",
+        "Home",
+        "First-hand"
+      ],
+      "flags": [
+        "child_sexual_abuse",
+        "family_community_grooming",
+        "first_hand"
+      ],
+      "keywords": [
+        "Balbodhini Pathshala / बालबोधिनी पाठशाला",
+        "Pushtimarg / पुष्टिमार्ग",
+        "liquor / दारू",
+        "teachers / टीचर",
+        "sexual exploitation / यौन शोषण"
+      ],
+      "md_slug": "speakers-discuss-liquor-and-allege-exploitation-t4mi3z2wt4q"
     }
   ]
 }
