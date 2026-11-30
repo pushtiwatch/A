@@ -333,6 +333,7 @@ Use this block at the top of each video in a group file. Ask for a short, specif
 
 ```
 Translate the caption lines below into English. Captions are auto-generated and may contain errors; translate the meaning. Keep each [timestamp] and write exactly one English line per input line. Do not add commentary.
+Where બાળક or બાળકો refers to members of the Goswami lineage, write "Balak" and do not assume an age.
 Then, using only these lines, add at the top of your answer:
 TITLE_EN: <short specific English title that leads with the allegation>
 SUMMARY_EN: <one or two sentences, attributive ("The speaker alleges ..."), no private persons' names>
@@ -394,6 +395,8 @@ Drafts only. Do not publish without explicit approval.
 
 ## Lessons
 
+- A six line window can split one account. Before writing allegations, flags or claims, read the complete account, including later passages where the speaker returns to it. Check stated ages across caption lines.
+- બાળક, બાળકો and બાલક can refer to children or to members of the Goswami lineage. The word alone does not establish age; preserve the title where context supports it and mark age as unstated.
 - Some models refuse this material, drop a timestamp, or omit a line. Verify every timestamp against the input. If a line is missing, redo the group on an expert model.
 - Send the whole group in one shot. Bounding the input to the ranked windows (about two dozen lines per video, two or three videos per group) keeps the reply short enough to finish in a single response.
 - Scoring can be done for many videos ahead of time; translation groups can then be run one after another. One translation session at a time is more reliable than several in parallel.
