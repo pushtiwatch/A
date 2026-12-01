@@ -5,8 +5,8 @@
       "md": "https://github.com/pushtiwatch/A/blob/main/{md_slug}.md"
     },
     "version": "1.0",
-    "last_updated": "2026-11-30",
-    "total_entries": 145,
+    "last_updated": "2026-12-01",
+    "total_entries": 148,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
     "missing_fields": "A field left out of an entry has no value; a missing location means not stated.",
@@ -6615,6 +6615,97 @@
         "court action"
       ],
       "md_slug": "speaker-threatens-public-exposure-of-alleged-misconduct-zbk18x1aaug"
+    },
+    {
+      "youtube_id": "LJ3SyhCbkeA",
+      "title_gu": "ષડ્યંત્ર 1",
+      "title_en": "Speaker Alleges Women Were Persuaded to Visit a Goswami",
+      "language": "gu",
+      "published_date": "2025-04-25",
+      "duration_seconds": 1115,
+      "summary_en": "The speaker alleges that an intermediary persuaded multiple women to visit a Goswami by presenting an experience as necessary for religious acceptance. He also discusses an allegation of devotees and their wives being misled into sex.",
+      "claims": [
+        "An intermediary persuaded many women and sent them to a Goswami.",
+        "The intermediary presented experiencing pleasure as necessary for divine acceptance.",
+        "Devotees and their wives were allegedly misled into sex; the speaker says the state must establish whether a crime occurred.",
+        "A related video describes a similar alleged grooming process."
+      ],
+      "tags": [
+        "Grooming",
+        "Angikar",
+        "Coercion / trapping"
+      ],
+      "flags": [
+        "individual_grooming",
+        "angikar"
+      ],
+      "keywords": [
+        "grooming",
+        "angikar",
+        "religious influence",
+        "women",
+        "alleged sexual misconduct"
+      ],
+      "md_slug": "alleged-recruitment-of-women-for-initiation-lj3syhcbkea"
+    },
+    {
+      "youtube_id": "JiDw7pm3BzI",
+      "title_gu": "પુરષોત્તમ ભાવ ની દુકાન",
+      "title_en": "Speaker Describes Alleged Grooming Leading to a Goswami's Bedroom",
+      "language": "gu",
+      "published_date": "2025-06-19",
+      "duration_seconds": 2952,
+      "summary_en": "The speaker alleges that intermediaries use religious ideas to groom devotees and lead them to a Goswami's bedroom. He also alleges commercial motives for converting memorial sites into havelis.",
+      "claims": [
+        "An intermediary uses religious ideas to groom a devotee and take the devotee to a Goswami's bedroom.",
+        "Religious names and ideas are used to draw people into initiation.",
+        "Converting religious memorial sites into havelis has a commercial motive.",
+        "A related video discusses a similar alleged grooming process."
+      ],
+      "tags": [
+        "Grooming",
+        "Angikar",
+        "Coercion / trapping"
+      ],
+      "flags": [
+        "individual_grooming",
+        "angikar"
+      ],
+      "keywords": [
+        "grooming",
+        "angikar",
+        "religious influence",
+        "bedroom",
+        "commercialization"
+      ],
+      "md_slug": "grooming-and-bedroom-allegation-jidw7pm3bzi"
+    },
+    {
+      "youtube_id": "CovUIE2dZKo",
+      "title_gu": "પુષ્ટિમાર્ગ ને કયા સંપ્રદાય સાથે સંબંધ ?",
+      "title_en": "Speaker Threatens Exposure of Alleged Sexual Conduct",
+      "language": "gu",
+      "published_date": "2025-03-30",
+      "duration_seconds": 2890,
+      "summary_en": "The speaker says that if provoked he will publish accounts of alleged sexual conduct by religious figures along with video. He also responds to threats of legal action and says he will answer in court.",
+      "claims": [
+        "If provoked, he will publish accounts of alleged sexual conduct by ascetics along with video.",
+        "He says he does not spare figures from his own religious community.",
+        "He challenges those who threatened a case against him to send a defamation notice and says he will answer in court."
+      ],
+      "tags": [
+        "Sexual misconduct"
+      ],
+      "flags": [
+        "sexual_misconduct_other"
+      ],
+      "keywords": [
+        "public exposure",
+        "alleged sexual conduct",
+        "video",
+        "legal action"
+      ],
+      "md_slug": "speaker-threatens-exposure-of-alleged-sexual-conduct-covuie2dzko"
     }
   ]
 }
