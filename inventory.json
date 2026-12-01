@@ -6,7 +6,7 @@
     },
     "version": "1.0",
     "last_updated": "2026-11-30",
-    "total_entries": 144,
+    "total_entries": 145,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
     "missing_fields": "A field left out of an entry has no value; a missing location means not stated.",
@@ -6589,6 +6589,32 @@
         "Goswami Balak / ગોસ્વામી બાલક"
       ],
       "md_slug": "alleged-first-night-coercion-65bbc71yf8g"
+    },
+    {
+      "youtube_id": "zbK18X1aaug",
+      "title_gu": "નંદલાલ ના ની [નામ સંપાદિત].......મને પણ દર્શન દે",
+      "title_en": "Speaker Threatens Public Exposure of Alleged Misconduct",
+      "language": "gu",
+      "published_date": "2025-04-22",
+      "summary_en": "The speaker accuses a person of sexual misconduct and threatens to expose the allegations publicly if others continue contact with that person. He also says he will seek court punishment. These statements are unverified.",
+      "claims": [
+        "The speaker asks religious figures to remove a person from their circle.",
+        "He says he will publicly expose the person’s alleged misconduct if they remain in contact.",
+        "He alleges the person attempted to entrap others and threatens to pursue court action."
+      ],
+      "tags": [
+        "Sexual misconduct"
+      ],
+      "flags": [
+        "sexual_misconduct_other"
+      ],
+      "keywords": [
+        "public exposure",
+        "alleged sexual misconduct / વ્યાભિચાર",
+        "threat",
+        "court action"
+      ],
+      "md_slug": "speaker-threatens-public-exposure-of-alleged-misconduct-zbk18x1aaug"
     }
   ]
 }
