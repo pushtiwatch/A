@@ -6,7 +6,7 @@
     },
     "version": "1.0",
     "last_updated": "2026-11-30",
-    "total_entries": 138,
+    "total_entries": 144,
     "disclaimer": "Public video-based claims only. Allegations are the speakers' own and are not independently verified. Named individuals are presumed innocent unless proven in court.",
     "source": "https://github.com/pushtiwatch/A",
     "missing_fields": "A field left out of an entry has no value; a missing location means not stated.",
@@ -6434,6 +6434,161 @@
         "Pushti Sanskar Dham / પુષ્ટિ સંસ્કાર ધામ"
       ],
       "md_slug": "speaker-alleges-police-file-closure-and-haveli-land-scheme-xsstbye5xsi"
+    },
+    {
+      "youtube_id": "sUsBUKeAF-0",
+      "title_gu": "Pushtimargiya Samvad is live",
+      "title_en": "Caretaker and Adolescent Youth",
+      "language": "gu",
+      "published_date": "2025-05-15",
+      "duration_seconds": 4836,
+      "summary_en": "The speaker describes a generalized scenario in which a caretaker sexually targets a youth beginning in his 14th year, and claims there are examples of pregnancies involving youths aged 16–17.",
+      "claims": [
+        "The scenario describes a caretaker who has looked after the youth since childhood.",
+        "The speaker describes alleged sexual contact beginning in the youth’s 14th year.",
+        "The speaker claims examples exist of a 46-year-old caretaker becoming pregnant by a youth aged 16–17."
+      ],
+      "tags": [
+        "Minor abuse"
+      ],
+      "flags": [
+        "child_sexual_abuse"
+      ],
+      "keywords": [
+        "caretaker / કેરટેકર",
+        "minor sexual abuse",
+        "14th year / 14માં વર્ષ",
+        "16–17"
+      ],
+      "md_slug": "caretaker-and-adolescent-youth-susbukeaf-0"
+    },
+    {
+      "youtube_id": "s650S0KOSXE",
+      "title_gu": "અંગીકાર ની જાલ",
+      "title_en": "Alleged Grooming Scenario Involving a Teenager",
+      "language": "gu",
+      "published_date": "2024-08-13",
+      "duration_seconds": 3856,
+      "summary_en": "The speaker describes an alleged grooming process in which a 15–16-year-old is sent for religious service and kissed. The account is presented as a general scenario and later refers to crossing age 18.",
+      "claims": [
+        "In the scenario, a mother is told that her 15–16-year-old child is eligible for religious service.",
+        "The religious figure asks the mother to send the teenager for service.",
+        "The speaker describes gradual conditioning, affection and kissing.",
+        "A later stage refers to crossing age 18."
+      ],
+      "tags": [
+        "Grooming",
+        "Minor abuse"
+      ],
+      "flags": [
+        "individual_grooming",
+        "child_sexual_abuse"
+      ],
+      "keywords": [
+        "grooming",
+        "angikar / અંગીકાર",
+        "15–16",
+        "seva / સેવા"
+      ],
+      "md_slug": "alleged-grooming-scenario-involving-a-teenager-s650s0kosxe"
+    },
+    {
+      "youtube_id": "KicpD1vof2o",
+      "title_gu": "ब्रह्म सम्बद्ध या ભ્રમ સંબધ",
+      "title_en": "Godhra Account Involving a Teenager",
+      "language": "gu",
+      "published_date": "2024-08-17",
+      "duration_seconds": 5790,
+      "summary_en": "The speaker recounts a Godhra account involving alleged sexual targeting of a 14–15-year-old and says the final outcome is unknown.",
+      "claims": [
+        "A religious figure allegedly directed improper sexual attention toward a teenager described as 14–15.",
+        "The speaker says the mother and teenager were made to leave home.",
+        "The speaker raises suicide as a possibility and says he does not know what ultimately happened."
+      ],
+      "tags": [
+        "Minor abuse"
+      ],
+      "flags": [
+        "child_sexual_abuse"
+      ],
+      "keywords": [
+        "Godhra / ગોધરા",
+        "14–15",
+        "alleged sexual targeting"
+      ],
+      "md_slug": "godhra-account-involving-a-teenager-kicpd1vof2o"
+    },
+    {
+      "youtube_id": "oNKnj2Ytk4o",
+      "title_gu": "અંગત આરોપો નો જવાબ [handle withheld]",
+      "title_en": "Remarks Concerning Girls Aged 16",
+      "language": "gu",
+      "published_date": "2024-12-21",
+      "duration_seconds": 1652,
+      "summary_en": "Responding to personal accusations, the speaker uses rape-related language and refers to girls aged 16. The caption syntax is unclear about the precise allegation and the passage identifies no specific physical act.",
+      "claims": [
+        "The speaker responds to personal accusations.",
+        "Rape-related language appears in a grammatically unclear sentence about a religious figure.",
+        "The speaker refers to girls described as 16 in wording that may refer to an inappropriate gaze or influence."
+      ],
+      "flags": [],
+      "keywords": [
+        "girls aged 16 / 16 વર્ષની છોકરીઓ",
+        "rape-related language / રેપિસ્ટ",
+        "caption uncertainty"
+      ],
+      "md_slug": "remarks-concerning-girls-aged-16-onknj2ytk4o"
+    },
+    {
+      "youtube_id": "4mZyKspStMA",
+      "title_gu": "પુષ્ટિમાર્ગ : વ્યક્તિગત બ્રાન્ડિંગ નું મોટું બજાર ......",
+      "title_en": "Allegation About Nude Images Sent to Young Boys",
+      "language": "gu",
+      "published_date": "2026-03-20",
+      "duration_seconds": 3697,
+      "summary_en": "The speaker says a person sent nude images of himself to young boys and deleted a social media profile after being caught. The recipients’ exact ages are unspecified.",
+      "claims": [
+        "A person allegedly sent nude images of himself to young boys.",
+        "The speaker says the person deleted the profile after being caught.",
+        "The speaker says the person then started another profile."
+      ],
+      "tags": [
+        "Sexual misconduct"
+      ],
+      "flags": [
+        "sexual_misconduct_other"
+      ],
+      "keywords": [
+        "nude images / નગ્ન ચિત્રો",
+        "young boys / નાના છોકરાઓ",
+        "social media profile"
+      ],
+      "md_slug": "allegation-about-nude-images-sent-to-young-boys-4mzykspstma"
+    },
+    {
+      "youtube_id": "65bbC71YF8g",
+      "title_gu": "વૈષ્ણવ સમાજ ની સહિયારી જવાબદારી",
+      "title_en": "Alleged First Night Coercion",
+      "language": "gu",
+      "published_date": "2025-05-02",
+      "duration_seconds": 1919,
+      "summary_en": "The speaker discusses alleged pressure on a daughter-in-law to spend a first night with a Goswami, and mistreatment after refusal. The passage discusses family responses to violence and unwanted sexual advances without specifying ages.",
+      "claims": [
+        "The speaker discusses the cold treatment of a daughter who returns home after mistreatment.",
+        "A daughter may refuse to go to a Goswami, and a daughter-in-law may refuse to give a Goswami the first night.",
+        "The speaker describes mistreatment following those refusals."
+      ],
+      "tags": [
+        "Coercion / trapping"
+      ],
+      "flags": [],
+      "keywords": [
+        "first night / ફર્સ્ટ નાઈટ",
+        "refusal",
+        "coercion",
+        "Goswami Balak / ગોસ્વામી બાલક"
+      ],
+      "md_slug": "alleged-first-night-coercion-65bbc71yf8g"
     }
   ]
 }
