@@ -57,3 +57,9 @@ TypeSafe Jev should answer small, separate factual questions about each inventor
 ## References and policy basis
 
 Child protection informs the prioritization: [UN Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), articles 3, 19 and 34; [India Code: Protection of Children from Sexual Offences Act](https://www.indiacode.nic.in/indiacode/handle/123456789/2079?view_type=browse). The [Bharatiya Nyaya Sanhita](https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf) is a legal reference, not a substitute for assessing which law applies to a particular event. The ranking and weights above are editorial choices, not statements of law.
+
+## Initial Jev experiment (1 December 2026)
+
+The first experiment supplied this policy and each public inventory entry to Jev 1.14.0. The model answered 23 separate yes/no questions; code chose the highest tier whose corresponding answer was at least 0.80. This threshold is an uncalibrated experiment, not a probability that an allegation is true. Model answers and the proposed tier were saved for audit; compound scores were not assigned, since separate answers do not establish that details belong to the same incident.
+
+All 148 entries received responses. The run produced 137 tentative tiers and 11 unresolved entries. A spot check found serious errors: a general hypothetical scenario was treated as a specific incident, and details from separate accounts were combined. These outputs have not been applied to the inventory or used to reorder it. Review and correction against source context and a labeled sample are needed before public rollout. Existing inventory scores remain legacy scores, not scores from this policy.
